@@ -1,0 +1,31 @@
+<?php
+// Static question bank for q-display-legacy.php
+$_SESSION['title'] = 'Cultural Communities in the Philippines';
+$questions = [
+    'The Badjao are known as the \'Sea Gypsies of Sulu\' because they travel on their small houseboats called vintas.=true>false',
+    'The traditional house of Ivatans in ____ are usually made of limestone and cogon grass roofing.=Batanes>Bale+Torogan<Gunu Bong',
+    'The ____ is the traditional attire of the Badjaos, worn by both men and women.=patadjong>kimono+agbada<sari',
+    'The ____ refers to the jewelry worn by B\'laans that consists of 12 necklaces strung together.=kamagi>uvod+payaman<vakul',
+    'What is the weaving tradition of the T\'boli tribe of South Cotabato?=tinalak>dwata+blaan<kubing',
+    'Which tribe lives around Lake Lanao and is known as \'people of the lake\'?=Maranao>Badjao+Tboli<Manobo',
+    'The ____ is a large ceremonial bench carved for wealthy Ifugao families as a symbol of wealth and power.=hagabi>kiangan+lagawe<ligao',
+    'Which of the following is the cultural community shown in the picture?=Ifugao>Badjao+Ivatan<Mangyan**mapeh/modules/qimages/cultural-communities1.jpg',
+    'Which of the following is the cultural community shown in the picture?=Badjao>Ifugao+Ivatan<Mangyan**mapeh/modules/qimages/cultural-communities2.jpg',
+    'Which of the following is the cultural community shown in the picture?=Ivatan>Badjao+Ifugao<Mangyan**mapeh/modules/qimages/cultural-communities3.jpg',
+    'Which of the following is the cultural community shown in the picture?=Mangyan>Badjao+Ivatan<Ifugao**mapeh/modules/qimages/cultural-communities4.jpg',
+    'The ____ is a blouse worn by Tausugs that\'s made of plain material like satin and decorated with gold or silver buttons.=biyatawi>malong+putong<saplung',
+    'The ____ is the medicine person in the Mansaka tribe of Mindanao who is typically female.=balian>yumanum+pyanaigon<saragboy',
+    'Members of the ____ tribe are short, dark-skinned, and kinky-haired people who are considered to be the earliest inhabitants of the Philippines.=Agta>Mangyan+Badjao<Tausug',
+    'The eight ethnic tribes found in the island of Mindoro are called what?=Mangyan>Tausug+Maranao<Badjao',
+    'The ____ refers to a burial cloth for the rich people of Mountain Province.=kadangyan>inabel+kain<wanes',
+    'The item labelled as \'C\' in the picture is called what?=vakul>burnay+bulul<singkaban**mapeh/modules/qimages/art-luzon2.jpg',
+    'The item labelled as \'B\' in the picture is called what?=kain>wanes+inabel<kadangyan**mapeh/modules/qimages/art-luzon1.jpg',
+    'The item labelled as \'C\' in the picture is called what?=wanes>inabel+kain<kadangyan**mapeh/modules/qimages/art-luzon1.jpg',
+    'The hand-woven G-string that Ifugao men wear is called _____.=wanes>inabel+kain<kadangyan',
+    'The basic dress for women of the Cordillera region, which is a type of wrap-around skirt, is called _____.=kain>kadangyan+inabel<wanes',
+    'The ____ is a headpiece worn by Ivatan women that\'s made from shredded leaves of voyavoy or Philippine date palm.=vakul>kanayi+talugong<suklang',
+    'The ____ is the most important chest tattoo of the Igorot, since it indicates that its wearer is a taker of at least one human head.=chak-lag>batik+batok<bul-ul',
+    'Which of the following refers to the Manobo\'s own way of interpreting the stars in the sky to determine the season of planting, harvesting, fishing, and hunting?=pamiteun>kaamulan+umayamnom<tigwahanon',
+    'The ____ is the ethnic group of South Cotabato whose people believe that everything has a spirit which must be respected for good fortune.=Tboli>Agta+Ubanon<Mangyan',
+    'Which of the following refers to Kalinga\'s art of tattooing one\'s body with tribal designs?=pagbabatok>pamiteun+kamagi<biyatawi',
+];

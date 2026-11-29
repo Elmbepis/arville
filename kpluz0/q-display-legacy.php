@@ -123,6 +123,12 @@ function qdl_resolve_theme($subject, $base, $moduleId, $isFreshNavigation = true
             'score_top'    => 'Filipino/images/score-top.jpg',
             'score_bottom' => 'Filipino/images/score-bottom.jpg',
         ],
+        'mapeh' => [
+            'prefixes'     => ['testmapeh01', 'testmapeh02' ],
+            'folder'       => 'mapeh/modules/images/',
+            'score_top'    => 'mapeh/images/score-top.jpg',
+            'score_bottom' => 'mapeh/images/score-bottom.jpg',
+        ],
     ];
 
     if (!isset($configs[$subject])) {

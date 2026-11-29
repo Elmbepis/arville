@@ -1,0 +1,35 @@
+<?php
+
+$_SESSION['title'] = "Describing Body Coverings of Animals";
+
+$questions = [
+    "A cheetah has ____ spots.=round>square+triangular<rectangular**mapeh/modules/qimages/arts/animal-covers1.jpg",
+    "All of the following colors are found in a cheetah's fur except which one?=green>black+tan<gray**mapeh/modules/qimages/arts/animal-covers1.jpg",
+    "The body covering of a zebra has ____.=black stripes>tan stripes+black spots<tan spots**mapeh/modules/qimages/arts/animal-covers1.jpg",
+    "The body covering of a zebra has ____.=curved stripes>straight stripes+zigzag stripes<horizontal stripes**mapeh/modules/qimages/arts/animal-covers1.jpg",
+    "All of the following colors are found in a zebra's fur except which one?=orange>black+white<gray**mapeh/modules/qimages/arts/animal-covers1.jpg",
+    "The body covering of a lion is ____.=plain>striped+spotted<speckled**mapeh/modules/qimages/arts/animal-covers1.jpg",
+    "All of the following colors are found in a lion's body covering except which one?=purple>black+brown<tan**mapeh/modules/qimages/arts/animal-covers1.jpg",
+    "The body covering of a tiger has ____.=black stripes>tan stripes+black spots<tan spots**mapeh/modules/qimages/arts/animal-covers1.jpg",
+    "The body covering of a tiger has ____.=curved stripes>straight stripes+zigzag stripes<horizontal stripes**mapeh/modules/qimages/arts/animal-covers1.jpg",
+    "All of the following colors are found in a tiger's fur except which one?=red>black+tan<gray**mapeh/modules/qimages/arts/animal-covers1.jpg",
+    "Which two animals have body coverings that have lines?=zebra and tiger>zebra and lion+tiger and lion<cheetah and lion**mapeh/modules/qimages/arts/animal-covers1.jpg",
+    "A scat has ____ spots.=round>square+triangular<rectangular**mapeh/modules/qimages/arts/animal-covers2.jpg",
+    "All of the following colors are found in a scat's body except which one?=purple>silver+brown<black**mapeh/modules/qimages/arts/animal-covers2.jpg",
+    "The body covering of an angelfish has ____.=black stripes>tan stripes+black spots<tan spots**mapeh/modules/qimages/arts/animal-covers2.jpg",
+    "The body covering of an angelfish has ____.=vertical stripes>horizontal stripes+zigzag stripes<curling stripes**mapeh/modules/qimages/arts/animal-covers2.jpg",
+    "All of the following colors are found in the body of an angelfish except which one?=pink>black+silver<gray**mapeh/modules/qimages/arts/animal-covers2.jpg",
+    "The body covering of the goldfish shown is ____.=plain>striped+spotted<speckled**mapeh/modules/qimages/arts/animal-covers2.jpg",
+    "The main color of the body of the goldfish shown is ____.=orange>purple+yellow<green**mapeh/modules/qimages/arts/animal-covers2.jpg",
+    "The body of the zebra danio shown has ____.=purple stripes>green stripes+purple spots<green spots**mapeh/modules/qimages/arts/animal-covers2.jpg",
+    "The body of the zebra danio shown has ____.=horizontal stripes>vertical stripes+zigzag stripes<diagonal stripes**mapeh/modules/qimages/arts/animal-covers2.jpg",
+    "Which two fishes have bodies that contain lines?=angelfish and zebra danio>angelfish and goldfish+zebra danio and scat<goldfish and scat**mapeh/modules/qimages/arts/animal-covers2.jpg",
+    "The body of the woodpecker shown has ____.=round spots>rectangular spots+vertical stripes<horizontal stripes**mapeh/modules/qimages/arts/animal-covers3.jpg",
+    "The body covering of the warbler shown has ____.=black stripes>tan stripes+black spots<tan spots**mapeh/modules/qimages/arts/animal-covers3.jpg",
+    "The body covering of the warbler shown has ____.=curved stripes>straight stripes+zigzag stripes<vertical stripes**mapeh/modules/qimages/arts/animal-covers3.jpg",
+    "The colors of the body covering of the warbler shown are ____.=black and white>black and brown+tan and brown<brown and gray**mapeh/modules/qimages/arts/animal-covers3.jpg",
+    "The body covering of a crow is ____.=plain>striped+spotted<speckled**mapeh/modules/qimages/arts/animal-covers3.jpg",
+    "The color of a crow's body is ____.=black>white+brown<tan**mapeh/modules/qimages/arts/animal-covers3.jpg",
+    "The body covering of a swan is ____.=plain>striped+spotted<speckled**mapeh/modules/qimages/arts/animal-covers3.jpg",
+    "The color of a swan's body is ____.=white>black+brown<tan**mapeh/modules/qimages/arts/animal-covers3.jpg",
+];

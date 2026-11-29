@@ -1,0 +1,32 @@
+<?php
+// Static question bank for q-display-legacy.php
+$_SESSION['title'] = 'Landscape Background, Middleground,<br/>and Foreground';
+$questions = [
+    'The violet arrow is pointing to the ____ of the picture.=foreground>middleground+background**mapeh/modules/qimages/arts/landscape-bmf1.jpg',
+    'The red arrow is pointing to the ____ of the picture.=middleground>foreground+background**mapeh/modules/qimages/arts/landscape-bmf1.jpg',
+    'The blue arrow is pointing to the ____ of the picture.=background>foreground+middleground**mapeh/modules/qimages/arts/landscape-bmf1.jpg',
+    'The black arrow is pointing to the ____ of the picture.=foreground>middleground+background**mapeh/modules/qimages/arts/landscape-bmf2.jpg',
+    'The red arrow is pointing to the ____ of the picture.=middleground>foreground+background**mapeh/modules/qimages/arts/landscape-bmf2.jpg',
+    'The blue arrow is pointing to the ____ of the picture.=background>foreground+middleground**mapeh/modules/qimages/arts/landscape-bmf2.jpg',
+    'The red arrow is pointing to the ____ of the picture.=foreground>middleground+background**mapeh/modules/qimages/arts/landscape-bmf3.jpg',
+    'The violet arrow is pointing to the ____ of the picture.=middleground>foreground+background**mapeh/modules/qimages/arts/landscape-bmf3.jpg',
+    'The blue arrow is pointing to the ____ of the picture.=background>foreground+middleground**mapeh/modules/qimages/arts/landscape-bmf3.jpg',
+    'The blue arrow is pointing to the ____ of the picture.=foreground>middleground+background**mapeh/modules/qimages/arts/landscape-bmf4.jpg',
+    'The black arrow is pointing to the ____ of the picture.=middleground>foreground+background**mapeh/modules/qimages/arts/landscape-bmf4.jpg',
+    'The red arrow is pointing to the ____ of the picture.=background>foreground+middleground**mapeh/modules/qimages/arts/landscape-bmf4.jpg',
+    'The violet arrow is pointing to the ____ of the picture.=foreground>middleground+background**mapeh/modules/qimages/arts/landscape-bmf5.jpg',
+    'The black arrow is pointing to the ____ of the picture.=middleground>foreground+background**mapeh/modules/qimages/arts/landscape-bmf5.jpg',
+    'The red arrow is pointing to the ____ of the picture.=background>foreground+middleground**mapeh/modules/qimages/arts/landscape-bmf5.jpg',
+    'The green arrow is pointing to the ____ of the picture.=foreground>middleground+background**mapeh/modules/qimages/arts/landscape-bmf6.jpg',
+    'The blue arrow is pointing to the ____ of the picture.=middleground>foreground+background**mapeh/modules/qimages/arts/landscape-bmf6.jpg',
+    'The pink arrow is pointing to the ____ of the picture.=background>foreground+middleground**mapeh/modules/qimages/arts/landscape-bmf6.jpg',
+    'The purple arrow is pointing to the ____ of the picture.=foreground>middleground+background**mapeh/modules/qimages/arts/landscape-bmf7.jpg',
+    'The red arrow is pointing to the ____ of the picture.=middleground>foreground+background**mapeh/modules/qimages/arts/landscape-bmf7.jpg',
+    'The blue arrow is pointing to the ____ of the picture.=background>foreground+middleground**mapeh/modules/qimages/arts/landscape-bmf7.jpg',
+    'The blue arrow is pointing to the ____ of the picture.=foreground>middleground+background**mapeh/modules/qimages/arts/landscape-bmf8.jpg',
+    'The green arrow is pointing to the ____ of the picture.=middleground>foreground+background**mapeh/modules/qimages/arts/landscape-bmf8.jpg',
+    'The red arrow is pointing to the ____ of the picture.=background>foreground+middleground**mapeh/modules/qimages/arts/landscape-bmf8.jpg',
+    'The green arrow is pointing to the ____ of the picture.=foreground>middleground+background**mapeh/modules/qimages/arts/landscape-bmf9.jpg',
+    'The red arrow is pointing to the ____ of the picture.=middleground>foreground+background**mapeh/modules/qimages/arts/landscape-bmf9.jpg',
+    'The purple arrow is pointing to the ____ of the picture.=background>foreground+middleground**mapeh/modules/qimages/arts/landscape-bmf9.jpg',
+];

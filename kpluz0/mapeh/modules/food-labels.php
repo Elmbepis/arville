@@ -1,0 +1,30 @@
+<?php
+// Static question bank for q-display-legacy.php
+$_SESSION['title'] = 'Understanding Food Labels';
+$questions = [
+    'The name and address of the manufacturer, importer, or distributor of a food product are typically found in the manufacturer\'s details on the food label.=true>false',
+    'Reading and understanding food labels help people choose food products better.=true>false',
+    'Food labels must also include the ingredients that make up the food product, with the ingredients used in greater amounts listed first.=true>false',
+    'Information about the number of calories and amount of nutrients per serving of a given food product is found in the ingredient list on the food label.=false>true',
+    'The mere presence of a food label on a packaged food product ensures that the food inside is of high quality.=false>true',
+    'Which of the following refers to the name appropriated by the manufacturer, repacker, distributors, trader or importer to distinguish its product in the market?=brand name>food label+company name<food authorization',
+    '____ refers to any form of packaging material, including wrappers, which completely or partially encloses the food being sold.=container>food label+food authorization<brand name',
+    'Which of the following contains relevant information regarding the reconstitution, preparation, and consumption of a food product?=directions for use>food authorization+nutrition label<lot identification',
+    'The ____ number refers to the number assigned to a particular registered food product as proof that it is permitted or authorized by the Food and Drug Administration to be manufactured and sold.=food authorization>manufacturing permit+lot identification<nutrition facts label',
+    'Which of the following refers to a certain quantity of food produced under essentially the same conditions during a particular production schedule?=lot>brand+package<container',
+    'Only food products that were produced together in a factory during the same period of time and under the same manufacturing conditions have the same ____.=lot identification number>food authorization number+product name<brand name',
+    'Which of the following refers to a standardized statement or listing of the nutrient content of a food item or product?=nutrition facts>product name+directions for use<company information',
+    'Which of the following refers to the name that specifically indicates the true nature of a food product?=product name>brand name+lot number<nutrition label',
+    'Which of the following refers to the date by which a food product should be consumed? After this date, the food product is no longer deemed to be marketable.=expiration date>net weight+ingredient list<manufacturing date',
+    'Which of the following refers to the actual weight of the food being purchased excluding the packaging?=net weight>gross weight+ingredient list<nutrition facts',
+    'Which of the following shows all the ingredients that make up a food product?=ingredient list>net weight+nutrition facts<directions for use',
+    'All of the following basically refer to the same thing except _____.=manufacturing date:>expiration date:+use by:<consume before:',
+    'All of the following pieces of information should be included in the food label except ____.=product price>expiration date+nutrition facts<details about the manufacturer',
+    'Which of the following components of a food label should you read to avoid foods that give you allergies?=ingredient list>nutrition facts+details about the manufacturer<directions for use',
+    'Which of the following tells consumers how to keep food products safe to eat before and after opening their packaging?=storage instructions>directions for use+nutrition facts<expiration date',
+    'Which of the following components of a food label is shown in the picture?=ingredient list>nutrition facts+details about the manufacturer<directions for use**mapeh/modules/qimages/health/food-labels1.jpg',
+    'The red arrow in the picture shown is pointing to which food label component?=details about the manufacturer>nutrition facts+ingredient list<directions for use**mapeh/modules/qimages/health/food-labels2.jpg',
+    'Which of the following components of a food label is shown in the picture?=nutrition facts>ingredient list+details about the manufacturer<directions for use**mapeh/modules/qimages/health/food-labels3.jpg',
+    'Based on the food label shown, how many calories would you gain if you consume 110 grams of the food product?=460>230+310<580**mapeh/modules/qimages/health/food-labels3.jpg',
+    'Which of the following components of a food label is shown in the picture?=directions for use>ingredient list+details about the manufacturer<nutrition facts**mapeh/modules/qimages/health/food-labels4.jpg',
+];

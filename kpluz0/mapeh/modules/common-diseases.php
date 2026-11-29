@@ -1,0 +1,36 @@
+<?php
+
+$_SESSION['title'] = "Common Diseases";
+
+$questions = [
+    "Good hygiene practices are necessary to avoid common illnesses.=true>false",
+    "A foodborne disease is a disease that is transmitted from one human or animal to another through food or drinks.=true>false",
+    "Food poisoning is a sudden illness brought about by eating poisonous or toxic food.=true>false",
+    "Loose watery stools and a frequent need to have a bowel movement are symptoms you'd experience if you have diarrhea.=true>false",
+    "You must always maintain a safe space from people who are ill with a communicable disease.=true>false",
+    "Always eating a balanced diet will boost your immunity or ability to resist sickness.=true>false",
+    "It is important for children to get vaccinated against certain childhood diseases.=true>false",
+    "Food poisoning only causes mild diarrhea and could never cause organ failure or death.=false>true",
+    "Washing one's hands properly before meals is not an effective way to prevent the spread of foodborne diseases.=false>true",
+    "People can not die from rabies so playing with rabid puppies is not dangerous.=false>true",
+    "Not getting enough sleep will boost your immunity or ability to resist diseases.=false>true",
+    "Not getting enough exercise will boost your immunity or ability to resist sickness.=false>true",
+    "Keeping yourself and your surroundings clean will not help you avoid infectious diseases.=false>true",
+    "The skin problem labelled as 'A' in the picture, which is caused by staying too much under the sun, is called what?=sunburn>sore eyes+heat stroke<allergy**mapeh/modules/qimages/health/diseases1.jpg",
+    "The illness labelled as 'B' in the picture, which is caused by germs or irritants, is called what?=sore eyes>sunburn+myopia<scabies**mapeh/modules/qimages/health/diseases1.jpg",
+    "The illness labelled as 'C' in the picture, wherein one gets a runny nose, is often caused by viruses. What is it called?=common cold>diarrhea+scabies<pneumonia**mapeh/modules/qimages/health/diseases1.jpg",
+    "The illness labelled as 'D' in the picture, wherein one gets an itchy rash with small, fluid-filled blisters, is caused by a virus. What is it called?=chickenpox>sunburn+skin allergy<rabies**mapeh/modules/qimages/health/diseases1.jpg",
+    "The illness labelled as 'A' in the picture, wherein one gets a fever, runny nose, and sore throat, is caused by viruses. What is it called?=influenza>scurvy+scabies<rickets**mapeh/modules/qimages/health/diseases2.jpg",
+    "The illness labelled as 'B' in the picture, wherein one gets an itchy, red rash, is caused by a certain mite. What is it called?=scabies>scurvy+influenza<rickets**mapeh/modules/qimages/health/diseases2.jpg",
+    "The illness labelled as 'C' in the picture, wherein the bones soften and deform, is caused by vitamin D deficiency. What is it called?=rickets>scurvy+influenza<scabies**mapeh/modules/qimages/health/diseases2.jpg",
+    "The illness labelled as 'D' in the picture, wherein one gets swollen bleeding gums, is caused by vitamin C deficiency. What is it called?=scurvy>scabies+influenza<rickets**mapeh/modules/qimages/health/diseases2.jpg",
+    "Which of these is a fatal but preventable viral disease that is transmitted by an infected animal through its bites?=rabies>scabies+scurvy<rickets**mapeh/modules/qimages/health/diseases3.jpg",
+    "All of the following will help spread communicable diseases except which one?=washing hands frequently>sharing of personal items+sneezing or coughing into the air<playing with others when sick",
+    "All of the following will help improve your immunity except which one?=eating junk food>taking vitamins and minerals+getting enough rest<drinking enough water",
+    "Dangerous germs thrive in dirty places so you must do all of the following except ____.=dumping garbage on the street>cleaning your surroundings+getting rid of stagnant water<disinfecting your kitchen and bathroom",
+    "You can prevent dangerous germs from entering your body by doing all of the following except ____.=sleeping on a dirty bed>taking a bath daily+washing your hands frequently<cleaning and treating your wounds",
+    "You can avoid getting ____, a disease caused by germs in animal urine, by avoiding walking in flood waters.=leptospirosis>typhoid fever+hepatitis<pneumonia",
+    "Injecting people with a substance to help them develop immunity against a disease is called ____.=vaccination>medication+surgery<disinfection",
+    "Which of these is a disease transmitted through dirty food and water and whose symptoms include weakness, stomach pain, headaches, and diarrhea or constipation?=typhoid fever>pneumonia+rabies<chickenpox",
+    "All of the following prevent foodborne diseases except which one?=eating raw vegetables>washing and cooking food well+boiling drinking water<disinfecting eating utensils",
+];

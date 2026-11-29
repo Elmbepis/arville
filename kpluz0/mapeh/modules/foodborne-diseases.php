@@ -1,0 +1,30 @@
+<?php
+// Static question bank for q-display-legacy.php
+$_SESSION['title'] = 'Foodborne Diseases';
+$questions = [
+    'Good hygiene practices are important to minimize the risk of illnesses caused by food contamination.=true>false',
+    'Food intolerance and sensitivity to certain kinds of food can also cause diarrhea.=true>false',
+    'Food poisoning is characterized by a range of symptoms that include abdominal pain, diarrhea, nausea, and vomiting.=true>false',
+    'A foodborne disease is a disease that is transmitted from one human or animal to another through food or drinks.=true>false',
+    'The poisonous substances released by food-poisoning bacteria while they are multiplying in food are toxins.=true>false',
+    'Foodborne intoxication occurs when food containing toxins produced by bacteria in the food is ingested by a person.=true>false',
+    'Escherichia coli, a type of bacteria that normally lives in your intestines, are generally harmless although some strains can cause diarrhea.=true>false',
+    'Food poisoning only causes mild symptoms such as diarrhea but could never result in organ failure or death.=false>true',
+    'The incubation period for bacterial food poisoning is normally long and often takes at least one month.=false>true',
+    'Washing one\'s hands properly before meals is no longer considered an effective way to prevent the spread of foodborne diseases.=false>true',
+    'The microorganisms that cause salmonellosis or salmonella infection are viruses.=false>true',
+    'Foodborne diseases caused by the hepatitis A virus (HAV), norovirus, and rotavirus are now very rarely encountered due to advances in medicine.=false>true',
+    'All types of bacteria are harmful to people\'s health.=false>true',
+    'Which of the following refers to the scientific discipline that deals with the handling, preparation, and storage of food in ways that prevent foodborne illnesses?=food safety>food hazards+food hygiene<food processing',
+    'Which of the following most specifically refers to illnesses or irritations of the gastrointestinal tract caused by food and beverages that contain harmful bacteria, parasites, viruses, or chemicals?=foodborne diseases>contagious diseases+infectious diseases<communicable diseases',
+    'Which of the following refers to an acute illness, usually of sudden onset, brought about by eating poisonous or toxic food?=food poisoning>communicable disease+contagious disease<food intolerance',
+    'The elapsed time between the ingestion of food contaminated by pathogenic bacteria and the manifestation of the symptoms of the disease caused by the bacteria is called ____.=incubation period>half-life+multiplication rate<immunity period',
+    '____ is any change in the appearance, smell, or taste of a food product that makes it unfit for consumption.=food spoilage>foodborne disease+food poisoning<food toxicity',
+    'Which of the following is a general condition characterized by loose watery stools and/or a frequent need to have a bowel movement?=diarrhea>typhoid fever+dysentery<amoebiasis',
+    'All of the following increase the chance of food poisoning during a party except which one?=serving the party food while it is still hot and freshly cooked>preparation of food far too early before consumption+leaving food uncovered in open air<leaving food at room temperature for a long time',
+    'The microorganism that most likely infected you if you have typhoid fever is labelled as what in the picture?=B>A+C<D**mapeh/modules/qimages/health/food-diseases1.jpg',
+    'The microorganism that most likely infected you if you have amoebiasis is labelled as what in the picture?=D>A+C<B**mapeh/modules/qimages/health/food-diseases1.jpg',
+    'The microorganism that most likely infected you if you have viral gastroenteritis is labelled as what in the picture?=C>A+D<B**mapeh/modules/qimages/health/food-diseases1.jpg',
+    'The microorganism that most likely infected you if you have bacterial dysentery is labelled as what in the picture?=A>C+D<B**mapeh/modules/qimages/health/food-diseases1.jpg',
+    'Which of the following is considered to be the most common cause of diarrheal diseases among infants and young children?=rotaviruses>noroviruses+adenoviruses<astroviruses',
+];

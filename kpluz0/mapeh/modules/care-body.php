@@ -1,0 +1,36 @@
+<?php
+
+$_SESSION['title'] = "Caring for our Body";
+
+$questions = [
+    "Brushing our teeth twice a day prevents tooth cavities.=true>false",
+    "Taking care of our body will help prevent the spread of diseases.=true>false",
+    "We can avoid getting sick from germs by frequently washing our hands properly with soap.=true>false",
+    "We should wear ear plugs if we are in a place with lots of loud noises.=true>false",
+    "We should wear a good pair of sunglasses whenever we go out on a bright and sunny day.=true>false",
+    "Staying under the noontime sun for a long time is harmful to our skin.=true>false",
+    "Carefully brushing our tongue regularly helps protect our sense of taste.=true>false",
+    "You should never stick long or sharp objects into your ears for any reason.=true>false",
+    "Touching a hot surface or sharp, moving object can harm our finger(s).=true>false",
+    "Using cotton buds to clean our ears can push the earwax deeper into our ears.=true>false",
+    "We can boil the water we drink to kill the germs in it.=true>false",
+    "Flossing is important because it removes food stuck between our teeth.=true>false",
+    "Keeping our surroundings clean and free of dust and smoke is one way to care for our nose.=true>false",
+    "Combing our hair is not necessary.=false>true",
+    "Taking care of our teeth and gums will cause bad breath.=false>true",
+    "Short fingernails tend to have more dirt and germs than long fingernails.=false>true",
+    "Eating a healthy diet does not help protect our eyesight.=false>true",
+    "Looking directly at a bright object is not harmful to our eyes.=false>true",
+    "Applying sunscreen lotion on our skin when we're at the beach on a sunny day is not helpful.=false>true",
+    "Wearing a helmet, knee pads, and elbow pads when you're biking or skating does not help keep you safe.=false>true",
+    "Inhaling chemicals that have a funny smell is not harmful to our lungs.=false>true",
+    "We don't need to clean, treat, and cover our wounds immediately.=false>true",
+    "We should listen to very loud music often.=false>true",
+    "Cleaning our house and our surroundings does not help protect our body from harm.=false>true",
+    "We do not need to rest our eyes after reading for a long period.=false>true",
+    "When a speck of dust gets into one of our eyes, we must rub that eye vigorously.=false>true",
+    "All of the following will prevent bad body odor except ____.=exercising>taking a bath daily+shampooing our hair<wearing clean clothes",
+    "All of the following are germs except ____.=insects>viruses+bacteria<fungi",
+    "Which sense is being protected in the left picture?=hearing>taste+touch<sight**mapeh/modules/qimages/health/care-body1.jpg",
+    "Which sense is being protected in the right picture?=sight>taste+touch<hearing**mapeh/modules/qimages/health/care-body1.jpg",
+];

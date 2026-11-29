@@ -1,0 +1,57 @@
+<?php
+// Static question bank for q-display-legacy.php
+$_SESSION['title'] = 'Medicines and their Proper Use';
+if ($grd < 6) {
+    $questions = [
+        'Not taking a medicine according to its directions or prescription is considered misuse.=true>false',
+        'Medicines may be classified into two types: prescription and non-prescription medicines.=true>false',
+        'If you stop your treatment before the antibiotic cycle is over, the remaining bacteria will continue to multiply and make you ill longer.=true>false',
+        'Drug overdose occurs when a person takes more than the medically recommended dose of a drug.=true>false',
+        'Children should only take medicine under adult supervision.=true>false',
+        'Medicines are used to cure or prevent a disease, ease symptoms of a disease, and help in the diagnosis of an illness.=true>false',
+        'Changes in wakefulness, appetite, heart rate, or blood pressure are common short-term effects of drug misuse.=true>false',
+        'Prescription drugs can be bought over the counter in any pharmacy without any form of authorization from a doctor.=false>true',
+        'Non-prescription drugs such as analgesics and cough suppressants can not be misused or abused.=false>true',
+        'You can stop taking your antibiotic treatment anytime you wish.=false>true',
+        'Alcohol and nicotine are not addictive.=false>true',
+        'It is alright to use somebody else\'s medicine prescription.=false>true',
+        'Misusing a drug for just a single time can never lead to a serious illness or death.=false>true',
+        'Which of the following refers to a written authorization from a doctor that allows a person to buy a certain medicine?=prescription>remedy+consent<dispensation',
+        'Which of the following refers to a store where drugs or medicines are sold?=pharmacy>apothecary+infirmary<dispensary',
+        'A ____ is a person who is professionally qualified to prepare and dispense drugs or medicines.=pharmacist>radiologist+psychiatrist<therapist',
+        'Non-prescription drugs are also known as ____ drugs.=over-the-counter>over-the-top+under-the-counter<illegal',
+        'Among the following, which group of medicines MOST often requires a prescription for purchase?=antibiotics>vitamins and minerals+pain relievers<cough suppressants',
+        'Which of the following is a drug that is used to relieve pain?=analgesic>stimulant+depressant<antihistamine',
+        'Which of the following is a drug that speeds up and increases the nervous activity of the body?=stimulant>analgesic+depressant<antihistamine',
+        'Which of the following is a drug that slows down and reduces the nervous activity of the body?=depressant>analgesic+stimulant<antihistamine',
+        'Which of the following is a drug that is used to relieve the mild symptoms of allergies?=antihistamine>analgesic+stimulant<depressant',
+        'Which of the following is a drug that is used to fight bacterial infections?=antibiotic>analgesic+stimulant<antihistamine',
+        'All of the following are considered drug misuse except which one?=following the schedule of when to take it>taking more of it than what is prescribed+taking less of it than what is prescribed<taking it for a longer period of time',
+        'All of the following are possible long-term effects of drug misuse except which one?=improved memory>addiction+lung disease<cancer',
+        'All of the following are possible long-term effects of drug misuse except which one?=better emotional health>hepatitis+heart disease<mental illness',
+    ];
+} else {
+    $questions = [
+        'If you stop your treatment before the antibiotic cycle is over, the remaining bacteria will continue to multiply and make you ill longer.=true>false',
+        'Drug overdose occurs when a person takes more than the medically recommended dose of a drug.=true>false',
+        'Changes in wakefulness, appetite, heart rate, or blood pressure are common short-term effects of drug misuse.=true>false',
+        'Opioids are prescription drugs that act on opioid receptors to produce morphine-like effects. As such, they are primarily used for pain relief.=true>false',
+        'Prescription drugs can be bought over the counter in any pharmacy without any form of authorization from a doctor.=false>true',
+        'Non-prescription drugs such as analgesics and cough suppressants can not be misused or abused.=false>true',
+        'You can stop taking your antibiotic treatment anytime you wish.=false>true',
+        'It is alright to use somebody else\'s medicine prescription.=false>true',
+        'Misusing a drug for just a single time can never lead to a serious illness or death.=false>true',
+        'Which of the following refers to a written authorization from a doctor that allows a person to buy a certain medicine?=prescription>remedy+consent<dispensation',
+        'A ____ is a person who is professionally qualified to prepare and dispense drugs or medicines.=pharmacist>radiologist+psychiatrist<therapist',
+        'Non-prescription drugs are also known as ____ drugs.=over-the-counter>over-the-top+under-the-counter<illegal',
+        'Among the following, which group of medicines MOST often requires a prescription for purchase?=antibiotics>vitamins and minerals+pain relievers<cough suppressants',
+        'Which of the following is a drug that is used to relieve pain?=analgesic>stimulant+depressant<antihistamine',
+        'Which of the following is a drug that speeds up and increases the nervous activity of the body?=stimulant>analgesic+depressant<antihistamine',
+        'Which of the following is a drug that slows down and reduces the nervous activity of the body?=depressant>analgesic+stimulant<antihistamine',
+        'Which of the following is a drug that is used to relieve the mild symptoms of allergies?=antihistamine>analgesic+stimulant<depressant',
+        'Which of the following is a drug that is used to fight bacterial infections?=antibiotic>analgesic+stimulant<antihistamine',
+        'All of the following are considered drug misuse except which one?=following the schedule of when to take it>taking more of it than what is prescribed+taking less of it than what is prescribed<taking it for a longer period of time',
+        'All of the following are possible long-term effects of drug misuse except which one?=improved memory>addiction+lung disease<cancer',
+        'All of the following are possible long-term effects of drug misuse except which one?=better emotional health>hepatitis+heart disease<mental illness',
+    ];
+}

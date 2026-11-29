@@ -1,0 +1,30 @@
+<?php
+// Static question bank for q-display-legacy.php
+$_SESSION['title'] = 'Local Processes and Practices<br/>Used in Creative Works';
+$questions = [
+    'Which Filipino weaving technique involves intricate patterns using dyed threads?=Ikat>Hablon+Sinamay<Pinya',
+    'Which of the following is a Filipino term for traditional tattooing?=Batok>Pintados+Baybayin<Kiping',
+    'Which Filipino art form involves making intricate designs by cutting paper?=Pabalat>Puni+Taka<Papel picado',
+    'Which Filipino art form refers to a creative way of decorating using coconut fronds or leaves?=Puni>Pabalat+Taka<Papel picado',
+    'Which Filipino art form refers to papier-mache made using carved wooden sculpture used as a mold?=Taka>Pabalat+Puni<Papel picado',
+    'Which of the following refers to a stiff coarse open textile woven chiefly from abaca?=Sinamay>Hablon+Ikat<Jusi',
+    'Which of the following refers to a delicate fabric woven from the fibers of abaca and pineapple leaves?=Jusi>Batok+Ikat<Sinamay',
+    'Which of the following art techniques or practices refers to the use of everyday objects and materials from one\'s surroundings, including discarded or forgotten items, as a medium for artistic expression?=Found Object>Collage+Montage<Graffiti',
+    'Which of the following art techniques or practices involves the use of two-dimensional materials, such as paper, photographs, or fabric, that are cut or torn and then layered and arranged to create a new image or composition?=Collage>Found Object+Kinetic Art<Graffiti',
+    'Which of the following art techniques or practices involves integrating both two-dimensional and three-dimensional elements, such as photographs, objects, and video footage, to create a new composition?=Montage>Found Object+Kinetic Art<Graffiti',
+    'Which of the following art techniques or practices involves creating visual images, messages, and designs on public surfaces, such as walls, buildings, and streets, using spray paint or other materials?=Graffiti>Decoupage+Decalcomania<Trapunto',
+    'Which of the following art techniques or practices emphasizes the use of the artist\'s body as a means of artistic expression?=Performance Art>Installation Art+Kinetic Art<Land Art',
+    'Which of the following art techniques or practices involves creating artworks that move or are capable of movement?=Kinetic Art>Installation Art+Performance Art<Land Art',
+    'Which of the following art techniques or practices involves creating site-specific artworks that are designed to interact with and transform the space in which they are located?=Installation Art>Kinetic Art+Performance Art<Land Art',
+    'Which of the following art techniques or practices involves creating works of art directly in and with nature, often using natural materials like rocks, soil, and plants?=Land Art>Kinetic Art+Performance Art<Installation Art',
+    'Which of the following art techniques or practices involves combining various materials and techniques to create a single artwork?=Mixed Media Art>Kinetic Art+Performance Art<Installation Art',
+    'Which Cordilleran art technique or process is used in the creative work labelled as \'A\' in the picture?=Batok>Pabalat+Puni<Taka**locproc-prac1.jpg',
+    'Which art technique or process from Bulacan is used in the creative work labelled as \'B\' in the picture?=Pabalat>Batok+Puni<Taka**locproc-prac1.jpg',
+    'Which art technique or process from Bulacan is used in the creative work labelled as \'C\' in the picture?=Puni>Batok+Pabalat<Taka**locproc-prac1.jpg',
+    'Which art technique or process from Paete, Laguna is used in the creative work labelled as \'D\' in the picture?=Taka>Batok+Pabalat<Puni**locproc-prac1.jpg',
+    'Which Filipino art technique or process is used in the creative work labelled as \'A\' in the picture?=Banig weaving>Sinamay weaving+Inabel weaving<Tnalak weaving**locproc-prac2.jpg',
+    'Which Tboli art technique or process is used in the creative work labelled as \'B\' in the picture?=Tnalak weaving>Sinamay weaving+Inabel weaving<Banig weaving**locproc-prac2.jpg',
+    'Which Ilocano art technique or process is used in the creative work labelled as \'C\' in the picture?=Inabel weaving>Sinamay weaving+Tnalak weaving<Banig weaving**locproc-prac2.jpg',
+    'Which Filipino art technique or process is used in the creative work labelled as \'D\' in the picture?=Sinamay weaving>Inabel weaving+Tnalak weaving<Banig weaving**locproc-prac2.jpg',
+    'Which of the following refers to an ancient pre-colonial script used by various Philippine ethnic groups that is now used in modern calligraphy as an art form?=Baybayin>Bulol+Kut-kut<Pabalat',
+];

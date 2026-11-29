@@ -129,7 +129,7 @@ function _subject_theme_configs() {
         'score_bottom'   => 'science/images/score-bottom-5.jpg',
     ];
 
-    // ---- FILIPINO: in Filipimo/modules/images/ ----
+    // ---- FILIPINO: in Filipino/modules/images/ ----
     $configs['filipino'] = [
         'prefix_folders' => [
             'testfil01' => 'Filipino/modules/images/',
@@ -137,6 +137,16 @@ function _subject_theme_configs() {
         ],
         'score_top'      => 'Filipino/images/score-top.jpg',
         'score_bottom'   => 'Filipino/images/score-bottom.jpg',
+    ];
+
+    // ---- MAPEH: in Filipimo/modules/images/ ----
+    $configs['mapeh'] = [
+        'prefix_folders' => [
+            'testmapeh01' => 'mapeh/modules/images/',
+            'testmapeh02' => 'mapeh/modules/images/',
+        ],
+        'score_top'      => 'mapeh/images/score-top.jpg',
+        'score_bottom'   => 'mapeh/images/score-bottom.jpg',
     ];
 
     // AP deliberately omitted — handled by q-display-legacy.php v22+.
