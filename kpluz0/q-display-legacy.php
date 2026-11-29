@@ -489,7 +489,15 @@ echo $headerHtml;
 
     <?php
     $choices = $q['choices'];
-    $rows = (count($choices) <= 3) ? [$choices] : array_chunk($choices, 2);
+
+$maxLen = max(array_map(
+    fn($c) => mb_strlen($c, 'UTF-8'),
+    $choices
+));
+
+$choiceWeight = ($maxLen > 12) ? 500 : 700;
+
+$rows = (count($choices) <= 3) ? [$choices] : array_chunk($choices, 2);
     ?>
     <table border="0" cellspacing="16" cellpadding="0" style="margin:0 auto;">
         <?php foreach ($rows as $row): ?>
@@ -497,7 +505,7 @@ echo $headerHtml;
             <?php foreach ($row as $c): ?>
             <td align="center" valign="middle">
                 <a href="?m=<?php echo $moduleParam; ?>&amp;ansclick=<?php echo urlencode($c); ?>"
-                   style="display:flex; align-items:center; justify-content:center; min-width:170px; min-height:64px; max-width:280px; padding:12px 18px; border:2px solid #888888; border-radius:8px; background:#fff; text-decoration:none; color:#0000CC; font-family:Arial,sans-serif; font-size:16pt; font-weight:700; text-align:center; word-break:break-word; box-sizing:border-box; line-height:1.3;">
+                   style="display:flex; align-items:center; justify-content:center; min-width:170px; min-height:64px; max-width:280px; padding:12px 18px; border:2px solid #888888; border-radius:8px; background:#fff; text-decoration:none; color:#0000CC; font-family:Arial,sans-serif; font-size:16pt; font-weight:<?php echo $choiceWeight; ?>; text-align:center; word-break:break-word; box-sizing:border-box; line-height:1.3;">
                     <?php echo htmlspecialchars($c); ?>
                 </a>
             </td>
