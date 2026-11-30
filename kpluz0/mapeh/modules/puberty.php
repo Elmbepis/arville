@@ -1,0 +1,38 @@
+<?php
+
+$_SESSION['title'] = "Changes During Puberty";
+
+$questions = [
+    "Adolescence is different from puberty in the sense that the period between puberty and adulthood is also a part of adolescence.=true>false",
+    "During puberty, a girl's hips become wider than her shoulders.=true>false",
+    "As boys go through puberty, their larynx gets bigger and their vocal cords lengthen and thicken. These changes make their voice deeper.=true>false",
+    "Puberty hormones stimulate the sweat glands under the armpits. Bacteria thrive in the extra sweat, causing body odor.=true>false",
+    "During puberty, it is normal for a child to become confused about his or her emotions and experience a wide range of strong emotions that include fear, anger, and anxiety.=true>false",
+    "It is normal for children at puberty to seek more privacy and independence from their parents and instead choose to talk to their friends about their problems.=true>false",
+    "Ovaries are female reproductive glands that primarily produce and release testosterone.=false>true",
+    "Androgens and estrogens refer to the female and male hormones, respectively.=false>true",
+    "Sexual and physical maturation that occur during puberty are independent of hormonal changes that take place at this stage.=false>true",
+    "In general, boys start their puberty earlier than girls.=false>true",
+    "During puberty, a typical child's emotions become less intense and more stable, changing less frequently, more slowly, and more predictably.=false>true",
+    "The skin of persons at puberty becomes less oily, so it is NOT normal for any of them to develop acne or pimples on their faces.=false>true",
+    "In general, girls start their puberty between ____ years of age.=10 to 14>7 to 11+12 to 16<13 to 17",
+    "In general, boys start their puberty between ____ years of age.=12 to 16>7 to 11+8 to 12<14 to 18",
+    "Which of the following refers to the beginning of adolescence during which the reproductive system becomes active?=puberty>adulthood+menopause<menarche",
+    "Which of the following refers to the period of growth spurts and pubertal changes, typically defined as being between 10 and 19 years of age?=adolescence>middle age+adulthood<puberty",
+    "Which of the following refers to the first occurrence of menstruation in a female adolescent?=menarche>puberty+adolescence<semenarche",
+    "Which of the following refers to the beginning of development of sperm in an adolescent male's testicles?=semenarche>puberty+adolescence<menarche",
+    "It is the ____ gland that produces growth hormones responsible for a person's growth and development.=pituitary>thyroid+adrenal<pineal",
+    "Which of the following refers to the male hormone that controls the development of sex characteristics during adolescence?=testosterone>estrogen+adrenaline<insulin",
+    "Which of the following refers to the abnormality that occurs when the pituitary gland releases too little of one of the major hormones it produces?=dwarfism>gigantism+acromegaly<goiter",
+    "Which of the following refers to the abnormality that occurs when the pituitary gland releases too much of one of the major hormones it produces?=gigantism>dwarfism+achondroplasia<goiter",
+    "Which of the following physical changes primarily occurs in the human part labelled as 'A' in the picture during puberty?=hair growth and sweatiness>growth and development+widening<menarche**mapeh/modules/qimages/health/adolescence1.jpg",
+    "Which of the following physical changes primarily occurs in the human part labelled as 'B' in the picture during puberty?=growth and development>hair growth+semenarche<menarche**mapeh/modules/qimages/health/adolescence1.jpg",
+    "Which of the following physical changes primarily occurs in the human part labelled as 'D' in the picture during puberty?=menarche>hair growth+widening<semenarche**mapeh/modules/qimages/health/adolescence1.jpg",
+    "Which of the following physical changes primarily occurs in the human part labelled as 'E' in the picture during puberty?=hair growth>sweatiness+widening<semenarche**mapeh/modules/qimages/health/adolescence1.jpg",
+    "Which of the following physical changes primarily occurs in the human part labelled as 'F' in the picture during puberty?=hair growth>semenarche+widening<menarche**mapeh/modules/qimages/health/adolescence1.jpg",
+    "Which of the following physical changes primarily occurs in the human part labelled as 'G' in the picture during puberty?=hair growth>oiliness+widening<menarche**mapeh/modules/qimages/health/adolescence1.jpg",
+    "The human parts involved in the occurrence of semenarche during puberty are labelled as what in the picture?=H and I>F and A+D and H<E and I**mapeh/modules/qimages/health/adolescence1.jpg",
+    "Which of the following refers to vaginal bleeding that occurs in females when the uterus sheds its lining?=menstruation>menopause+ovulation<fertilization",
+    "All of the following will help pubescent individuals control their body odor except ____.=exercising>using a deodorant+taking a bath daily<using antibacterial soap for bathing",
+    "All of the following are just myths about puberty except which one?=It is normal for boys at puberty to release semen in their sleep.>Menstrual blood is dirtier than normal blood.+A female who is having her period can not do exercises.<Eating junk food or chocolate causes acne.",
+];

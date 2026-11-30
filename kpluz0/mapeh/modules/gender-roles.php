@@ -1,0 +1,35 @@
+<?php
+
+$_SESSION['title'] = "Understanding Gender Roles";
+
+$questions = [
+    "In our society, mothers are expected to stay home to look after the children while fathers are expected to be the family's breadwinner.=true>false",
+    "In traditional or conservative societies, it is the men who make the final decision when conflicting views arise in the household.=true>false",
+    "The biological definitions of the two sexes (male and female) are the same in all societies around the world.=true>false",
+    "In television shows and movies, women tend to have less significant roles than men and are often portrayed simply as wives or mothers.=true>false",
+    "Segregating boys and girls in schools reinforces gender roles in society.=true>false",
+    "The terms 'male' and 'female' are used to specify the gender of a person while the terms 'masculine' and 'feminine' are used to specify his or her sex.=false>true",
+    "Gender roles are identical in all societies around the world.=false>true",
+    "In general, Filipino parents allow their daughters to have more freedom and independence at an earlier age than their sons.=false>true",
+    "There is NO reinforcement of gender roles in conservative schools because boys and girls are made to take exactly the same set of subjects or courses.=false>true",
+    "Which of the following is categorized as either 'masculine' or 'feminine' and refers to the range of characteristics, behaviors, and attitudes that are shown by a person based on the sex that he or she identifies with?=gender>sex+sexuality<gender role",
+    "Which of the following terms is used to refer to either of the two main categories (male and female) into which humans and certain organisms are classified based on their biological characteristics?=sex>gender+sexuality<genotype",
+    "Which of the following refers to the way a person experiences and expresses themselves sexually?=sexuality>gender role+gender identity<sexual orientation",
+    "Which of the following refers to how a person is expected by society to act, speak, behave, or look based on his or her biological or perceived sex?=gender role>sexuality+gender identity<sexual orientation",
+    "Which of the following refers to the personal sense of one's own gender, which can either be consistent or inconsistent with a person's assigned sex at birth?=gender identity>gender role+sexual orientation<sexuality",
+    "Which of the following refers to a person's enduring pattern of romantic or sexual attraction to persons of the opposite sex, persons of the same sex, or persons of different sexes?=sexual orientation>gender role+gender identity<sexuality",
+    "Heterosexuality, homosexuality, and bisexuality are all types of which of the following?=sexual orientation>gender+gender identity<sexuality",
+    "A person who is only sexually attracted to people of the same sex is said to be ____.=homosexual>heterosexual+bisexual<transsexual",
+    "A person who is only sexually attracted to people of the opposite sex is said to be ____.=heterosexual>homosexual+bisexual<transsexual",
+    "A person who is sexually attracted to people of either sex, whether male or female, is said to be ____.=bisexual>homosexual+heterosexual<transsexual",
+    "A person who is never sexually attracted to another person is said to be ____.=asexual>homosexual+heterosexual<bisexual",
+    "Which of the following refers to the state in which access to rights or opportunities is unaffected by gender?=gender equality>gender equity+gender inequality<gender identity",
+    "All of the following are situations suffered more frequently by women than men except which one?=greater financial freedom>domestic violence+exploitation as migrant workers<discrimination at the workplace",
+    "In traditional or conservative societies, all of the following jobs are expected to be held by men except which one?=teacher>police officer+soldier<firefighter",
+    "In traditional or conservative societies, all of the following jobs are expected to be held by men except which one?=nurse>driver+mechanic<welder",
+    "In traditional or conservative societies, all of the following jobs are expected to be held by women except which one?=carpenter>nurse+teacher<secretary",
+    "In traditional or conservative societies, all of the following are considered to be masculine tasks except which one?=ironing clothes>farming+chopping wood<fixing the house",
+    "In traditional or conservative societies, all of the following are considered to be feminine tasks except which one?=hunting>washing clothes+cooking<cleaning the house",
+    "In traditional or conservative societies, all of the following are considered to be feminine courses except which one?=engineering>mass communication+hotel and restaurant management<fashion design",
+    "In traditional or conservative societies, all of the following are considered to be masculine courses except which one?=nursing>engineering+criminology<military science",
+];
