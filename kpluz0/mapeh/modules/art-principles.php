@@ -1,0 +1,36 @@
+<?php
+
+$_SESSION['title'] = "Principles of Art";
+
+$questions = [
+    "The lightness or darkness of a given color is defined by its value.=true>false",
+    "The art principles of pattern and balance were used in the digital artwork shown.=true>false**mapeh/modules/qimages/arts/artprinc2.jpg",
+    "It is very difficult to apply the art principles of pattern, variety, and balance in digital artworks created using new computer-based technologies.=false>true",
+    "The art principles used by artists who employ traditional art processes such as painting can not be applied to digital artworks created using new computer-based technologies.=false>true",
+    "All of the following are visual art processes except which one?=singing>drawing+printmaking<sculpture",
+    "All of the following are visual art processes except which one?=cooking>collaging+painting<mosaicing",
+    "The art elements labelled as 'A' and 'C' in the picture are called ____ and ____, respectively.=shapes, forms>forms, shapes+shapes, textures<textures, shapes**mapeh/modules/qimages/arts/artprinc1.jpg",
+    "The art elements labelled as 'B' and 'D' in the picture are called ____ and ____, respectively.=textures, lines>forms, lines+textures, shapes<textures, forms**mapeh/modules/qimages/arts/artprinc1.jpg",
+    "Which of the following art elements refers to the area within or around shapes, forms, colors, and lines?=space>form+value<texture",
+    "All of the following are properties of the art element called 'color' except which one?=texture>hue+value<intensity",
+    "Which of the following is the art principle that gives the digital artwork shown a sense of cohesion or wholeness? It was achieved by arranging the art elements in a way that creates consistency.=unity or harmony>rhythm+movement<pattern**mapeh/modules/qimages/arts/artprinc2.jpg",
+    "Which of the following is the art principle that makes the overall distribution of visual weights in the digital artwork shown even, giving the picture a sense of stability? It was achieved by using symmetry.=balance>emphasis+movement<rhythm**mapeh/modules/qimages/arts/artprinc3.jpg",
+    "Which of the following is the art principle used in the digital artwork shown that refers to the path that our eyes follow when we look at the picture?=movement>contrast+balance<emphasis**mapeh/modules/qimages/arts/artprinc4.jpg",
+    "Which of the following is the art principle that refers to the arrangement of art elements in a way that creates an underlying beat or visual tempo in the digital artwork shown? It was achieved through repetition of lines, shapes, and colors.=rhythm>unity or harmony+balance<emphasis**mapeh/modules/qimages/arts/artprinc5.jpg",
+    "Which of the following is the art principle used in the digital artwork shown wherein an object that attracts the viewer's eyes was placed somewhere at the center of the picture?=emphasis>contrast+balance<movement**mapeh/modules/qimages/arts/artprinc6.jpg",
+    "Which of the following is the art principle used in the digital artwork shown wherein art elements with opposite traits were juxtaposed?=contrast>emphasis+balance<movement**mapeh/modules/qimages/arts/artprinc7.jpg",
+    "All of the following are contrasting art elements except which one?=gray shapes and gray forms>light and dark colors+smooth and rough textures<straight and curved lines",
+    "Which of the following is the art principle used in the digital artwork shown wherein an object or art element is regularly repeated in the picture?=pattern>rhythm+balance<emphasis**mapeh/modules/qimages/arts/artprinc8.jpg",
+    "Which of the following is the art principle used in the digital artwork shown wherein the RELATIVE sizes or numbers of the objects in the picture are balanced or logical?=proportion>rhythm+pattern<emphasis**mapeh/modules/qimages/arts/artprinc9.jpg",
+    "Which of the following is the art principle used in the digital artwork shown wherein several different objects or art elements were placed next to each other to make the picture more interesting?=variety>proportion+pattern<balance**mapeh/modules/qimages/arts/artprinc10.jpg",
+    "Which of the following is the art principle used in the commercial artwork shown wherein an object that attracts the viewer's eyes was placed somewhere at the center of the picture?=emphasis>contrast+balance<movement**mapeh/modules/qimages/arts/artprinc11.jpg",
+    "Which of the following is the art principle used in the commercial artwork shown wherein a grayscale part of the picture is juxtaposed with a colored one?=contrast>emphasis+pattern<movement**mapeh/modules/qimages/arts/artprinc12.jpg",
+    "Which of the following is the art principle used in the commercial artwork shown wherein many different objects were placed next to each other to make the picture more interesting?=variety>proportion+rhythm<balance**mapeh/modules/qimages/arts/artprinc13.jpg",
+    "Which of the following is the art principle used in the commercial artwork shown that refers to the path that our eyes follow when we look at the picture?=movement>contrast+balance<pattern**mapeh/modules/qimages/arts/artprinc14.jpg",
+    "Which two art principles were obviously used in the commercial artwork shown?=pattern and balance>pattern and movement+balance and movement<movement and contrast**mapeh/modules/qimages/arts/artprinc15.jpg",
+    "The relative sizes of the head, body, and limbs of the woman in Leonardo da Vinci's painting, Mona Lisa, look perfect. Which art principle did da Vinci apply to achieve this?=proportion>rhythm+pattern<emphasis**mapeh/modules/qimages/arts/artprinc16.jpg",
+    "In Leonardo da Vinci's painting, The Last Supper, Jesus is at the center of the picture and the number of apostles to his right is equal to the number of apostles to his left.  Which two art principles did da Vinci use in this painting?=focus and balance>focus and pattern+movement and balance<movement and pattern**mapeh/modules/qimages/arts/artprinc17.jpg",
+    "Which of the following art principles was used with regard to how the actions of the people in this painting are depicted?=movement>pattern+emphasis<proportion**mapeh/modules/qimages/arts/artprinc18.jpg",
+    "The people in this sculpture seem to exhibit an underlying beat or visual tempo. Which of the following art principles was used to achieve this effect?=rhythm>balance+emphasis<proportion**mapeh/modules/qimages/arts/artprinc19.jpg",
+    "Several objects or art elements are repeated in the artwork shown in the photo. This means that it uses which art principle?=pattern>balance+emphasis<contrast**mapeh/modules/qimages/arts/artprinc20.jpg",
+];

@@ -1,0 +1,43 @@
+<html>
+<head>
+<body>
+
+<?php
+$_SESSION['title']="Philippine Performing and Visual Arts<br/>in the Commonwealth Period and Japanese Occupation";
+
+$questions=array(
+
+"What was a major goal of artists during the Commonwealth Period (1935-1941) under President Manuel L. Quezon?=To develop a distinct Filipino national identity through art>To copy European art styles exactly+To create art only for religious purposes<To stop all art production until after the war",
+"How did the Japanese Occupation (1942-1945) affect the themes of Philippine visual arts?=Artists were forced to promote Japanese propaganda or create art secretly supporting Filipino resistance>Art was completely banned and no artworks were made+Artists only painted peaceful landscapes with no political meaning<The Japanese encouraged Filipino artists to paint only Spanish colonial scenes",
+"Which of the following best describes the role of art during the Commonwealth Period?=Art was used to build national pride and unity in preparation for independence>Art was used only to entertain wealthy families+Art was banned because the government had no money<Art focused only on religious themes like in the 1600s",
+"What happened to many art schools and workshops during the Japanese Occupation?=They were closed or repurposed by the Japanese, and artists had to work secretly>They continued operating normally with no changes+They received more funding from the Japanese government<They were moved to the United States for safety",
+"Which idea from the Commonwealth Period strongly influenced literature and poetry?=The promotion of English and Filipino languages to unite diverse regions>The requirement to write only in Spanish+The ban on writing about Philippine history<The rule that all poems must be exactly 14 lines long",
+"How did Filipino identity appear in paintings during the Commonwealth Period?=Paintings showed everyday Filipino life, rural scenes, and national heroes>Paintings showed only American landscapes and presidents+Paintings copied Japanese art styles exactly<Paintings avoided showing any people at all",
+"What was the common theme of underground art created by Filipinos during the Japanese Occupation?=Resistance against the Japanese and hope for liberation>Support for Japanese military campaigns+Celebration of Japanese culture and traditions<Abstract art with no political meaning whatsoever",
+"Which performing art form was used by the Japanese during the Occupation to spread their propaganda?=Stage plays and films promoting the Greater East Asia Co-Prosperity Sphere>Traditional Filipino dances depicting Japanese culture+Religious chants in Latin<American-style Broadway musicals",
+"How did the Commonwealth Period's emphasis on education affect music education in the Philippines?=Formal music education expanded in public schools, teaching both Western and Filipino music>Music was removed from all school curricula+Only Japanese music was allowed to be taught<Students were forbidden from learning any musical instrument",
+"What convention from Commonwealth Period art can be seen in the works of artists like Guillermo Tolentino?=Using classical Western techniques to express Filipino nationalist themes>Using only abstract shapes with no meaning+Copying Japanese woodblock prints exactly<Avoiding all references to Philippine history",
+"During the Japanese Occupation, what happened to newspapers and magazines that published art?=Many were shut down or controlled by the Japanese military>They continued publishing freely with no interference+They received prizes from the Japanese government<They moved their operations to the United States",
+"Which Filipino value was commonly expressed in Commonwealth Period creative works?=Bayanihan and pagmamahal sa bayan>Individualism and selfish ambition+Rejection of all traditional Filipino values<Complete dependence on foreign cultures",
+"How can you assess whether a painting from the Japanese Occupation shows resistance themes?=It contains hidden symbols of Filipino pride, such as the sun and stars, or depicts suffering under occupation>It shows only happy scenes of Japanese soldiers helping farmers+It is painted using only primary colors<It is signed by a Japanese artist",
+"What was the effect of the Commonwealth Period's preparation for independence on architectural design?=Buildings incorporated Filipino cultural elements alongside modern American styles>All buildings were required to look exactly like Spanish churches+Architecture was banned during this period<Only Japanese-style buildings were allowed to be constructed",
+"Which of the following is an example of Filipino identity expressed in Commonwealth Period music?=Folk songs arranged for orchestras, such as those collected by Francisca Reyes-Aquino>Music that copied European classical pieces without change+Songs sung only in Japanese with no Filipino words<Instrumental music with no melody or rhythm",
+"How did the Japanese Occupation affect the availability of art materials for Filipino artists?=Materials became scarce, so artists used substitutes like local pigments and recycled surfaces>Art materials were freely given to all artists by the Japanese government+Materials became more abundant and cheaper than before<Artists were forbidden from using any materials at all",
+"What convention from the Commonwealth Period is still used by Filipino filmmakers today?=Telling stories that explore Filipino identity, history, and social issues>Making movies that copy Hollywood films exactly without local context+Creating films only in foreign languages with no Filipino dialogue<Producing only silent films with no sound",
+"During the Japanese Occupation, why did some Filipino artists pretend to support the Japanese?=To survive and secretly continue their work while resisting when possible>Because they truly hated the Philippines and loved Japan+Because they had no choice and were happy about it<Because the Japanese paid them more money than the Americans",
+"How would you assess a Commonwealth Period sculpture for its expression of Filipino identity?=Check if it depicts national heroes, ordinary Filipinos, or symbols like the sun and stars>Check if it is made of the most expensive imported marble+Check if it perfectly copies a Greek or Roman statue<Check if it avoids showing any human figures at all",
+"Which of the following best shows the Japanese Occupation's influence on Philippine drama and theater?=Plays that were either pro-Japanese propaganda or secretly anti-Japanese resistance pieces>Plays that were all comedies with no political content+Plays that only performed Shakespeare in English<Plays that banned all actors from moving on stage",
+"What principle from the Commonwealth Period encouraged artists to look at local culture for inspiration?=The belief that an independent Philippines needed its own national art, not just copies of foreign art>The belief that only American art was valuable+The belief that art should never mention the Philippines<The belief that all Filipino art should be destroyed",
+"How did the Japanese Occupation change the subject matter of many Filipino painters?=They had to avoid painting resistance openly, so they used everyday scenes with hidden meanings>They continued painting the same subjects as before with no change+They were required to paint only Japanese emperors and generals<They stopped painting altogether and became farmers",
+"Which question best helps you assess a Commonwealth Period artwork's connection to Filipino identity?=\"Does it show scenes, symbols, or stories that are uniquely Filipino?\">\"Is the artwork larger than one meter in size?\"+\"Was the artwork signed by the artist?\"<\"Does the artwork use more than five colors?\"",
+"What can you conclude about an artist who secretly made anti-Japanese cartoons during the Occupation?=The artist was resisting Japanese rule and using art as a weapon for freedom>The artist was confused and did not know what he was doing+The artist was working for the Japanese military intelligence<The artist only wanted to become famous and rich",
+"Why is it important to study artworks from both the Commonwealth Period and Japanese Occupation today?=To understand how Filipinos used art to express identity, resist oppression, and build a nation>To decide which period had the most expensive paintings+To memorize all artist names for a test<To learn how to copy old art styles exactly for profit",
+
+);
+?>
+
+</head>
+
+</body>
+
+</html>

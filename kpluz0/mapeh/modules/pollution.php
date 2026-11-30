@@ -1,0 +1,35 @@
+<?php
+
+$_SESSION['title'] = "Managing the Effects of Pollution";
+
+$questions = [
+    "Appliances that produce a loud noise when operating should only be used when absolutely needed.=true>false",
+    "You should wear ear plugs when working in a noisy environment.=true>false",
+    "People should try to avoid honking their car horns especially near hospitals, schools, and churches.=true>false",
+    "Pets and children should be kept away from pesticides and places where a pesticide has been applied.=true>false",
+    "There's nothing wrong with very loud videoke singing if it is entertaining.=false>true",
+    "Loud noises cannot physically damage the tissues of our auditory organs nor cause permanent hearing loss.=false>true",
+    "Modern farming methods do not cause land pollution.=false>true",
+    "Reducing our daily consumption of products does not help reduce pollution.=false>true",
+    "All insects and rodents should be considered pests.=false>true",
+    "TV sets, music systems, and noisy appliances should be turned off when not in use to reduce ____ pollution.=noise>land+water<air",
+    "All of the following will allow you to enjoy listening to loud music without disturbing others except which one?=using powerful speakers>closing the door+using an earphone<using a headphone",
+    "____ pollution is the introduction of chemical, biological, and physical matter into a large body of water, degrading the quality of life in it.=water>air+land<noise",
+    "____ pollution is the accumulation of hazardous substances in the atmosphere that causes harmful effects on human health and the environment.=air>land+water<noise",
+    "The contamination of Earth's natural land surface with industrial, commercial, domestic, and agricultural wastes is called ____ pollution.=land>air+water<noise",
+    "The most common health problem that noise pollution causes is NIHL, which stands for ____.=Noise-Induced Hearing Loss>Noise-Induced Hearing Lag+Noise Impact on Hearing Loss<Noise Impact on Hearing Level",
+    "Aside from hearing impairment, excessive noise can also cause all of the following except which one?=slower pulse rate>higher blood pressure+irritability and anxiety<mental fatigue",
+    "A noisy environment can result in all of the following except which one?=better memory>stress+depression<panic attack",
+    "What's depicted in the picture pertains to ____ pollution.=noise>land+water<air**mapeh/modules/qimages/health/pollution1.jpg",
+    "All of the following are aimed at preventing air pollution except which one?=treatment of wastewater>filtration and treatment of smoke+reduced consumption of fossil fuels<not burning trash",
+    "All of the following are aimed at preventing water pollution except which one?=reduction in the use of fossil fuels>filtration and treatment of wastewater+proper fishing<not throwing wastes into bodies of water",
+    "Following the 3R's, which stands for ____, is an effective way to combat pollution.=reduce, reuse, recycle>reduce, refuse, recycle+reduce, reuse, recover<repair, reuse, recycle",
+    "All of the following are illnesses that are generally associated with air pollution except which one?=cholera>asthma+bronchitis<emphysema",
+    "All of the following are illnesses that are generally associated with water pollution except which one?=lung cancer>dysentery+amoebiasis<typhoid fever",
+    "Which of the following refers to a plant or animal that has a harmful effect on the health, food, or living conditions of humans?=pest>rodent+insect<weed",
+    "All of the following insects are considered pests except which one?=butterfly>mosquito+cockroach<termite",
+    "The transmission of all of the following diseases is associated with rodents except which one?=malaria>leptospirosis+salmonellosis<rat-bite fever",
+    "The transmission of all of the following illnesses is associated with mosquitoes except which one?=tuberculosis>encephalitis+yellow fever<dengue fever",
+    "The transmission of all of the following diseases is associated with mosquitoes except which one?=cholera>Zika virus disease+Chikungunya virus disease<malaria",
+    "All of the following help prevent pest problems except which one?=leaving pet food and water outside>prompt and proper disposal of garbage+elimination of sources of water<maintaining a clean and tidy environment",
+];

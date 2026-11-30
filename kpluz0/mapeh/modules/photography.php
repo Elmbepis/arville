@@ -1,0 +1,36 @@
+<?php
+
+$_SESSION['title'] = "Principles and Concepts of Photography";
+
+$questions = [
+    "Uneven lines in a photograph cause confusion, making viewers shift the gaze from one point to another, while curved lines make the viewers' eyes slow down while viewing the image.=true>false",
+    "A smaller aperture means less light entering the lens, a greater f-number, and a greater depth of field.=true>false",
+    "A high (fast) shutter speed helps 'freeze' the action while a low (slow) shutter speed produces a 'motion blur' effect.=true>false",
+    "The ISO of a camera determines its sensitivity to light; a higher ISO means greater light sensitivity.=true>false",
+    "Emphasis and contrast are two photography principles that are mutually exclusive and can't therefore be applied to the same photograph.=false>true",
+    "Widening the aperture increases the f-number while narrowing the aperture reduces it.=false>true",
+    "A higher (faster) shutter speed causes the lens to be open for a longer period of time and therefore receive more light.=false>true",
+    "A higher ISO produces a darker image while a lower ISO produces a brighter image.=false>true",
+    "Which of the following is the photography principle that makes the overall distribution of visual weights in the picture even, giving the photograph a sense of stability?=balance>emphasis+movement<rhythm",
+    "Which of the following is the photography principle that involves the path that our eyes follow when we look at the picture?=movement>contrast+balance<emphasis",
+    "Which of the following is the photography principle that refers to the arrangement of art elements in a way that creates an underlying beat or visual tempo within the picture?=rhythm>unity or harmony+balance<emphasis",
+    "Which of the following is the photography principle wherein art elements with opposite traits are juxtaposed in the picture?=contrast>emphasis+balance<movement",
+    "Which of the following is the photography principle wherein an object that attracts the viewer's eyes is placed somewhere at the center of the picture?=emphasis>contrast+balance<movement",
+    "Which of the following is the photography principle wherein an object or art element is regularly repeated in the picture?=pattern>contrast+balance<emphasis",
+    "All of the following are contrasting photography elements except which one?=gray shapes and gray forms>light and dark colors+smooth and rough textures<straight and curved lines",
+    "Which of the following is the most prominent photography principle used in the photograph shown?=balance>contrast+movement<rhythm**mapeh/modules/qimages/arts/photog1.jpg",
+    "Which of the following is the most prominent photography principle used in the photograph shown?=movement>contrast+balance<pattern**mapeh/modules/qimages/arts/photog2.jpg",
+    "Which of the following is the most prominent photography principle used in the photograph shown?=rhythm>contrast+balance<emphasis**mapeh/modules/qimages/arts/photog3.jpg",
+    "Which of the following is the most prominent photography principle used in the photograph shown?=contrast>emphasis+unity<movement**mapeh/modules/qimages/arts/photog4.jpg",
+    "Which of the following is the most prominent photography principle used in the photograph shown?=emphasis>unity+rhythm<movement**mapeh/modules/qimages/arts/photog5.jpg",
+    "Which of the following is the most prominent photography principle used in the photograph shown?=pattern>contrast+balance<emphasis**mapeh/modules/qimages/arts/photog6.jpg",
+    "Which of the following refers to the distance between the nearest and the farthest objects that are still in acceptably sharp focus within an image?=depth of field>shutter speed+ISO<sensor size",
+    "Which settings would you use when photographing an object in a dark place without a flash?=higher ISO, lower shutter speed, lower f-number>lower ISO, lower shutter speed, higher f-number+higher ISO, higher shutter speed, higher f-number<lower ISO, higher shutter speed, higher f-number",
+    "Which of the following refers to the camera part labelled as 'A' in the picture?=shutter release>optical viewfinder+electronic flash<zoom lens**mapeh/modules/qimages/arts/photog7.jpg",
+    "Which of the following refers to the camera part labelled as 'B' in the picture?=microphone>control button+shutter release<focus-assist light**mapeh/modules/qimages/arts/photog7.jpg",
+    "Which of the following refers to the camera part labelled as 'C' in the picture?=focus-assist light>shooting mode dial+shutter release<microphone**mapeh/modules/qimages/arts/photog7.jpg",
+    "Which of the following refers to the camera part labelled as 'D' in the picture?=optical viewfinder>shutter release+electronic flash<zoom lens**mapeh/modules/qimages/arts/photog7.jpg",
+    "Which of the following refers to the camera part labelled as 'E' in the picture?=electronic flash>optical viewfinder+shutter release<zoom lens**mapeh/modules/qimages/arts/photog7.jpg",
+    "Which of the following refers to the camera part labelled as 'F' in the picture?=lens cover>optical viewfinder+shutter release<electronic flash**mapeh/modules/qimages/arts/photog7.jpg",
+    "Which of the following refers to the camera part labelled as 'G' in the picture?=zoom lens>optical viewfinder+shutter release<electronic flash**mapeh/modules/qimages/arts/photog7.jpg",
+];
