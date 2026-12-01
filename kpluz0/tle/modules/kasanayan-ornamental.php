@@ -1,0 +1,35 @@
+<?php
+
+$_SESSION['title'] = "Kasanayan at Kaalaman sa Pagtatanim<br/>ng Halamang Ornamental";
+
+$questions = [
+    "Ang mga halamang ornamental ay mga halamang ginagawang palamuti sa mga tahanan, paaralan, tanggapan, parke, restawran, at iba pang mga lugar.=tama>mali",
+    "Ang mga halamang matataas, may matigas na katawan, at namumunga ng mga prutas ay tinatatawag na punong prutas.=tama>mali",
+    "Ang dalawang uri ng pagpapatubo ng ornamental na halaman ay ang tuwirang pagpapatubo at di-tuwirang pagpapatubo.=tama>mali",
+    "Di-tuwirang pagpapatubo ang dapat mong gamitin kung masyadong maliliit ang mga butong iyong itatanim.=tama>mali",
+    "Sa di-tuwirang pagpapatubo, inililipat ang mga sumibol na halaman mula sa kahong punlaan patunong kamang taniman kapag nakabuo na ang mga ito ng tatlo hanggang apat na totoong dahon.=tama>mali",
+    "Ang lahat ng mga halamang ornamental ay namumulaklak.=mali>tama",
+    "Hindi maaaring ituring na ornamental ang alinmang puno.=mali>tama",
+    "Ibang-iba ang paraan ng pagpapatubo at pagpaparami ng mga ornamental na halaman sa mga halamang hindi ornamental.=mali>tama",
+    "Ang tuwirang pagpapatubo ay ginagamitan ng isang kahong punlaan kung saan itinatanim ang mga buto.=mali>tama",
+    "Ang mga halamang ornamental na nabubuhay nang nakabitin ay tinatawag na '____'.=aerial plants>aquatic plants+shrubs<herbs",
+    "Ang mga halamang ornamental na nabubuhay sa tubig ay tinatawag na '____'.=aquatic plants>aerial plants+shrubs<vines",
+    "Ang mga halamang ornamental na may matitigas na tangkay at hindi gaanong tumataas ay tinatawag na '____'.=shrubs>herbs+vines<trees",
+    "Ang mga halamang ornamental na hindi matigas ang katawan at ginagamit sa panggagamot o pagpapabuti ng kalusugan ay tinatawag na '____'.=herbs>shrubs+aquatic plants<aerial plants",
+    "Alin sa mga sumusunod ang isang halimbawa ng aerial plant?=orchid>cactus+rose<water lily",
+    "Alin sa mga sumusunod ang isang halimbawa ng aquatic plant?=water lily>cactus+fern<bougainvillea",
+    "Alin sa mga sumusunod ang isang shrub?=rose>oregano+narra<water lily",
+    "Alin sa mga sumusunod ang isang herb?=oregano>rose+bougainvillea<water lily",
+    "Ang lahat ng mga ito ay itinuturing nating mga punong prutas maliban sa alin?=acacia>mangga+duhat<santol",
+    "Ang lahat ng mga ito ay mga kapakinabangang nakukuha natin sa pagtatanim ng mga halamang ornamental maliban sa alin?=nakapagpapalala ng polusyon>nakapipigil sa pagguho ng lupa at pagbaha+nagbibigay ng lilim at sariwang hangin<napagkukunan ng dagdag na kita",
+    "Alin sa mga ito ang itinuturing na isang halamang ornamental?=gumamela>kugon+crabgrass<talahib",
+    "Ang kagamitan sa pagtatanim na minarkahan bilang 'A' sa larawan at ginagamit sa pagbubungkal ng lupa ay tinatawag na ____.=asarol>piko+kalaykay<pala**tle/modules/qimages/pagtatanim1.jpg",
+    "Ang kagamitan sa pagtatanim na minarkahan bilang 'B' sa larawan at ginagamit sa paghuhukay ng lupa ay tinatawag na ____.=piko>asarol+kalaykay<pala**tle/modules/qimages/pagtatanim1.jpg",
+    "Ang kagamitan sa pagtatanim na minarkahan bilang 'C' sa larawan at ginagamit sa pagtatanggal ng mga bato at tuyong dahon mula sa lupa ay tinatawag na ____.=kalaykay>asarol+piko<pala**tle/modules/qimages/pagtatanim1.jpg",
+    "Ang kagamitan sa pagtatanim na minarkahan bilang 'D' sa larawan at ginagamit sa paghuhukay ng lupa ay tinatawag na ____.=pala>asarol+kalaykay<piko**tle/modules/qimages/pagtatanim1.jpg",
+    "Ang kagamitan sa pagtatanim na minarkahan bilang 'A' sa larawan at ginagamit sa paglilipat o pagtatabon ng lupa ay tinatawag na ____.=trowel>itak+karet<palakol**tle/modules/qimages/pagtatanim2.jpg",
+    "Ang kagamitan sa pagtatanim na minarkahan bilang 'B' sa larawan at ginagamit sa pagputol ng mga tangkay o sanga ay tinatawag na ____.=itak>trowel+karet<palakol**tle/modules/qimages/pagtatanim2.jpg",
+    "Ang kagamitan sa pagtatanim na minarkahan bilang 'C' sa larawan at ginagamit sa pagputol ng mga matataas na damo ay tinatawag na ____.=karet>trowel+itak<palakol**tle/modules/qimages/pagtatanim2.jpg",
+    "Ang kagamitan sa pagtatanim na minarkahan bilang 'D' sa larawan at ginagamit sa pagputol ng katawan o sanga ng isang puno ay tinatawag na ____.=palakol>trowel+itak<karet**tle/modules/qimages/pagtatanim2.jpg",
+    "Ang kagamitan sa pagtatanim na minarkahan bilang 'E' sa larawan at ginagamit sa pagpapaluwag ng matigas at tigang na lupa ay tinatawag na ____.=bareta>piko+asarol<karet**tle/modules/qimages/pagtatanim2.jpg",
+];

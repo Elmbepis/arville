@@ -1,0 +1,35 @@
+<?php
+
+$_SESSION['title'] = "Kahulugan at Kahalagahan ng 'Entrepreneurship'";
+
+$questions = [
+    "Ang sigla, tiyaga, at dedikasyon ay hindi mahalaga sa pagtatrabaho ng isang entrepreneur.=mali>tama",
+    "Hindi kailangan ng tagapangasiwa ng isang negosyo ang pagkakaroon ng kasanayan at kaalaman sa produktong kanyang ipinagbibili.=mali>tama",
+    "Kung isa ka nang entrepreneur, hindi mo na kailangan pang mag-aral ng mga bagay-bagay upang lalo pang umunlad.=mali>tama",
+    "Walang gaanong naiaambag ang mga entrepreneur sa paglikha ng mga hanapbuhay sa bansang kinabibilangan niya.=mali>tama",
+    "Dapat iwasan ng isang entrepreneur ang pakikipagkumpitensya sa pamilihan laban sa iba pang mga entrepreneur dahil masama ang gawaing ito.=mali>tama",
+    "Ang isang entrepreneur na nagnanais palakihan ang kanyang kita ay dapat magsamantala sa mga mamimili sa pamamagitan ng pagtataas ng presyo ng kanyang mga ipinagbibili.=mali>tama",
+    "Ang mga entrepreneur ay nakapaghahatid ng mga bagong teknolohiya, industriya, at produkto sa pamilihan.=tama>mali",
+    "Ang mga entrepreneur ang naghahanap ng mga makabagong paraan upang mapahusay ang mga kasanayan sa kanilang produksyon.=tama>mali",
+    "Nagpapakilala ang mga entrepreneur ng mga bagong produkto sa pamilihan.=tama>mali",
+    "Ang pagiging malikhain sa paggawa ng mga bagong produkto at serbisyo ay magsisilbing bentahe ng isang entrepreneur sa kanyang mga kakumpitensya sa negosyo.=tama>mali",
+    "Ang pagpapakumbaba ay isang katangiang dapat isabuhay ng isang entrepreneur.=tama>mali",
+    "Kung isa kang entrepreneur, kailangan mo ng lakas ng loob o tibay ng dibdib upang makipagsapalaran sa negosyo.=tama>mali",
+    "Ang pagtayo sa sariling paa, na isang mahalagang katangian ng isang entrepreneur, ay tumutukoy sa pagkakaroon ng sapat na puhunan o kita upang hindi umasa sa ibang tao.=tama>mali",
+    "Ang salitang entrepreneur ay mula sa salitang 'entreprendre' na ang kahulugan ay '____'.=isagawa>negosyo+kalakal<produkto",
+    "Alin sa mga sumusunod ang tawag sa taong gumagawa ng paraan upang pagsama-samahin ang mga salik ng produksyon para makabuo ng isang produkto?=entrepreneur>investor+employer<trader",
+    "Ang ____ ay tumutukoy sa konsepto ng pagbuo at pamamahala ng isang bagong negosyo upang makakuha rito ng kita o tubo.=entrepreneurship>networking+sole proprietorship<manufacturing",
+    "Alin sa mga sumusunod ang tumutukoy sa agham at sining ng pangangalakal ng mga bagay-bagay at paglilingkod na maaaring makapagpaunlad ng kabuhayan ng isang tao?=entrepreneurship>networking+sole proprietorship<manufacturing",
+    "Alin sa mga sumusunod ang uri ng entrepreneur na may mahigpit na pagnanais na mabago at mapaganda ang lipunan, kapaligiran, edukasyon, at ekonomiya?=social>serial+lifestyle<copycat",
+    "Alin sa mga sumusunod ang uri ng entrepreneur na palaging may bagong ideya kaya hindi lang isa kundi maaaring sunud-sunod pa ang kanyang naitatayong negosyo?=serial>social+lifestyle<copycat",
+    "Alin sa mga sumusunod ang uri ng entrepreneur na nagnenegosyo lamang upang mapunan ang kanilang personal na interes at hindi upang magpayaman?=lifestyle>social+serial<copycat",
+    "Alin sa mga sumusunod ang uri ng entrepreneur na nanggagaya lamang ng mga negosyong matagumpay?=copycat>social+serial<lifestyle",
+    "Ang isang negosyanteng nakatutukoy ng mga pangangailangan ng mga mamimili at nakapagtatayo ng pabrikang nakalilikha ng mga produktong tutugon sa mga pangangailangang ito ay matatawag na isang ____ entrepreneur.=manufacturing>social+copycat<trading",
+    "Ang isang negosyanteng kumukuha ng mga tapos na produkto sa mga 'manufacturers' at ibinibenta ang mga ito nang direkta sa mga customer o sa pamamagitan ng mga 'retailers' ay matatawag na isang ____ entrepreneur.=trading>social+manufacturing<lifestyle",
+    "Ang ____ ay isang gawaing lumilikha at nagbebenta ng mga produkto o serbisyong tumutugon sa mga pangangailangan ng mga tao.=negosyo>pangangalakal+wholesaling<retailing",
+    "Ang ____ ay tumutukoy sa pagbili ng mga produkto nang bulto-bulto o maramihan upang maibenta ang mga ito sa mas mataas na presyo sa mga nagtitinda nang patingi-tingi.=wholesaling>pag-aangkat+pagluluwas<retailing",
+    "Isa kang ____ kung direkta kang nagbebenta ng mga produkto sa mga konsyumer o aktuwal na gagamit ng mga ito.=retailer>exporter+importer<wholesaler",
+    "Ang ____ ay tumutukoy sa pagpasok sa isang negosyong hindi tiyak na magtatagumpay, kung kaya kailangan muna itong pag-aralan nang malaliman upang matimbang ang oportunidad na kumita at panganib na malugi rito.=pakikipagsapalaran>pakikipagkumpitensya+pagiging malikhain<inobasyon",
+    "Ang ____ ay tumutukoy sa paggawa ng isang entrepreneur ng mga bagong produkto o mga bagong disenyo para sa mga lumang produkto.=pagiging malikhain>pakikipagsapalaran+pagtayo sa sariling paa<pakikipagkumpitensya",
+    "Ang paggamit ng mga bagong ideya o kaisipan upang makalikha ng mga bagong produkto ay tinatawag na ____.=inobasyon>pakikipagsapalaran+pakikipagkumpitensya<pangangalakal",
+];

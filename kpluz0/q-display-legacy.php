@@ -129,6 +129,12 @@ function qdl_resolve_theme($subject, $base, $moduleId, $isFreshNavigation = true
             'score_top'    => 'mapeh/images/score-top.jpg',
             'score_bottom' => 'mapeh/images/score-bottom.jpg',
         ],
+        'tle' => [
+            'prefixes'     => ['testtle'],
+            'folder'       => 'tle/modules/images/',
+            'score_top'    => 'tle/images/score-top.jpg',
+            'score_bottom' => 'tle/images/score-bottom.jpg',
+        ],
     ];
 
     if (!isset($configs[$subject])) {

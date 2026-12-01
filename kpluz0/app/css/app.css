@@ -13,13 +13,54 @@ This section defines the subjects NOT in the menu:
     display: none;
 }
 
+.app.grade-1 .subject-card:nth-child(9){
+	display: none;
+}
+
 .app.grade-2 .subject-card:nth-child(7){
     display: none;
+}
+
+.app.grade-2 .subject-card:nth-child(9){
+	display: none;
 }
 
 .app.grade-3 .subject-card:nth-child(7){
     display: none;
 }
+
+.app.grade-3 .subject-card:nth-child(9){
+	display: none;
+}
+
+.app.grade-4 .subject-card:nth-child(9){
+	display: none;
+}
+
+.app.grade-5 .subject-card:nth-child(9){
+	display: none;
+}
+
+.app.grade-6 .subject-card:nth-child(9){
+	display: none;
+}
+
+.app.grade-7 .subject-card:nth-child(9){
+	display: none;
+}
+
+.app.grade-8 .subject-card:nth-child(9){
+	display: none;
+}
+
+.app.grade-9 .subject-card:nth-child(9){
+	display: none;
+}
+
+.app.grade-10 .subject-card:nth-child(9){
+	display: none;
+}
+
 
 .app.grade-11 .subject-card:nth-child(8), 
 .app.grade-11 .subject-card:nth-child(9){
