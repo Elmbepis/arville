@@ -1,0 +1,36 @@
+<?php
+
+$_SESSION['title'] = "Mga Negosyong Pantahanan<br/>at Pampamayanan";
+
+$questions = [
+    "Kung ikaw ay nagmamanupaktura ng 'durable goods', dapat mong tiyaking ang mga ito ay matibay at mapapakinabangan nang matagal ng iyong mga kostumer.=tama>mali",
+    "Kung ikaw ay negosyante, mainam na nabibigyan mo ng payo ang mga mamimili tungkol sa produktong angkop sa kanilang pangangailangan.=tama>mali",
+    "Mahalagang magkaroon ng mga 'car repair shops' ang isang pamayanang matao at progresibo.=tama>mali",
+    "Akma sa iyo ang negosyong 'sari-sari store' kung di gaanong kalaki ang iyong puhunan at hindi ka maaaring lumabas ng inyong tahanan.=tama>mali",
+    "Ang pagtatayo ng isang pribadong paaralan sa loob ng isang pamayanang matao at progresibo ay makakatulong sa mga naninirahan dito.=tama>mali",
+    "Upang mapalago ang isang negosyong 'buy and sell', kailangan mong ibenta ang mga kalakal sa presyong mas mataas kaysa sa presyong ibinayad mo sa pagbili ng mga ito.=tama>mali",
+    "Kung magtatayo ka ng negosyo, dapat mong tiyaking may kapakinabangan sa mga mamimili ang produkto o serbisyong ibebenta mo.=tama>mali",
+    "Hindi mo kailangang isaalang-alang ang mga pangunahing pangangailangan ng mga tao sa pagpili ng iyong itatayong negosyo.=mali>tama",
+    "Kung ikaw ay negosyante, hindi mo dapat pakinggan o pansinin ang isang kostumer na pagalit na nagrereklamo tungkol sa isang produktong nabili niya sa iyo.=mali>tama",
+    "Hindi kailangan ng isang pamayanan ang negosyong nagkukumpuni ng mga sirang 'electrical appliances'.=mali>tama",
+    "Hindi dapat harapin ng isang negosyante ang isang kostumer na nagtatanong lamang at halatang hindi naman bibili.=mali>tama",
+    "Bilang negosyante, dapat mong pababain ang presyo ng iyong produkto kahit ang kapalit nito ay panganib sa kalusugan.=mali>tama",
+    "Hindi maituturing na negosyong pantahanan ang pagpapatakbo ng karinderya.=mali>tama",
+    "Ano ang tawag sa pagbebenta ng mga produkto at serbisyo sa pamamagitan ng internet?=online selling>vlogging+chatting<online auction",
+    "Kung ikaw ay may kilalang retiradong guro, alin sa mga ito ang irerekomenda mong negosyong pantahanan para sa kanya?=online tutoring>software development+vlogging<online selling",
+    "Ang lahat ng mga ito ay naaangkop na negosyo para sa mga taong nakatira malapit sa isang paaralan o unibersidad maliban sa alin?=liquor store>photocopy center+boarding house<school supply shop",
+    "Ang lahat ng mga ito ay mga negosyong madali mong mapapatakbo sa loob ng iyong tahanan maliban sa alin?=pagbuo ng mga kotse>pagbebenta ng pagkain+pananahi<pag-aalaga ng hayop",
+    "Ang lahat ng mga ito ay mga negosyong madali mong mapapatakbo sa loob ng iyong tahanan maliban sa alin?=pagtotroso>pagbebenta ng ice candy+paggawa ng basahan<sari-sari store",
+    "Ang lahat ng mga ito ay mga katangiang kailangan ng isang produkto upang magtagumpay sa pamilihan maliban sa alin?=mahirap bilhin>may wastong presyo+matibay<kapaki-pakinabang sa maraming tao",
+    "Ang lahat ng mga ito ay mga serbisyong maaari mong ialok nang madalas at paulit-ulit sa iyong mga kapitbahay maliban sa alin?=vulcanizing>paggupit ng buhok+paglalaba<pagmamanikyur",
+    "Ang lahat ng mga ito ay mga serbisyong maaari mong ialok nang madalas at paulit-ulit sa iyong mga kapitbahay maliban sa alin?=pagpipinta ng bubong>pagmamasahe+paglilinis ng bahay<car wash",
+    "Ang lahat ng mga ito ay mga produktong maaari mong ibenta nang madalas at paulit-ulit sa iyong mga kapitbahay maliban sa alin?=gulong>itlog+tinapay<turon",
+    "Ang lahat ng mga ito ay mga produktong maaari mong ibenta nang madalas at paulit-ulit sa iyong mga kapitbahay maliban sa alin?=gitara>lumpia+kakanin<saging",
+    "Anong uri ang iyong negosyo kung namimili ka ng mga prutas at gulay nang maramihan sa Divisoria at ibinebenta mo ang mga ito nang paunti-unti sa mga naninirahan sa inyong komunidad gamit ang iyong kariton?=retailing>wholesaling+importing<exporting",
+    "Ang lahat ng mga ito ay mga serbisyong maiaalok mo lamang kung mayroon kang magagamit na kompyuter o 'smartphone' maliban sa alin?=pagguhit ng portraits>vlogging+online selling<online tutoring",
+    "Kumikita ang mga 'vloggers' sa YouTube sa pamamagitan ng mga ____ sa kanilang tsanel.=patalastas>naibebentang produkto+naibebentang serbisyo<donasyon",
+    "Anong negosyo ang pinakaangkop mong itayo kung ikaw ay nakatira sa isang islang may 'beach' na dinarayo ng mga turista?=pagpaparenta ng mga tent o bangka>pagtotroso+pagtitinda ng mga dyaket<pagbebenta ng mga buhay na baka",
+    "Alin sa mga sumusunod ang negosyong HINDI kailangan ng isang karaniwang pamayanan?=landfill ng basura>ospital+palengke<paaralan",
+    "Alin sa mga sumusunod ang negosyong napatunanyang malakas sa panahon ng pandemya?=food delivery>sinehan+beauty salon<spa",
+    "Anong negosyo ang pinakaangkop mong itayo kung ikaw ay nakatira sa isang malawak na bukid?=pagtatanim at pag-aalaga ng mga hayop>panghuhuli ng mga yamang dagat+pangunguha ng mga perlas<pagpaparenta ng bangka",
+];

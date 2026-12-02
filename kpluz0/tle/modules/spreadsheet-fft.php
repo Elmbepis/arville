@@ -1,0 +1,35 @@
+<?php
+
+$_SESSION['title'] = "Paggamit ng 'Formulas' at 'Functions'<br/>sa 'Electronic Spreadsheet'";
+
+$questions = [
+    "Ang paggamit ng nakapaloob na 'functions' sa Excel ay hindi lamang nakatitipid ng oras sa pagkakalkula kundi nakakapagpataas din ito ng kawastuan sa resulta.=tama>mali",
+    "Ang lahat ng mga sumusunod ay mga 'functions' sa Excel na ginagamit para sa datos na teksto maliban sa ____.=Ceiling>Concatenate+Find<Exact",
+    "Ang lahat ng mga sumusunod ay mga 'functions' sa Excel na ginagamit para sa datos na teksto maliban sa ____.=Round>Replace+Rept<Len",
+    "Ang lahat ng mga sumusunod ay mga 'functions' sa Excel na ginagamit para sa mga numero maliban sa ____.=Lower>Mod+Permut<Power",
+    "Sa Excel, HINDI maaaring gumawa ng sari-saring kalkulasyon sa mga nilalamang datos ng isang hanay ng mga 'cells'.=mali>tama",
+    "Alin sa mga sumusunod ang 'spreadsheet application' na binuo ng kumpanyang Microsoft?=MS Excel>MS PowerPoint+MS Outlook<MS Word",
+    "Sa Excel, ang bawat indibidwal na 'spreadsheet' na binubuo ng 'cells' na nakaayos sa 'rows' at 'columns' ay tinatawag na ____.=worksheet>document+table<template",
+    "Sa pangkalahatan, alin sa mga sumusunod ang pinakabihirang makita sa mga pangkaraniwang 'worksheets' sa Excel?=charts>labels+values<formulas",
+    "Ang lahat ng mga sumusunod ay karaniwang nagagawa ng isang 'electronic spreadsheet' maliban sa alin?=magbago ng awdyo>mag-organisa ng mga datos+maghambing ng mga datos<gumawa ng mga kalkulasyon",
+    "Ang ____ ng isang 'function' sa 'electronic spreadsheet' ay tumutukoy sa tamang pagbabaybay at pagkakaayos ng mga 'keywords', simbolo, at 'arguments' nito.=syntax>logic+formula<operation",
+    "Ang interseksyon ng isang kolum at isang hilera sa 'spreadsheet' ay tinatawag na ____.=cell>formula bar+value<junction",
+    "Sa isang spreadsheet, aling uri ng datos ang maaaring dumaan sa mga kalkulasyon ng isang 'formula'?=numeric>Boolean+text<null",
+    "Sa isang spreadsheet, aling uri ng datos ang maaaring magkaroon ng resultang 'true' o 'false' lamang?=Boolean>numeric+text<null",
+    "Alin sa mga sumusunod ang tumutukoy sa isang ekspresyong nagkakalkula ng nilalaman ng isang 'cell' batay sa mga datos na nilalaman ng ibang 'cells'?=formula>summation+function<reference",
+    "Sa Excel, alin sa mga sumusunod ang nagpapakita ng nakatagong 'value' o 'formula' sa aktibong 'cell' ng isang 'spreadsheet'?=formula bar>name box+title bar<menu bar",
+    "Alin sa mga sumusunod ang tumutukoy sa isang biswal na representasyon ng mga datos sa isang 'worksheet' na nagbibigay ng mas malalim na pagkakaunawa sa kahulugan ng mga datos na ito?=chart>table+formula<function",
+    "Alin sa mga sumusunod ang wastong 'function' na magbibigay ng suma ng mga datos na nilalaman ng mga 'cells' na A2 hanggang A9?=&#61;Sum(A2:A9)>&#61;Sum(A2 to A9)+&#61;Sum(A2-A9)<&#61;Sum{A2:A9}",
+    "Alin sa mga sumusunod ang tumutukoy sa isang de-kahong pormulang nakapaloob na sa Excel na ang gamit ay gumawa ng mga kalkulasyon sa isang partikular na paraang batay sa nilalamang 'arguments' nito?=function>chart+table<reference",
+    "Sa Excel, alin sa mga sumusunod ang nagsusuma ng mga datos na nilalaman ng magkakasunod na 'cells' upang ipakita ang resulta sa ilalim ng mga naturang 'cells'?=AutoSum>SumProduct+Count<Average",
+    "Anong 'function' sa Excel ang nagkakalkula ng 'arithmetic mean' ng mga datos na nilalaman ng isang grupo ng mga 'cells'?=Average>SumProduct+AveDev<Abs",
+    "Alin sa mga sumusunod ang 'function' na nagbibigay ng bahaging 'integer' ng resulta ng isang dibisyon?=Quotient>Round+Mod<Int",
+    "Alin sa mga sumusunod ang 'function' na nagbibigay ng 'remainder' ng isang dibisyon?=Mod>Mode+Quotient<DCount",
+    "Alin sa mga sumusunod na 'function' sa Excel ang HINDI ginagamitan ng anumang 'argument'?=Rand>Asin+Rank<Time",
+    "Alin sa mga sumusunod na 'function' sa Excel ang HINDI nagbibigay ng resultang Boolean?=ISPMT>ISOdd+ISNumber<ISText",
+    "Pag ginamit mo ang 'function' na ____ sa argumentong -999, magbibigay ito ng resultang 999.=Abs>Asc+Atan<Acot",
+    "Ang 'function' na ____ ay ginagamit upang i-'round down' ang isang numero sa pinakamalapit na 'integer'.=Int>Round+RoundDown<RTD",
+    "Ang 'function' na ____ ay magbibigay ng isang 'random' na numero sa pagitan ng 0 at 1.=Rand>RandArray+RandBetween<Randomize",
+    "Anong simbolo ang inilalagay sa unahan ng isang 'formula' upang magawa nito nang tama ang kinakailangang kalkulasyon?=equality sign>plus sign+asterisk<hashtag",
+    "Alin sa mga sumusunod ang 'function' na nagbibigay ng pinakamalaking numero mula sa isang grupo ng mga numerikal na datos?=Max>Mode+Min<Mod",
+];
