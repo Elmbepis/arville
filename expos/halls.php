@@ -9,10 +9,10 @@ function escape(string $value): string
 $industryNames = [
     1 => 'Food and Beverage',
     2 => 'Real Estate',
-    3 => 'Business Franchises',
-    4 => 'Home Furnishings',
-    5 => 'Hospitality',
-    6 => 'Electric Vehicles',
+    3 => 'Home Furnishings',
+    4 => 'Hospitality',
+    5 => 'Business Franchise',
+    6 => 'Electric Vehicle',
 ];
 $industryId = filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT);
 $heading = 'Trade Halls';
@@ -22,7 +22,7 @@ if (!is_int($industryId) || !isset($industryNames[$industryId])) {
     http_response_code(404);
     $message = 'Industry not found. Choose an industry from the homepage.';
 } else {
-    $heading = $industryNames[$industryId] . ' Trade Halls';
+    $heading = $industryNames[$industryId] . ' Expos';
     try {
 		$configPath = getenv('EXPOZ365_DB_CONFIG') ?: 'F:/xampp/expoz365-db.php';
         if (!is_readable($configPath)) {

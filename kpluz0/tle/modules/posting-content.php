@@ -1,0 +1,35 @@
+<?php
+
+$_SESSION['title'] = "Posting Content on Blogs and Wikis";
+
+$questions = [
+    "You should never ever copy other people's works and present them as your own.=true>false",
+    "The content of any wiki, in general, can be edited by nearly anyone from any web browser, allowing the sharing of information and collaboration among its own users.=true>false",
+    "When going online, you should make sure that all your personal information and passwords are kept private.=true>false",
+    "Blogging can be a fun-filled activity while giving the bloggers a chance to develop their own creativity.=true>false",
+    "If a wiki page is semi-protected against vandalism, only established, registered users of the wiki can edit it.=true>false",
+    "Every piece of information posted online in a wiki is true and reliable.=false>true",
+    "Wikis do not encourage creative collaboration among individuals from different parts of the world.=false>true",
+    "The content of any wiki is created and managed solely by a particular entity, organization, or group of people.=false>true",
+    "Blogging doesn't provide opportunities for ordinary people to share their own thoughts, feelings, opinions, and experiences.=false>true",
+    "Like wikis, blogs can also be edited by anyone who has a web browser.=false>true",
+    "What do you think the webpage shown is used for?=for editing a wiki entry>for deleting a wiki entry+for editing a blog post<for deleting a blog post**tle/modules/qimages/posting1.jpg",
+    "Which of the following refers to a collaborative web tool whose content is created, edited, and managed by its own users or audience using any web browser?=wiki>blog+podcast<meme",
+    "Which of the following refers to a personal online journal that contains short entries written and updated by a single individual?=blog>wiki+podcast<vlog",
+    "The word 'wiki' comes from the word 'wikiwiki' which means ____ in Hawaiian.=quick>easy+information<online",
+    "The first wiki is ____, which was launched on 25 March 1995 by its inventor, programmer ____.=WikiWikiWeb, Ward Cunningham>WikiWikiWeb, Marc Andreessen+WikiWikiWorld, Ward Cunningham<WikiWikiWorld, Marc Andreessen",
+    "Someone who runs and manages a blog is called a ____.=blogger>poser+influencer<vlogger",
+    "Collaboratively edited via a wiki, ____ is an online multilingual dictionary that contains meanings, etymologies, and pronunciations of words.=Wiktionary>WikiTravel+Wikiquote<Wikiversity",
+    "Today, the biggest and most popular wiki in the world is ____.=Wikipedia>Wikia+Wikihow<Wiktionary",
+    "Which of the following is the wiki site that supports learning communities, their learning materials, and resulting activities by offering tutorials and other materials for the fostering of learning?=Wikiversity>Wiktionary+Wikia<Wikipedia",
+    "What type of blog includes writings about the blogger's own experiences and opinions on travel, music, health, and lifestyle?=personal>business+educational<commercial",
+    "What type of blog is being used by professionals as a platform to share their expertise and by companies to achieve greater customer engagement?=business>educational+personal<entertainment",
+    "If you are an expert on a certain topic and you want to regularly share your ideas and opinions about it online through writing, then you should ____.=start a blog>make a wiki entry+edit a wiki entry<start a vlog",
+    "If you want to regularly share online with other people what happens in your life from time to time through personal videos, then you should ____.=start a vlog>make a wiki entry+edit a wiki entry<start a blog",
+    "Which of the following websites should you use to publish your own vlogs?=YouTube>Blogger+Wikipedia<Twitter",
+    "All of the following websites were designed to be used for blogging except ____.=YouTube>WordPress+Wix<Blogger",
+    "Shown in the picture is the upper right portion of a typical Wikipedia page. What is the color of the arrow pointing to the tab that you need to click on if you want to modify or change something in a Wikipedia page that you are already reading?=blue>red+purple<green**tle/modules/qimages/posting2.jpg",
+    "Shown in the picture is the upper right portion of a typical Wikipedia page. What is the color of the arrow pointing to the tab that you need to click on if you want to see the past revisions of a Wikipedia page that you are reading?=purple>red+blue<green**tle/modules/qimages/posting2.jpg",
+    "Shown in the picture is the upper right portion of a typical Wikipedia page. What is the color of the arrow pointing to the tab that you need to click on if you want to look for a certain topic in Wikipedia?=green>red+blue<purple**tle/modules/qimages/posting2.jpg",
+    "Which of the following refers to a simplified markup language that is used to format and structure text and other data in a Wikipedia page?=wikitext>wikitags+wikimarkup<wikicode",
+];

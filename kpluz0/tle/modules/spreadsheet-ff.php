@@ -1,0 +1,36 @@
+<?php
+
+$_SESSION['title'] = "Using Formulas and Functions<br/>in an Electronic Spreadsheet";
+
+$questions = [
+    "Using the built-in functions of Excel not only saves time in the execution of the needed calculations, but also increases the accuracy of the results.=true>false",
+    "In Excel, it is NOT possible to find the mean of the values contained in a range of cells.=false>true",
+    "Which of the following is the spreadsheet developed by Microsoft that features calculation functions, graphing tools, pivot tables, and macro programming?=MS Excel>MS PowerPoint+MS Outlook<MS Word",
+    "In Excel, each individual spreadsheet made up of cells organized in rows and columns is known as the ____.=worksheet>document+table<template",
+    "In general, which of the following is LEAST commonly found in typical Excel worksheets?=charts>labels+values<formulas",
+    "A typical electronic spreadsheet does all of the following except ____.=edit audio clips>organize data+sort data<make calculations",
+    "The ____ of a function in an electronic spreadsheet refers to the correct spelling and arrangement of its keywords, symbols, and arguments.=syntax>logic+formula<operation",
+    "The intersection of a column and a row in a spreadsheet is called a ____.=cell>formula bar+value<junction",
+    "In a spreadsheet, which type of data may undergo mathematical operations using formulas?=numeric>Boolean+text<null",
+    "In a spreadsheet, which type of data may only have a value of either 'true' or 'false'?=Boolean>numeric+text<null",
+    "In an electronic spreadsheet, a ____ is an expression that calculates the value of a cell, typically based on the values of other cells.=formula>summation+function<reference",
+    "In Excel, it is the ____ that displays the value or formula stored in the active cell of a spreadsheet.=formula bar>name box+title bar<menu bar",
+    "Which of the following is a visual representation of data from a worksheet that can bring a better understanding of the meaning of the data?=chart>table+formula<function",
+    "Which of the following would give the sum of the values in cells A2 to A9?=&#61;Sum(A2:A9)>&#61;Sum(A2 to A9)+&#61;Sum(A2-A9)<&#61;Sum{A2:A9}",
+    "In Excel, a ____ is a predefined and ready-to-use formula that performs specific calculations in a particular order based on the specified values of its parameters or arguments.=function>chart+table<reference",
+    "In Excel, which of the following functions adds together a range of cells and displays the total in the cell below the selected range?=AutoSum>SumProduct+Count<Average",
+    "What do you call the function in Excel that returns the sum of the products of corresponding array values?=SumProduct>AutoSum+Product<SumSQ",
+    "All of the following are Excel functions that are used for text data except ____.=Ceiling>Concatenate+Find<Exact",
+    "All of the following are Excel functions that are used for text data except ____.=Round>Replace+Rept<Len",
+    "All of the following are Excel functions that are used for numerical data except ____.=Lower>Mod+Permut<Power",
+    "Which function in Excel calculates the arithmetic mean of the values contained by a given group of cells?=Average>SumProduct+AveDev<Abs",
+    "If you want to convert a number in Excel into a text string that follows a particular format, which of the following functions should you use?=Text>IsText+Match<NumberValue",
+    "The ____ function returns the integer portion of the result of a division.=Quotient>Round+Mod<Int",
+    "The ____ function returns the remainder after a number is divided by another number.=Mod>Mode+Quotient<DCount",
+    "If you want to know what the result would be if the number 9 is multiplied by itself 19 times, which of the following Excel functions would you use?=Power>Round+Mod<Exp",
+    "The ____ function returns a random number between 0 and 1.=Rand>RandArray+RandBetween<Randomize",
+    "The ____ function is used to round a number down to the nearest integer.=Int>Round+RoundDown<RTD",
+    "All of the following are Excel functions that return a Boolean result except ____.=ISPMT>ISOdd+ISNumber<ISText",
+    "If you use the ____ function with an argument equal to -999, it would return a result equal to 999.=Abs>Asc+Atan<Acot",
+    "All of the following Excel functions have at least one argument except which one?=Rand>Asin+Rank<Time",
+];

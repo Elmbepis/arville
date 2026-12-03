@@ -2,10 +2,10 @@
 $industries = [
  [2,'Real Estate','real-estate','PROPERTY & DEVELOPMENT','Explore residential developments, investment opportunities and modern living spaces.'],
  [6,'Electric Vehicles','electric-vehicles','MOBILITY & INNOVATION','Discover electric vehicles, sustainable transport solutions and the future of mobility.'],
- [3,'Business Franchises','business-franchises','ENTREPRENEURSHIP & INVESTMENT','Explore franchise concepts, established business models and opportunities for entrepreneurs.'],
- [5,'Hospitality','hospitality','TRAVEL & LEISURE','Discover exceptional hotels, resorts and inspiring destinations for business and leisure.'],
+ [5,'Business Franchises','business-franchises','ENTREPRENEURSHIP & INVESTMENT','Explore franchise concepts, established business models and opportunities for entrepreneurs.'],
+ [4,'Hospitality','hospitality','TRAVEL & LEISURE','Discover exceptional hotels, resorts and inspiring destinations for business and leisure.'],
  [1,'Food and Beverage','food-beverage','FOOD & CONSUMER PRODUCTS','Discover distinctive food products, refreshing beverages and emerging consumer brands.'],
- [4,'Home Furnishings','home-furnishings','DESIGN & LIFESTYLE','Explore elegant furniture, lighting and interior solutions for contemporary living.']
+ [3,'Home Furnishings','home-furnishings','DESIGN & LIFESTYLE','Explore elegant furniture, lighting and interior solutions for contemporary living.']
 ]; // IDs match worlds.industry.
 function h($s){return htmlspecialchars((string)$s,ENT_QUOTES,'UTF-8');}
 $ready=is_file(__DIR__.'/dashboard.php');
