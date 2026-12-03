@@ -24,7 +24,11 @@ if (!is_int($industryId) || !isset($industryNames[$industryId])) {
 } else {
     $heading = $industryNames[$industryId] . ' Expos';
     try {
-		$configPath = getenv('EXPOZ365_DB_CONFIG') ?: 'F:/xampp/expoz365-db.php';
+		$configPath = getenv('EXPOZ365_DB_CONFIG') ?: (
+    PHP_OS_FAMILY === 'Windows'
+        ? 'F:/xampp/expoz365-db.php'
+        : '/var/www/expoz365-db.php'
+);
         if (!is_readable($configPath)) {
             throw new RuntimeException('Directory database configuration is unavailable.');
         }
