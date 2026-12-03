@@ -104,7 +104,12 @@ if (!is_int($industryId) || !isset($industryNames[$industryId])) {
         .enter { display: flex; justify-content: space-between; gap: 12px; margin-top: auto; border-top: 1px solid #e6dfd3; padding-top: 14px; font-weight: bold; }
         .hall:hover .enter { color: #80541b; }
         .message { max-width: 58ch; margin: 0; padding: 20px 24px; border: 1px solid #d9c49e; border-radius: 12px; background: #fff; }
-    </style>
+.hall h2,
+.hall h3 {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+}    </style>
 </head>
 <body>
     <header>
