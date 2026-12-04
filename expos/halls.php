@@ -13,6 +13,9 @@ $industryNames = [
     4 => 'Hospitality',
     5 => 'Business Franchise',
     6 => 'Electric Vehicle',
+    7 => 'Fashion and Apparel',
+    8 => 'Beauty and Wellness',
+    9 => 'Sports, Pets, and Hobbies',
 ];
 $industryId = filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT);
 $heading = 'Trade Halls';
