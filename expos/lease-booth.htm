@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en-PH">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Compare Expoz365 virtual booth rates for 2, 6, and 12 months. Choose cash or x-deal.">
+    <title>Lease a Booth | Expoz365</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --navy: #06192c;
+            --ink: #10263d;
+            --gold: #e5bd79;
+            --paper: #edf0f4;
+            --muted: #45576a;
+        }
+
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 Arial, Helvetica, sans-serif; }
+        a { color: inherit; }
+        a:focus-visible { outline: 3px solid #aa792f; outline-offset: 5px; }
+        fieldset { min-inline-size: 0; margin: 0; padding: 0; border: 0; }
+        .wrap { width: min(1080px, 92%); margin-inline: auto; }
+        .hero {
+            color: #fff;
+            background: radial-gradient(ellipse at 85% 65%, #22547c 0%, transparent 56%),
+                        linear-gradient(120deg, var(--navy), #102e4c);
+            border-bottom: 2px solid var(--gold);
+        }
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            padding-block: 22px;
+            border-bottom: 1px solid #e5bd7944;
+        }
+        .brand {
+            color: white;
+            font: bold clamp(25px, 5vw, 34px)/1 Arial, Helvetica, sans-serif;
+            letter-spacing: -.04em;
+            text-decoration: none;
+        }
+        .brand span { color: var(--gold); }
+        .back { color: #ffe2ac; font-size: .875rem; text-underline-offset: .22em; }
+        .hero-copy { padding-block: clamp(44px, 8vw, 90px); text-align: center; }
+        h1, h2 { font-family: Georgia, serif; font-weight: 400; }
+        h1 { margin: 0; color: #fff0d6; font-size: clamp(2.55rem, 7vw, 5rem); line-height: 1.1; }
+        .hero-copy p { margin: 16px auto 0; color: #dfebf6; font-size: clamp(1rem, 2vw, 1.15rem); }
+        main { padding-block: clamp(32px, 6vw, 62px); }
+        legend, h2 { font: 400 clamp(1.55rem, 4vw, 2.1rem)/1.2 Georgia, serif; }
+        legend { margin-bottom: 16px; }
+        .plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+        .choice {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: clamp(16px, 3vw, 24px);
+            border: 1px solid #aebac6;
+            border-radius: 12px;
+            background: white;
+            cursor: pointer;
+        }
+        .choice:hover { border-color: #8a621f; }
+        .choice:has(input:checked) { border-color: #956923; background: #fffaf0; box-shadow: inset 0 0 0 1px #956923; }
+        .choice:focus-within { outline: 3px solid #aa792f; outline-offset: 3px; }
+        input[type=radio] { flex: none; width: 17px; height: 17px; margin: .25rem 0 0; accent-color: #1b486b; }
+        .choice-text { display: grid; gap: 4px; }
+        .term { font-weight: 700; }
+        .price { font: 400 clamp(1.65rem, 3.2vw, 2.5rem)/1.1 Georgia, serif; font-variant-numeric: lining-nums; }
+        .units, .detail { color: var(--muted); font-size: .9rem; }
+        .details { display: grid; grid-template-columns: 1.5fr 1fr; gap: 24px; align-items: stretch; margin-top: 34px; }
+        .methods { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .methods .choice { padding: 16px; }
+        .summary { padding: 22px; color: white; background: #102e4c; border: 1px solid #a77831; border-radius: 12px; }
+        .summary h2 { margin: 0 0 12px; color: #fff0d6; font-size: 1.45rem; }
+        .summary p { margin: 0; }
+        .summary .total { margin-top: 7px; color: #ffe2ac; font: 400 2.15rem/1.15 Georgia, serif; }
+        .summary .units { color: #d4e0ec; }
+        .summary .note { margin-top: 12px; font-size: .9rem; color: #d4e0ec; }
+        .intro { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 38px; }
+        .intro section, .application { background: #fff; padding: clamp(18px, 4vw, 30px); border: 1px solid #cbd4de; border-radius: 12px; }
+        .intro h2, .application h2 { margin: 0 0 12px; }
+        .intro p, .intro ol, .application p { margin: 0; }
+        .intro ol { padding-left: 1.3em; }
+        .intro li + li { margin-top: 5px; }
+        .intro a { text-underline-offset: .18em; }
+        .application { margin-top: 30px; }
+        .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 20px 0; }
+        .field { display: grid; gap: 5px; font-weight: bold; }
+        .wide { grid-column: 1 / -1; }
+        .field input, .field textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #8294a7;
+            border-radius: 6px;
+            background: #fff;
+            color: var(--ink);
+            font: inherit;
+            font-weight: normal;
+        }
+        .field input:focus-visible, .field textarea:focus-visible, button:focus-visible {
+            outline: 3px solid #aa792f;
+            outline-offset: 2px;
+        }
+        .field textarea { resize: vertical; }
+        button {
+            padding: 11px 23px;
+            border: 1px solid #98702f;
+            border-radius: 24px;
+            background: linear-gradient(#f9e6bd, #d9ae65);
+            color: var(--navy);
+            font: bold 1rem Arial, sans-serif;
+            cursor: pointer;
+        }
+        .application .detail { margin-bottom: 15px; }
+        footer { padding: 21px 0; text-align: center; background: var(--navy); color: #d4e0ec; font-size: .85rem; }
+        @media (max-width: 740px) { .details, .intro { grid-template-columns: 1fr; } }
+        @media (max-width: 580px) { .plans, .methods, .fields { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+<header class="hero">
+    <div class="wrap">
+        <nav class="nav" aria-label="Main navigation">
+            <a class="brand" href="index.php" aria-label="Expoz365 home">Expoz<span>365</span></a>
+            <a class="back" href="index.php#partner">Back to Expoz365</a>
+        </nav>
+        <div class="hero-copy">
+            <h1>Lease a Booth</h1>
+            <p>Showcase your business in an Expoz365 virtual trade hall.</p>
+        </div>
+    </div>
+</header>
+
+<main class="wrap">
+    <div class="intro">
+        <section>
+            <h2>What an online booth offers</h2>
+            <p>Choose a trade hall that fits your business so visitors browsing your industry can discover you.
+                Your booth gives you a place to showcase products, display promotional materials, and share ways for
+                interested buyers to contact you. Visitors can explore it from anywhere during your lease.</p>
+        </section>
+        <section>
+            <h2>How to sign up</h2>
+            <ol>
+                <li><a href="index.php#halls" target="_blank" rel="noopener">Browse the trade halls (opens in a new tab)</a> and choose where you’d like to exhibit.</li>
+                <li>Select a lease term and choose cash or x-deal.</li>
+                <li>Submit your business and contact details. The Expoz365 team can use them to confirm booth availability and discuss the arrangement.</li>
+            </ol>
+        </section>
+    </div>
+
+    <form action="submit-booth-signup.php" method="post" accept-charset="UTF-8">
+    <fieldset>
+        <legend>Choose a lease term</legend>
+        <div class="plans">
+            <label class="choice">
+                <input type="radio" name="term" value="12" data-price="₱12,000" checked>
+                <span class="choice-text">
+                    <span class="term">12 months</span>
+                    <span class="price">₱12,000</span>
+                    <span class="units">per booth for the full term</span>
+                </span>
+            </label>
+            <label class="choice">
+                <input type="radio" name="term" value="6" data-price="₱7,200">
+                <span class="choice-text">
+                    <span class="term">6 months</span>
+                    <span class="price">₱7,200</span>
+                    <span class="units">per booth for the full term</span>
+                </span>
+            </label>
+            <label class="choice">
+                <input type="radio" name="term" value="2" data-price="₱3,000">
+                <span class="choice-text">
+                    <span class="term">2 months</span>
+                    <span class="price">₱3,000</span>
+                    <span class="units">per booth for the full term</span>
+                </span>
+            </label>
+        </div>
+    </fieldset>
+
+    <div class="details">
+        <fieldset>
+            <legend>Choose a payment method</legend>
+            <div class="methods">
+                <label class="choice">
+                    <input type="radio" name="payment" value="Cash" checked>
+                    <span class="choice-text">
+                        <span class="term">Cash</span>
+                        <span class="detail">Pay the listed lease rate in Philippine pesos.</span>
+                    </span>
+                </label>
+                <label class="choice">
+                    <input type="radio" name="payment" value="X-deal">
+                    <span class="choice-text">
+                        <span class="term">X-deal</span>
+                        <span class="detail">Arrange a trade in goods or services for the booth lease.</span>
+                    </span>
+                </label>
+            </div>
+        </fieldset>
+        <section class="summary" aria-labelledby="summary-title">
+            <h2 id="summary-title">Your selection</h2>
+            <div role="status" aria-atomic="true">
+                <p id="selection">12 months · Cash</p>
+                <p class="total" id="total">₱12,000</p>
+                <p class="units" id="units">lease price per booth</p>
+            </div>
+            <p class="note">Your selected term and payment preference will be included in the request.</p>
+        </section>
+    </div>
+    <section class="application" aria-labelledby="application-title">
+        <h2 id="application-title">Booth sign-up</h2>
+        <p>Enter the name of your chosen trade hall and your contact details.</p>
+        <div class="fields">
+            <label class="field wide">Preferred Trade Hall
+                <input name="trade_hall" type="text" maxlength="160" required>
+            </label>
+            <label class="field">Full Name
+                <input name="full_name" type="text" autocomplete="name" maxlength="120" required>
+            </label>
+            <label class="field">Email Address
+                <input name="email" type="email" autocomplete="email" maxlength="254" required>
+            </label>
+            <label class="field">Phone Number
+                <input name="phone" type="tel" autocomplete="tel" maxlength="40" required>
+            </label>
+            <label class="field">Business Name
+                <input name="business_name" type="text" autocomplete="organization" maxlength="160" required>
+            </label>
+            <label class="field wide">Additional Information (optional)
+                <textarea name="additional_information" rows="5" maxlength="2000" placeholder="Tell us what you’d like to exhibit or describe your proposed x-deal."></textarea>
+            </label>
+        </div>
+        <p class="detail">Your details will be saved so the Expoz365 team can follow up on your booth request.</p>
+        <button type="submit">Submit booth sign-up</button>
+    </section>
+    </form>
+</main>
+
+<footer>&copy; Expoz365</footer>
+
+<script>
+    const selection = document.getElementById('selection');
+    const total = document.getElementById('total');
+    const units = document.getElementById('units');
+
+    function updateSelection() {
+        const term = document.querySelector('input[name="term"]:checked');
+        const payment = document.querySelector('input[name="payment"]:checked');
+        selection.textContent = term.value + ' months · ' + payment.value;
+        total.textContent = term.dataset.price;
+        units.textContent = payment.value === 'X-deal' ? 'listed lease value per booth' : 'lease price per booth';
+    }
+
+    document.querySelectorAll('input[type="radio"]').forEach(input => {
+        input.addEventListener('change', updateSelection);
+    });
+    window.addEventListener('pageshow', updateSelection);
+</script>
+</body>
+</html>
