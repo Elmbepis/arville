@@ -89,7 +89,7 @@
         .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 20px 0; }
         .field { display: grid; gap: 5px; font-weight: bold; }
         .wide { grid-column: 1 / -1; }
-        .field input, .field textarea {
+        .field input, .field select, .field textarea {
             width: 100%;
             padding: 10px 12px;
             border: 1px solid #8294a7;
@@ -99,7 +99,7 @@
             font: inherit;
             font-weight: normal;
         }
-        .field input:focus-visible, .field textarea:focus-visible, button:focus-visible {
+        .field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible, button:focus-visible {
             outline: 3px solid #aa792f;
             outline-offset: 2px;
         }
@@ -214,10 +214,21 @@
     </div>
     <section class="application" aria-labelledby="application-title">
         <h2 id="application-title">Booth sign-up</h2>
-        <p>Enter the name of your chosen trade hall and your contact details.</p>
+        <p>Select your preferred trade hall and enter your contact details.</p>
         <div class="fields">
             <label class="field wide">Preferred Trade Hall
-                <input name="trade_hall" type="text" maxlength="160" required>
+                <select name="trade_hall" required>
+                    <option value="" selected disabled>Select a trade hall</option>
+                    <option value="1">Food and Beverage</option>
+                    <option value="2">Real Estate</option>
+                    <option value="3">Home Furnishings</option>
+                    <option value="4">Hospitality</option>
+                    <option value="5">Business Franchise</option>
+                    <option value="6">Electric Vehicle</option>
+                    <option value="7">Fashion and Apparel</option>
+                    <option value="8">Beauty and Wellness</option>
+                    <option value="9">Sports, Pets, and Hobbies</option>
+                </select>
             </label>
             <label class="field">Full Name
                 <input name="full_name" type="text" autocomplete="name" maxlength="120" required>

@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Compare Expoz365 virtual booth rates for 2, 6, and 12 months. Choose cash or x-deal.">
+    <meta name="description" content="Compare Expoz365 virtual booth rates for 3, 6, and 12 months. Choose cash or x-deal.">
     <title>Lease a Booth | Expoz365</title>
     <style>
         :root {
@@ -89,7 +89,7 @@
         .fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 20px 0; }
         .field { display: grid; gap: 5px; font-weight: bold; }
         .wide { grid-column: 1 / -1; }
-        .field input, .field textarea {
+        .field input, .field select, .field textarea {
             width: 100%;
             padding: 10px 12px;
             border: 1px solid #8294a7;
@@ -99,7 +99,7 @@
             font: inherit;
             font-weight: normal;
         }
-        .field input:focus-visible, .field textarea:focus-visible, button:focus-visible {
+        .field input:focus-visible, .field select:focus-visible, .field textarea:focus-visible, button:focus-visible {
             outline: 3px solid #aa792f;
             outline-offset: 2px;
         }
@@ -146,36 +146,36 @@
             <ol>
                 <li><a href="index.php#halls" target="_blank" rel="noopener">Browse the trade halls (opens in a new tab)</a> and choose where you’d like to exhibit.</li>
                 <li>Select a lease term and choose cash or x-deal.</li>
-                <li>Submit your business and contact details. The Expoz365 team can use them to confirm booth availability and discuss the arrangement.</li>
+                <li>Submit your business and contact details. The Expoz365 team can use them to confirm booth availability and contact you to discuss the arrangement.</li>
             </ol>
         </section>
     </div>
 
-    <form action="submit-booth-signup.php" method="post" accept-charset="UTF-8">
+    <form action="submit-signup.php" method="post" accept-charset="UTF-8">
     <fieldset>
         <legend>Choose a lease term</legend>
         <div class="plans">
             <label class="choice">
-                <input type="radio" name="term" value="12" data-price="₱12,000" checked>
+                <input type="radio" name="term" value="12" data-price="USD 200" checked>
                 <span class="choice-text">
                     <span class="term">12 months</span>
-                    <span class="price">₱12,000</span>
+                    <span class="price">USD 200</span>
                     <span class="units">per booth for the full term</span>
                 </span>
             </label>
             <label class="choice">
-                <input type="radio" name="term" value="6" data-price="₱7,200">
+                <input type="radio" name="term" value="6" data-price="USD 120">
                 <span class="choice-text">
                     <span class="term">6 months</span>
-                    <span class="price">₱7,200</span>
+                    <span class="price">USD 120</span>
                     <span class="units">per booth for the full term</span>
                 </span>
             </label>
             <label class="choice">
-                <input type="radio" name="term" value="2" data-price="₱3,000">
+                <input type="radio" name="term" value="3" data-price="USD 75">
                 <span class="choice-text">
-                    <span class="term">2 months</span>
-                    <span class="price">₱3,000</span>
+                    <span class="term">3 months</span>
+                    <span class="price">USD 75</span>
                     <span class="units">per booth for the full term</span>
                 </span>
             </label>
@@ -190,7 +190,7 @@
                     <input type="radio" name="payment" value="Cash" checked>
                     <span class="choice-text">
                         <span class="term">Cash</span>
-                        <span class="detail">Pay the listed lease rate in Philippine pesos.</span>
+                        <span class="detail">Pay the listed lease rate in US dollars or its equivalent in Philippine pesos.</span>
                     </span>
                 </label>
                 <label class="choice">
@@ -206,18 +206,29 @@
             <h2 id="summary-title">Your selection</h2>
             <div role="status" aria-atomic="true">
                 <p id="selection">12 months · Cash</p>
-                <p class="total" id="total">₱12,000</p>
-                <p class="units" id="units">lease price per booth</p>
+                <p class="total" id="total">USD 200</p>
+                <p class="units" id="units">full-term lease price per booth</p>
             </div>
             <p class="note">Your selected term and payment preference will be included in the request.</p>
         </section>
     </div>
     <section class="application" aria-labelledby="application-title">
         <h2 id="application-title">Booth sign-up</h2>
-        <p>Enter the name of your chosen trade hall and your contact details.</p>
+        <p>Select your preferred trade hall and enter your contact details.</p>
         <div class="fields">
             <label class="field wide">Preferred Trade Hall
-                <input name="trade_hall" type="text" maxlength="160" required>
+                <select name="trade_hall" required>
+                    <option value="" selected disabled>Select a trade hall</option>
+                    <option value="1">Food and Beverage</option>
+                    <option value="2">Real Estate</option>
+                    <option value="3">Home Furnishings</option>
+                    <option value="4">Hospitality</option>
+                    <option value="5">Business Franchise</option>
+                    <option value="6">Electric Vehicle</option>
+                    <option value="7">Fashion and Apparel</option>
+                    <option value="8">Beauty and Wellness</option>
+                    <option value="9">Sports, Pets, and Hobbies</option>
+                </select>
             </label>
             <label class="field">Full Name
                 <input name="full_name" type="text" autocomplete="name" maxlength="120" required>
@@ -232,7 +243,7 @@
                 <input name="business_name" type="text" autocomplete="organization" maxlength="160" required>
             </label>
             <label class="field wide">Additional Information (optional)
-                <textarea name="additional_information" rows="5" maxlength="2000" placeholder="Tell us what you’d like to exhibit or describe your proposed x-deal."></textarea>
+                <textarea name="additional_information" rows="5" maxlength="2000" placeholder="Tell us what you’d like to exhibit or describe your proposed x-deal (if applicable)."></textarea>
             </label>
         </div>
         <p class="detail">Your details will be saved so the Expoz365 team can follow up on your booth request.</p>
@@ -253,7 +264,7 @@
         const payment = document.querySelector('input[name="payment"]:checked');
         selection.textContent = term.value + ' months · ' + payment.value;
         total.textContent = term.dataset.price;
-        units.textContent = payment.value === 'X-deal' ? 'listed lease value per booth' : 'lease price per booth';
+        units.textContent = payment.value === 'X-deal' ? 'full-term lease value per booth' : 'full-term lease price per booth';
     }
 
     document.querySelectorAll('input[type="radio"]').forEach(input => {

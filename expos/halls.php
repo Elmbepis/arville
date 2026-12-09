@@ -83,8 +83,8 @@ if (!is_int($industryId) || !isset($industryNames[$industryId])) {
 .grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
-    max-width: 944px;
+    gap: 24px 100px;
+    max-width: 980px;
     margin: 0 auto;
 }
 

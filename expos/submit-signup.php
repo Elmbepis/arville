@@ -38,7 +38,7 @@ function signupResponse(int $status, string $title, string $message): void
 <main>
     <h1>{$title}</h1>
     <p>{$message}</p>
-    <a href="lease-booth.htm">Back to booth leasing</a>
+    <a href="lease-booth.php">Back to booth leasing</a> · <a href="lease-hall.php">Back to hall leasing</a>
 </main>
 </body>
 </html>
@@ -52,26 +52,43 @@ if ($method === 'GET') {
     if (is_string($receipt) && preg_match('/\A[a-f0-9]{32}\z/', $receipt)
         && is_file($directory . '/' . $receipt . '.json')) {
         signupResponse(200, 'Sign-up received',
-            'Your booth request has been saved for review. Your reference for follow-up is ' . $receipt);
+            'Your lease request has been saved for review. Your reference for follow-up is ' . $receipt);
     }
-    header('Location: lease-booth.htm', true, 303);
+    header('Location: lease-booth.php', true, 303);
     exit;
 }
 
 if ($method !== 'POST') {
     header('Allow: GET, POST');
-    signupResponse(405, 'Open the sign-up form', 'Submit your request from the booth leasing page.');
+    signupResponse(405, 'Open the sign-up form', 'Submit your request from a leasing page.');
 }
 
 $fields = [
-    'trade_hall' => ['Preferred Trade Hall', 160, true],
     'full_name' => ['Full Name', 120, true],
     'email' => ['Email Address', 254, true],
     'phone' => ['Phone Number', 40, true],
     'business_name' => ['Business Name', 160, true],
     'additional_information' => ['Additional Information', 2000, false],
 ];
-$signup = [];
+$industryNames = [
+    1 => 'Food and Beverage',
+    2 => 'Real Estate',
+    3 => 'Home Furnishings',
+    4 => 'Hospitality',
+    5 => 'Business Franchise',
+    6 => 'Electric Vehicle',
+    7 => 'Fashion and Apparel',
+    8 => 'Beauty and Wellness',
+    9 => 'Sports, Pets, and Hobbies',
+];
+$industry = $_POST['trade_hall'] ?? '';
+if (!is_string($industry) || !isset($industryNames[$industry])) {
+    signupResponse(422, 'Check your sign-up', 'Select a listed trade hall. Use your browser’s Back button to edit your request.');
+}
+$signup = [
+    'industry_id' => (int) $industry,
+    'trade_hall' => $industryNames[$industry],
+];
 foreach ($fields as $key => [$label, $limit, $required]) {
     $raw = $_POST[$key] ?? '';
     if (!is_string($raw) || strlen($raw) > $limit * 4
@@ -91,7 +108,11 @@ if (!filter_var($signup['email'], FILTER_VALIDATE_EMAIL)
 
 $term = $_POST['term'] ?? '';
 $payment = $_POST['payment'] ?? '';
-$rates = [12 => 12000, 6 => 7200, 2 => 3000];
+$type = $_POST['signup_type'] ?? 'booth';
+if (!in_array($type, ['booth', 'hall'], true)) {
+    signupResponse(422, 'Check your lease options', 'Invalid sign-up type.');
+}
+$rates = $type === 'hall' ? [12 => 12000, 6 => 7200, 3 => 4500] : [12 => 12000, 6 => 7200, 2 => 3000];
 if (!is_string($term) || !isset($rates[$term]) || !in_array($payment, ['Cash', 'X-deal'], true)) {
     signupResponse(422, 'Check your lease options',
         'Choose a listed lease term and payment method. Use your browser’s Back button to edit your request.');
@@ -110,7 +131,9 @@ try {
         'submitted_at_utc' => gmdate('c'),
         'lease_months' => (int) $term,
         'payment_preference' => $payment,
-        'listed_rate_php_per_booth' => $rates[$term],
+        'signup_type' => $type,
+        ($type === 'hall' ? 'listed_rate_php_per_hall_per_month' : 'listed_rate_php_per_booth') => $rates[$term],
+        'listed_total_php' => $type === 'hall' ? $rates[$term] * (int) $term : $rates[$term],
     ];
 
     $record = json_encode($signup, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR) . "\n";
@@ -123,12 +146,12 @@ try {
     if ($tempFile !== null && is_file($tempFile)) {
         @unlink($tempFile);
     }
-    error_log('Expoz365 booth sign-up: ' . $error->getMessage());
+    error_log('Expoz365 sign-up: ' . $error->getMessage());
     signupResponse(503, 'Sign-up could not be saved',
         'Please try again later. Use your browser’s Back button to return to the form.');
 } finally {
     umask($previousMask);
 }
 
-header('Location: submit-booth-signup.php?receipt=' . $receipt, true, 303);
+header('Location: submit-signup.php?receipt=' . $receipt, true, 303);
 exit;
