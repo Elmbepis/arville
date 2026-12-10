@@ -117,7 +117,21 @@
         footer { padding: 21px 0; text-align: center; background: var(--navy); color: #d4e0ec; font-size: .85rem; }
         @media (max-width: 740px) { .details, .intro { grid-template-columns: 1fr; } }
         @media (max-width: 580px) { .plans, .methods, .fields { grid-template-columns: 1fr; } }
+        .application button { display: block; margin: 20px auto 0; }
+        .package-choice, .hall-choice { margin-bottom: 30px; }
+        .hall-choice .field { max-width: 520px; }
     </style>
+<!-- EDIT LEASE PRICES HERE: basePrices are full-term Deluxe prices in USD. Unlisted industries use multiplier 1. -->
+<script type="application/json" id="lease-pricing">
+{
+    "basePrices": {
+        "booth": {"12": 200, "6": 120, "3": 75},
+        "hall":  {"12": 2400, "6": 1440, "3": 900}
+    },
+    "industryMultipliers": {"2": 2, "6": 2},
+    "packageMultipliers": {"deluxe": 1, "premium": 2}
+}
+</script>
 </head>
 <body>
 <header class="hero">
@@ -144,7 +158,7 @@
         <section>
             <h2>How to sign up</h2>
             <ol>
-                <li><a href="index.php#halls" target="_blank" rel="noopener">Browse the trade halls (opens in a new tab)</a> and choose where you’d like to exhibit.</li>
+                <li>Choose your exhibition package, then <a href="index.php#halls" target="_blank" rel="noopener">browse the trade halls (opens in a new tab)</a> and choose where you’d like to exhibit.</li>
                 <li>Select a lease term and choose cash or x-deal.</li>
                 <li>Submit your business and contact details. The Expoz365 team can use them to confirm booth availability and contact you to discuss the arrangement.</li>
             </ol>
@@ -152,30 +166,68 @@
     </div>
 
     <form action="submit-signup.php" method="post" accept-charset="UTF-8">
+    <input type="hidden" name="signup_type" value="booth">
+    <fieldset class="package-choice">
+        <legend>Choose an exhibition package</legend>
+        <div class="methods">
+            <label class="choice">
+                <input type="radio" name="lease_package" value="deluxe" checked required>
+                <span class="choice-text">
+                    <span class="term">Deluxe</span>
+                    <span class="detail">Standard exhibition space with essential features.</span>
+                </span>
+            </label>
+            <label class="choice">
+                <input type="radio" name="lease_package" value="premium" required>
+                <span class="choice-text">
+                    <span class="term">Premium</span>
+                    <span class="detail">More exhibition space and additional features.</span>
+                </span>
+            </label>
+        </div>
+    </fieldset>
+    <fieldset class="hall-choice">
+        <legend>Choose a trade hall</legend>
+            <label class="field wide">Trade hall
+                <select name="trade_hall" required>
+                    <option value="" selected disabled>Select a trade hall</option>
+                    <option value="1">Food and Beverage</option>
+                    <option value="2">Real Estate</option>
+                    <option value="3">Home Furnishings</option>
+                    <option value="4">Hospitality</option>
+                    <option value="5">Business Franchise</option>
+                    <option value="6">Electric Vehicle</option>
+                    <option value="7">Fashion and Apparel</option>
+                    <option value="8">Beauty and Wellness</option>
+                    <option value="9">Sports and Hobbies</option>
+                    <option value="10">Pets</option>
+                </select>
+            </label>
+    </fieldset>
     <fieldset>
         <legend>Choose a lease term</legend>
         <div class="plans">
             <label class="choice">
-                <input type="radio" name="term" value="12" data-price="USD 200" checked>
+                <input type="radio" name="term" value="12" checked>
                 <span class="choice-text">
                     <span class="term">12 months</span>
-                    <span class="price">USD 200</span>
+                    <span class="price">—</span>
                     <span class="units">per booth for the full term</span>
                 </span>
             </label>
             <label class="choice">
-                <input type="radio" name="term" value="6" data-price="USD 120">
+                <input type="radio" name="term" value="6">
                 <span class="choice-text">
                     <span class="term">6 months</span>
-                    <span class="price">USD 120</span>
+                    <span class="price">—</span>
                     <span class="units">per booth for the full term</span>
                 </span>
             </label>
             <label class="choice">
-                <input type="radio" name="term" value="3" data-price="USD 75">
+                <input type="radio" name="term" value="3">
                 <span class="choice-text">
                     <span class="term">3 months</span>
-                    <span class="price">USD 75</span>
+                    <span class="price">—</span>
                     <span class="units">per booth for the full term</span>
                 </span>
             </label>
@@ -205,31 +257,18 @@
         <section class="summary" aria-labelledby="summary-title">
             <h2 id="summary-title">Your selection</h2>
             <div role="status" aria-atomic="true">
-                <p id="selection">12 months · Cash</p>
-                <p class="total" id="total">USD 200</p>
+                <p id="selection">Deluxe · 1 year · Cash</p>
+                <p class="total" id="total">—</p>
                 <p class="units" id="units">full-term lease price per booth</p>
             </div>
-            <p class="note">Your selected term and payment preference will be included in the request.</p>
+            <p class="note">Your package, trade hall, term and payment preference will be included in the request.</p>
         </section>
     </div>
     <section class="application" aria-labelledby="application-title">
         <h2 id="application-title">Booth sign-up</h2>
-        <p>Select your preferred trade hall and enter your contact details.</p>
+        <p>Enter your contact details.</p>
         <div class="fields">
-            <label class="field wide">Preferred Trade Hall
-                <select name="trade_hall" required>
-                    <option value="" selected disabled>Select a trade hall</option>
-                    <option value="1">Food and Beverage</option>
-                    <option value="2">Real Estate</option>
-                    <option value="3">Home Furnishings</option>
-                    <option value="4">Hospitality</option>
-                    <option value="5">Business Franchise</option>
-                    <option value="6">Electric Vehicle</option>
-                    <option value="7">Fashion and Apparel</option>
-                    <option value="8">Beauty and Wellness</option>
-                    <option value="9">Sports, Pets, and Hobbies</option>
-                </select>
-            </label>
+
             <label class="field">Full Name
                 <input name="full_name" type="text" autocomplete="name" maxlength="120" required>
             </label>
@@ -247,30 +286,59 @@
             </label>
         </div>
         <p class="detail">Your details will be saved so the Expoz365 team can follow up on your booth request.</p>
-        <button type="submit">Submit booth sign-up</button>
+        <button type="submit" disabled>Submit booth sign-up</button>
     </section>
     </form>
 </main>
 
 <footer>&copy; Expoz365</footer>
 
+<noscript><p style="text-align:center">Please enable JavaScript to view rates and submit a lease request.</p></noscript>
 <script>
-    const selection = document.getElementById('selection');
-    const total = document.getElementById('total');
-    const units = document.getElementById('units');
-
-    function updateSelection() {
-        const term = document.querySelector('input[name="term"]:checked');
-        const payment = document.querySelector('input[name="payment"]:checked');
-        selection.textContent = term.value + ' months · ' + payment.value;
-        total.textContent = term.dataset.price;
-        units.textContent = payment.value === 'X-deal' ? 'full-term lease value per booth' : 'full-term lease price per booth';
+    const pricing = JSON.parse(document.getElementById('lease-pricing').textContent);
+    const kind = new URLSearchParams(location.search).get('kind') === 'hall' ? 'hall' : 'booth';
+    const form = document.querySelector('form');
+    const hall = form.elements.trade_hall;
+    const format = amount => 'USD ' + amount.toLocaleString('en-US', {maximumFractionDigits: 2});
+    form.elements.signup_type.value = kind;
+    if (kind === 'hall') {
+        document.title = 'Lease an Expo Hall | Expoz365';
+        document.querySelector('h1').textContent = 'Lease an Expo Hall';
+        document.querySelector('.hero-copy p').textContent = 'Host your own industry expo in an entire Expoz365 virtual trade hall.';
+        document.querySelector('.intro section h2').textContent = 'What an online expo hall offers';
+        document.querySelector('.intro section p').textContent = 'Lease an entire virtual expo hall for your association, organization, or business network. Bring exhibitors together in one industry-focused destination, showcase their products and services, and give visitors access to your expo from anywhere throughout the lease. A hall can accommodate multiple exhibitor booths, allowing you to organize a collective exhibition under your own identity.';
+        document.querySelector('.intro li:first-child').lastChild.textContent = ' and choose the industry for your expo.';
+        document.querySelector('.intro li:last-child').textContent = 'Submit your business and contact details. The Expoz365 team can use them to confirm hall availability and contact you to discuss the arrangement.';
+        document.querySelector('.methods input[value="X-deal"]').closest('label').querySelector('.detail').textContent = 'Arrange a trade in goods or services for the hall lease.';
+        document.getElementById('application-title').textContent = 'Expo hall sign-up';
+        form.elements.business_name.parentElement.firstChild.textContent = 'Business / Organization Name';
+        form.elements.additional_information.placeholder = 'Tell us about your organization, planned expo, participating exhibitors, or proposed x-deal.';
+        document.querySelector('.application .detail').textContent = 'Your details will be saved so the Expoz365 team can follow up on your hall request.';
+        form.querySelector('button').textContent = 'Submit hall sign-up';
     }
-
-    document.querySelectorAll('input[type="radio"]').forEach(input => {
-        input.addEventListener('change', updateSelection);
-    });
+    function updateSelection() {
+        const selectedPackage = form.querySelector('input[name="lease_package"]:checked');
+        const packageName = selectedPackage.closest('label').querySelector('.term').textContent;
+        const industryMultiplier = pricing.industryMultipliers[hall.value] ?? 1;
+        const multiplier = industryMultiplier * pricing.packageMultipliers[selectedPackage.value];
+        const term = form.querySelector('input[name="term"]:checked');
+        const payment = form.querySelector('input[name="payment"]:checked');
+        form.querySelectorAll('input[name="term"]').forEach(input => {
+            const card = input.closest('label');
+            card.querySelector('.price').textContent = hall.value ? format(pricing.basePrices[kind][input.value] * multiplier) : '—';
+            card.querySelector('.units').textContent = 'per ' + kind + ' for the full term';
+            card.querySelector('.term').textContent = input.value === '12' ? '1 year' : input.value + ' months';
+        });
+        const termName = term.closest('label').querySelector('.term').textContent;
+        const selection = [packageName, hall.value && hall.options[hall.selectedIndex].text, termName, payment.value];
+        document.getElementById('selection').textContent = selection.filter(Boolean).join(' · ');
+        document.getElementById('total').textContent = hall.value ? format(pricing.basePrices[kind][term.value] * multiplier) : 'Choose a trade hall';
+        document.getElementById('units').textContent = (payment.value === 'X-deal' ? 'listed full-term value per ' : 'full-term lease price per ') + kind;
+        form.querySelector('button').disabled = !hall.value;
+    }
+    form.addEventListener('change', updateSelection);
     window.addEventListener('pageshow', updateSelection);
+    updateSelection();
 </script>
 </body>
 </html>

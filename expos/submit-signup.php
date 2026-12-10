@@ -5,11 +5,44 @@ header('Content-Type: text/html; charset=UTF-8');
 header('Cache-Control: no-store');
 header('Referrer-Policy: no-referrer');
 
-$directory = getenv('EXPOZ365_SIGNUP_DIR') ?: (
-    PHP_OS_FAMILY === 'Windows'
-        ? 'F:/xampp/expoz365/booth-signups'
-        : '/var/www/expoz365/booth-signups'
-);
+function signupDatabase(): PDO
+{
+    $configPath = getenv('EXPOZ365_DB_CONFIG') ?: (
+        PHP_OS_FAMILY === 'Windows'
+            ? 'F:/xampp/expoz365-db.php'
+            : '/var/www/expoz365-db.php'
+    );
+    if (!is_readable($configPath)) {
+        throw new RuntimeException('Sign-up database configuration is unavailable.');
+    }
+    $config = require $configPath;
+    if (!is_array($config) || !isset($config['dsn'], $config['user'], $config['password'])) {
+        throw new RuntimeException('Invalid sign-up database configuration.');
+    }
+
+    return new PDO($config['dsn'], $config['user'], $config['password'], [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_EMULATE_PREPARES => false,
+    ]);
+}
+
+function signupReceiptExists(string $receipt): bool
+{
+    // Keep existing receipts working for requests saved before the database switch.
+    $legacyDirectory = getenv('EXPOZ365_SIGNUP_DIR') ?: (
+        PHP_OS_FAMILY === 'Windows'
+            ? 'F:/xampp/expoz365/booth-signups'
+            : '/var/www/expoz365/booth-signups'
+    );
+    if (is_file($legacyDirectory . '/' . $receipt . '.json')) {
+        return true;
+    }
+
+    $pdo = signupDatabase();
+    $statement = $pdo->prepare('SELECT 1 FROM `worlds`.`signups` WHERE `reference` = :reference');
+    $statement->execute(['reference' => $receipt]);
+    return $statement->fetchColumn() !== false;
+}
 
 function signupResponse(int $status, string $title, string $message): void
 {
@@ -38,7 +71,7 @@ function signupResponse(int $status, string $title, string $message): void
 <main>
     <h1>{$title}</h1>
     <p>{$message}</p>
-    <a href="lease-booth.php">Back to booth leasing</a> · <a href="lease-hall.php">Back to hall leasing</a>
+    <a href="lease.htm">Back to booth leasing</a> · <a href="lease.htm?kind=hall">Back to hall leasing</a>
 </main>
 </body>
 </html>
@@ -49,12 +82,19 @@ HTML;
 $method = $_SERVER['REQUEST_METHOD'] ?? '';
 if ($method === 'GET') {
     $receipt = $_GET['receipt'] ?? '';
-    if (is_string($receipt) && preg_match('/\A[a-f0-9]{32}\z/', $receipt)
-        && is_file($directory . '/' . $receipt . '.json')) {
-        signupResponse(200, 'Sign-up received',
-            'Your lease request has been saved for review. Your reference for follow-up is ' . $receipt);
+    if (is_string($receipt) && preg_match('/\A[a-f0-9]{32}\z/', $receipt)) {
+        try {
+            $receiptExists = signupReceiptExists($receipt);
+        } catch (Throwable $error) {
+            error_log('Expoz365 sign-up receipt lookup failed (' . get_class($error) . ', code ' . $error->getCode() . ')');
+            signupResponse(503, 'Receipt temporarily unavailable', 'Please reload this page later to check your reference.');
+        }
+        if ($receiptExists) {
+            signupResponse(200, 'Sign-up received',
+                'Your lease request has been saved for review. Your reference for follow-up is ' . $receipt);
+        }
     }
-    header('Location: lease-booth.php', true, 303);
+    header('Location: lease.htm', true, 303);
     exit;
 }
 
@@ -79,7 +119,8 @@ $industryNames = [
     6 => 'Electric Vehicle',
     7 => 'Fashion and Apparel',
     8 => 'Beauty and Wellness',
-    9 => 'Sports, Pets, and Hobbies',
+    9 => 'Sports and Hobbies',
+    10 => 'Pets',
 ];
 $industry = $_POST['trade_hall'] ?? '';
 if (!is_string($industry) || !isset($industryNames[$industry])) {
@@ -109,48 +150,69 @@ if (!filter_var($signup['email'], FILTER_VALIDATE_EMAIL)
 $term = $_POST['term'] ?? '';
 $payment = $_POST['payment'] ?? '';
 $type = $_POST['signup_type'] ?? 'booth';
+$package = $_POST['lease_package'] ?? 'deluxe';
 if (!in_array($type, ['booth', 'hall'], true)) {
     signupResponse(422, 'Check your lease options', 'Invalid sign-up type.');
 }
-$rates = $type === 'hall' ? [12 => 12000, 6 => 7200, 3 => 4500] : [12 => 12000, 6 => 7200, 2 => 3000];
+if (!in_array($package, ['deluxe', 'premium'], true)) {
+    signupResponse(422, 'Check your lease options', 'Choose Deluxe or Premium.');
+}
+// Read the same editable pricing configuration used by lease.htm.
+try {
+    $page = file_get_contents(__DIR__ . '/lease.htm');
+    if ($page === false || !preg_match('~<script type="application/json" id="lease-pricing">(.*?)</script>~s', $page, $match)) {
+        throw new RuntimeException('Lease pricing configuration not found.');
+    }
+    $pricing = json_decode($match[1], true, 512, JSON_THROW_ON_ERROR);
+    $rates = $pricing['basePrices'][$type];
+    $industryMultiplier = $pricing['industryMultipliers'][$industry] ?? 1;
+    $packageMultiplier = $pricing['packageMultipliers'][$package] ?? ($package === 'deluxe' ? 1 : null);
+    if (!is_array($rates) || !is_numeric($industryMultiplier) || $industryMultiplier <= 0
+        || !is_numeric($packageMultiplier) || $packageMultiplier <= 0) {
+        throw new RuntimeException('Invalid lease pricing configuration.');
+    }
+} catch (Throwable $error) {
+    error_log('Expoz365 pricing: ' . $error->getMessage());
+    signupResponse(503, 'Pricing unavailable', 'Please try again later.');
+}
 if (!is_string($term) || !isset($rates[$term]) || !in_array($payment, ['Cash', 'X-deal'], true)) {
     signupResponse(422, 'Check your lease options',
         'Choose a listed lease term and payment method. Use your browser’s Back button to edit your request.');
 }
 
-$tempFile = null;
-$previousMask = umask(0077);
 try {
-    if (!is_dir($directory) && !@mkdir($directory, 0700, true) && !is_dir($directory)) {
-        throw new RuntimeException('Cannot create the sign-up directory.');
-    }
-
     $receipt = bin2hex(random_bytes(16));
     $signup += [
         'reference' => $receipt,
-        'submitted_at_utc' => gmdate('c'),
+        'submitted_at_utc' => gmdate('Y-m-d H:i:s'),
         'lease_months' => (int) $term,
         'payment_preference' => $payment,
         'signup_type' => $type,
-        ($type === 'hall' ? 'listed_rate_php_per_hall_per_month' : 'listed_rate_php_per_booth') => $rates[$term],
-        'listed_total_php' => $type === 'hall' ? $rates[$term] * (int) $term : $rates[$term],
+        'lease_package' => $package,
+        'currency' => 'USD',
+        'base_price_usd' => $rates[$term],
+        'industry_multiplier' => $industryMultiplier,
+        'package_multiplier' => $packageMultiplier,
+        'listed_total_usd' => round($rates[$term] * $industryMultiplier * $packageMultiplier, 2),
     ];
 
-    $record = json_encode($signup, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR) . "\n";
-    $tempFile = $directory . '/' . $receipt . '.tmp';
-    if (@file_put_contents($tempFile, $record, LOCK_EX) !== strlen($record)
-        || !@rename($tempFile, $directory . '/' . $receipt . '.json')) {
-        throw new RuntimeException('Cannot write the sign-up record.');
-    }
+    $pdo = signupDatabase();
+    $statement = $pdo->prepare('INSERT INTO `worlds`.`signups` (
+        `reference`, `submitted_at_utc`, `full_name`, `email`, `phone`,
+        `business_name`, `additional_information`, `signup_type`, `lease_package`,
+        `industry_id`, `trade_hall`, `lease_months`, `payment_preference`,
+        `currency`, `base_price_usd`, `industry_multiplier`, `package_multiplier`, `listed_total_usd`
+    ) VALUES (
+        :reference, :submitted_at_utc, :full_name, :email, :phone,
+        :business_name, :additional_information, :signup_type, :lease_package,
+        :industry_id, :trade_hall, :lease_months, :payment_preference,
+        :currency, :base_price_usd, :industry_multiplier, :package_multiplier, :listed_total_usd
+    )');
+    $statement->execute($signup);
 } catch (Throwable $error) {
-    if ($tempFile !== null && is_file($tempFile)) {
-        @unlink($tempFile);
-    }
-    error_log('Expoz365 sign-up: ' . $error->getMessage());
+    error_log('Expoz365 sign-up insert failed (' . get_class($error) . ', code ' . $error->getCode() . ')');
     signupResponse(503, 'Sign-up could not be saved',
         'Please try again later. Use your browser’s Back button to return to the form.');
-} finally {
-    umask($previousMask);
 }
 
 header('Location: submit-signup.php?receipt=' . $receipt, true, 303);
