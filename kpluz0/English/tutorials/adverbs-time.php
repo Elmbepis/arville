@@ -1,0 +1,643 @@
+<?php
+require_once __DIR__ . '/../../auth-tutorial.php';
+$grd = kpluzRequireTutorialSession('../../login.php');
+?>
+
+
+
+
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="en-us">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>Adverbs of Time - EnglishPluz.com</title>
+<script language="JavaScript">
+<!--
+function FP_swapImg() {//v1.0
+ var doc=document,args=arguments,elm,n; doc.$imgSwaps=new Array(); for(n=2; n<args.length;
+ n+=2) { elm=FP_getObjectByID(args[n]); if(elm) { doc.$imgSwaps[doc.$imgSwaps.length]=elm;
+ elm.$src=elm.src; elm.src=args[n+1]; } }
+}
+
+function FP_preloadImgs() {//v1.0
+ var d=document,a=arguments; if(!d.FP_imgs) d.FP_imgs=new Array();
+ for(var i=0; i<a.length; i++) { d.FP_imgs[i]=new Image; d.FP_imgs[i].src=a[i]; }
+}
+
+function FP_getObjectByID(id,o) {//v1.0
+ var c,el,els,f,m,n; if(!o)o=document; if(o.getElementById) el=o.getElementById(id);
+ else if(o.layers) c=o.layers; else if(o.all) el=o.all[id]; if(el) return el;
+ if(o.id==id || o.name==id) return o; if(o.childNodes) c=o.childNodes; if(c)
+ for(n=0; n<c.length; n++) { el=FP_getObjectByID(id,c[n]); if(el) return el; }
+ f=o.forms; if(f) for(n=0; n<f.length; n++) { els=f[n].elements;
+ for(m=0; m<els.length; m++){ el=FP_getObjectByID(id,els[n]); if(el) return el; } }
+ return null;
+}
+// -->
+</script>
+</head>
+
+<body background="../../images/bluetop-bg.jpg" onload="FP_preloadImgs(/*url*/'../../images/header1c.jpg', /*url*/'../../images/header1b.jpg', /*url*/'../../images/header2c.jpg', /*url*/'../../images/header2b.jpg', /*url*/'../../images/header3c.jpg', /*url*/'../../images/header3b.jpg', /*url*/'../../images/header4c.jpg', /*url*/'../../images/header4b.jpg', /*url*/'../../images/header5c.jpg', /*url*/'../../images/header5b.jpg', /*url*/'../../images/header6c.jpg', /*url*/'../../images/header6b.jpg', /*url*/'images/backb.jpg')">
+
+<div align="center">
+
+<table width="900"><tr><td height="100">
+	<div align="center">
+		<table border="0" width="900" cellspacing="0" cellpadding="0">
+			<tr>
+				<td width="193" height="100" valign="top">
+				<a href="../modules/english-menu.php">
+				<img border="0" src="../../images/header-logo.jpg"></a></td>
+				<td width="133" valign="top">
+										<a href="/how-to-use-kpluz.php">
+										<img border="0" id="img1" src="../../images/header1a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img1',/*url*/'../../images/header1b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img1',/*url*/'../../images/header1a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img1',/*url*/'../../images/header1c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img1',/*url*/'../../images/header1b.jpg')"></a></td>
+				<td width="133" valign="top">
+										<a href="/bluebars_student.php">
+										<img border="0" id="img2" src="../../images/header2a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img2',/*url*/'../../images/header2b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img2',/*url*/'../../images/header2a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img2',/*url*/'../../images/header2c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img2',/*url*/'../../images/header2b.jpg')"></a></td>
+				<td width="133" valign="top">
+										<a href="/programs.php">
+										<img border="0" id="img3" src="../../images/header3a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img3',/*url*/'../../images/header3b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img3',/*url*/'../../images/header3a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img3',/*url*/'../../images/header3c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img3',/*url*/'../../images/header3b.jpg')"></a></td>
+				<td width="134" valign="top">
+										<a href="/community.php">
+										<img border="0" id="img4" src="../../images/header4a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img4',/*url*/'../../images/header4b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img4',/*url*/'../../images/header4a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img4',/*url*/'../../images/header4c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img4',/*url*/'../../images/header4b.jpg')"></a></td>
+				<td width="134" valign="top">
+										<a href="/contact.php">
+										<img border="0" id="img5" src="../../images/header5a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img5',/*url*/'../../images/header5b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img5',/*url*/'../../images/header5a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img5',/*url*/'../../images/header5c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img5',/*url*/'../../images/header5b.jpg')"></a></td>
+				<td width="134" valign="top">
+										<a href="../../logout.php">
+										<img border="0" id="img6" src="../../images/header6a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img6',/*url*/'../../images/header6b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img6',/*url*/'../../images/header6a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img6',/*url*/'../../images/header6c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img6',/*url*/'../../images/header6b.jpg')"></a></td>
+			</tr>
+		</table>
+	</div>
+	</td></tr></table>
+
+</div>
+
+	<div align="center">
+		<table border="0" width="900" cellspacing="0" cellpadding="0" id="table7">
+			<tr>
+				<td>
+				<table border="0" width="100%" cellspacing="0" cellpadding="0" id="table32">
+					<tr>
+						<td>
+						<table border="0" width="100%" cellspacing="0" cellpadding="0" id="table51">
+							<tr>
+								<td height="45" valign="bottom">
+								<img border="0" src="../../images/lessons-gen-top.jpg"></td>
+							</tr>
+							<tr>
+								<td valign="bottom" >
+								<table border="0" width="100%" cellspacing="0" cellpadding="0" id="table110">
+									<tr>
+										<td height="64" valign="bottom" background="../../images/lessons-gen-content.jpg">
+										<p align="center" style="margin-left: 80px; margin-right: 80px; margin-top: 50px; margin-bottom: 0">
+										<span style="font-weight: 700">
+										<font face="Arial" style="font-size: 22pt" color="#990000">
+										Adverbs of Time</font></span>
+										<div align="center">
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial">
+											<span style="font-size: 13pt">&nbsp;
+											</span></font></p>
+<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial">
+											<span style="font-size: 13pt">&nbsp;
+											</span></font></p>
+																	<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 16pt" color="#333333"> 
+																	In the last 
+																	lesson, we 
+																	learned what 
+																	adverbs of 
+																	place are. 
+																	In this 
+																	lesson, we 
+																	will take a 
+																	look at 
+																	adverbs of 
+																	time.<br>
+																	<br>
+																	Adverbs of 
+																	time tell us 
+																	when an 
+																	action 
+																	happened. 
+																	They may 
+																	also tell us 
+																	how long an 
+																	action lasts 
+																	or lasted.<br>
+																	<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080"> 
+																	I went to 
+																	your school</font><font face="Arial" style="font-size: 16pt" color="#333333"> 
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#CC0000"> 
+																	yesterday</font><font face="Arial" style="font-size: 16pt" color="#800080">.<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#333333"> 
+																	<br>
+																	In the 
+																	sentence 
+																	above, the 
+																	word 
+																	'yesterday' 
+																	is an adverb 
+																	of time that 
+																	describes 
+																	when the 
+																	verb 'went' 
+																	happened.<br>
+																	<br>
+																	Many adverbs 
+																	of time, 
+																	such as 
+																	'last week' 
+																	and 'for one 
+																	year', are 
+																	phrases with 
+																	two or more 
+																	words. 
+																	Phrases that 
+																	serve as 
+																	adverbs are 
+																	called 
+																	adverbial 
+																	phrases.<br>
+																	<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080"> 
+																	Henry has 
+																	not seen his 
+																	sister</font><font face="Arial" style="font-size: 16pt" color="#333333"> 
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#CC0000"> 
+																	since 2017</font><font face="Arial" style="font-size: 16pt" color="#800080">.</font><font face="Arial" style="font-size: 16pt" color="#333333"><br>
+																	<br>
+																	In the 
+																	sentence 
+																	above, the 
+																	adverbial 
+																	phrase 
+																	'since 2017' 
+																	is an adverb 
+																	of time that 
+																	describes 
+																	how long 
+																	Henry has 
+																	not seen his 
+																	sister.<br>
+																	<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080"> 
+																	Mr. Cruz 
+																	wrote his 
+																	new book</font><font face="Arial" style="font-size: 16pt" color="#990000"> 
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#CC0000"> 
+																	in two 
+																	months</font><font face="Arial" style="font-size: 16pt" color="#800080">.</font><font face="Arial" style="font-size: 16pt" color="#333333"><br>
+																	<br>
+																	In the 
+																	sentence 
+																	above, the 
+																	phrase 'in 
+																	two months' 
+																	acts as an 
+																	adverb of 
+																	time that 
+																	describes 
+																	how long it 
+																	took Mr. 
+																	Cruz to 
+																	write his 
+																	new book.<br>
+																	<br>
+																	Let's now 
+																	look at more 
+																	sentences 
+																	with adverbs 
+																	of time.<br>
+																	<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080"> 
+																	1. Korina 
+																	will teach 
+																	Fred how to 
+																	sing</font><font face="Arial" style="font-size: 16pt" color="#333333"> 
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#CC0000"> 
+																	tomorrow</font><font face="Arial" style="font-size: 16pt" color="#800080">.</font><font face="Arial" style="font-size: 16pt" color="#333333"><br>
+																	<br>
+																	In the 
+																	sentence 
+																	above, the 
+																	word 
+																	'tomorrow' 
+																	is an adverb 
+																	of time that 
+																	says when 
+																	Korina will 
+																	teach Fred 
+																	how to sing.<br>
+																	<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080"> 
+																	2. Elmo will 
+																	visit his 
+																	mother</font><font face="Arial" style="font-size: 16pt" color="#333333"> 
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#CC0000"> 
+																	later</font><font face="Arial" style="font-size: 16pt" color="#800080">.</font><font face="Arial" style="font-size: 16pt" color="#333333"><br>
+																	<br>
+																	In the 
+																	sentence 
+																	above, the 
+																	word 'later' 
+																	is an adverb 
+																	of time that 
+																	says Elmo 
+																	will visit 
+																	his mother 
+																	at a future 
+																	time that's 
+																	not 
+																	specific.<br>
+																	<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080"> 
+																	3. Ernest 
+																	will</font><font face="Arial" style="font-size: 16pt" color="#333333"> 
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#CC0000"> 
+																	soon</font><font face="Arial" style="font-size: 16pt" color="#333333"> 
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080"> 
+																	have the 
+																	book he 
+																	ordered.</font><font face="Arial" style="font-size: 16pt" color="#333333"><br>
+																	<br>
+																	In the 
+																	sentence 
+																	above, the 
+																	word 'soon' 
+																	serves as an 
+																	adverb of 
+																	time that 
+																	means Ernest 
+																	will get his 
+																	book within 
+																	a short 
+																	period of 
+																	time.<br>
+																	<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080"> 
+																	4. Mr. 
+																	Santos 
+																	bought a new 
+																	car</font><font face="Arial" style="font-size: 16pt" color="#CC0000"> 
+																	last month</font><font face="Arial" style="font-size: 16pt" color="#800080">.</font><font face="Arial" style="font-size: 16pt" color="#333333"><br>
+																	<br>
+																	In the 
+																	sentence 
+																	above, the 
+																	phrase 'last 
+																	month' 
+																	serves as an 
+																	adverb of 
+																	time that 
+																	says when 
+																	Mr. Santos 
+																	bought a new 
+																	car.<br>
+																	<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080"> 
+																	5. The 
+																	brothers 
+																	have been 
+																	living in 
+																	Manila</font><font face="Arial" style="font-size: 16pt" color="#333333"> 
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#CC0000"> 
+																	since a 
+																	decade ago</font><font face="Arial" style="font-size: 16pt" color="#800080">.</font><font face="Arial" style="font-size: 16pt" color="#333333"><br>
+																	<br>
+																	In the 
+																	sentence 
+																	above, the 
+																	phrase 
+																	'since a 
+																	decade ago' 
+																	serves as an 
+																	adverb of 
+																	time that 
+																	describes 
+																	how long the 
+																	brothers 
+																	have been 
+																	living in 
+																	Manila.<br>
+																	<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080"> 
+																	<u>Adverbs 
+																	of Frequency</u></font><font face="Arial" style="font-size: 16pt" color="#333333"><br>
+																	<br>
+																	You'd 
+																	encounter 
+																	adverbs that 
+																	describe how 
+																	often an 
+																	action 
+																	happens. 
+																	Some books 
+																	consider 
+																	them as 
+																	adverbs of 
+																	time, but 
+																	they are now 
+																	generally 
+																	classified 
+																	as adverbs 
+																	of 
+																	frequency.<br>
+																	<br>
+																	Examples of 
+																	adverbs of 
+																	frequency 
+																	are 'daily', 
+																	'weekly', 
+																	'monthly', 
+																	'sometimes', 
+																	'often', 
+																	'rarely', 
+																	'seldom', 
+																	and 
+																	'frequently'.<br>
+&nbsp;</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0">
+																	&nbsp;</p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0">
+																	<font face="Arial" style="font-size: 16pt; font-weight: 700" color="#0000CC">
+																	List of 
+																	Adverbs of 
+																	Time</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0">
+																	&nbsp;</p>
+											<table align="center" width="735" border="1" cellspacing="0" cellpadding="0" bgcolor="#FFFFF0" bordercolor="#FEDB9A" style="font-family: Arial; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;">
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													now</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													today</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													tonight</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													tomorrow</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													yesterday</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													late</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													later</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													early</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													earlier</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													then</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													soon</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													already</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													just</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													yet</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													still</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													at night</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													last night</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													last week</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													last month</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													last year</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													last Friday</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													next week</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													next month</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													next year</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													next Sunday</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													this week</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													this month</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													this year</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													all day</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													all week</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													for a year</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													since 2009</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													in 1982</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													in the morning</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													the other day</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													the other week</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													an hour ago</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													two days ago</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													a week ago</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													months ago</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													years ago</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													long ago</span></td>
+												</tr>
+												<tr>
+													<td align="justify" width="239">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													a while ago</span></td>
+													<td align="justify" width="245">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													recently</span></td>
+													<td align="justify" width="243">
+													<p style="margin: 5px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													currently</span></td>
+												</tr>
+											</table>
+&nbsp;<p style="margin: 0 80px">
+												<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;</font></p>
+											<p style="margin-top: 0; margin-bottom: 0" align="center">
+											<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp; &nbsp;&nbsp;&nbsp;</font><font face="Arial" style="font-size: 13pt">
+											<a href="home-tutorials.php">
+											<img border="0" id="img8" src="images/backa.jpg" alt="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img8',/*url*/'images/backb.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img8',/*url*/'images/backa.jpg')"  fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text"></a></a></font></p>
+											<p style="margin: 0 80px">
+											<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;
+											</font></p>
+											<p style="margin: 0 80px">
+											<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;
+											</font>
+										</div>
+										</td>
+									</tr>
+								</table>
+								<img border="0" src="../../images/lessons-gen-bottom.jpg" width="900" ></td>
+							</tr>
+							</table>
+						</td>
+					</tr>
+					</table>
+				</td>
+			</tr>
+			<tr>
+				<td bgcolor="#0086CE">
+			<p align="center" style="margin-top: 5px; margin-bottom: 5px">
+            <font style="font-size: 10pt"><span style="mso-spacerun: yes">
+			<font face="Arial" color="#FFFFFF">
+            Copyright&nbsp; 2010
+        </font><b><font face="Arial" color="#365669">
+        	<a href="../modules/english-menu.php"><font color="#FFFFFF">KPluz.com</font></a></font></b><font face="Arial" color="#FFFFFF">. All Rights Reserved.</font></span></font></p>
+				</td>
+			</tr>
+			</table>
+	</div>
+</div>
+
+</body>
+
+</html>

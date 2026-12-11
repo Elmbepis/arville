@@ -1,0 +1,645 @@
+<?php
+require_once __DIR__ . '/../../auth-tutorial.php';
+$grd = kpluzRequireTutorialSession('../../login.php');
+?>
+
+
+
+
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="en-us">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>Nouns - EnglishPluz.com</title>
+<script language="JavaScript">
+<!--
+function FP_swapImg() {//v1.0
+ var doc=document,args=arguments,elm,n; doc.$imgSwaps=new Array(); for(n=2; n<args.length;
+ n+=2) { elm=FP_getObjectByID(args[n]); if(elm) { doc.$imgSwaps[doc.$imgSwaps.length]=elm;
+ elm.$src=elm.src; elm.src=args[n+1]; } }
+}
+
+function FP_preloadImgs() {//v1.0
+ var d=document,a=arguments; if(!d.FP_imgs) d.FP_imgs=new Array();
+ for(var i=0; i<a.length; i++) { d.FP_imgs[i]=new Image; d.FP_imgs[i].src=a[i]; }
+}
+
+function FP_getObjectByID(id,o) {//v1.0
+ var c,el,els,f,m,n; if(!o)o=document; if(o.getElementById) el=o.getElementById(id);
+ else if(o.layers) c=o.layers; else if(o.all) el=o.all[id]; if(el) return el;
+ if(o.id==id || o.name==id) return o; if(o.childNodes) c=o.childNodes; if(c)
+ for(n=0; n<c.length; n++) { el=FP_getObjectByID(id,c[n]); if(el) return el; }
+ f=o.forms; if(f) for(n=0; n<f.length; n++) { els=f[n].elements;
+ for(m=0; m<els.length; m++){ el=FP_getObjectByID(id,els[n]); if(el) return el; } }
+ return null;
+}
+// -->
+</script>
+</head>
+
+<body background="../../images/bluetop-bg.jpg" onload="FP_preloadImgs(/*url*/'../../images/header1c.jpg', /*url*/'../../images/header1b.jpg', /*url*/'../../images/header2c.jpg', /*url*/'../../images/header2b.jpg', /*url*/'../../images/header3c.jpg', /*url*/'../../images/header3b.jpg', /*url*/'../../images/header4c.jpg', /*url*/'../../images/header4b.jpg', /*url*/'../../images/header5c.jpg', /*url*/'../../images/header5b.jpg', /*url*/'../../images/header6c.jpg', /*url*/'../../images/header6b.jpg', /*url*/'images/backb.jpg')">
+
+<div align="center">
+
+<table width="900"><tr><td height="100">
+	<div align="center">
+		<table border="0" width="900" cellspacing="0" cellpadding="0">
+			<tr>
+				<td width="193" height="100" valign="top">
+				<a href="../modules/english-menu.php">
+				<img border="0" src="../../images/header-logo.jpg"></a></td>
+				<td width="133" valign="top">
+										<a href="/how-to-use-kpluz.php">
+										<img border="0" id="img1" src="../../images/header1a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img1',/*url*/'../../images/header1b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img1',/*url*/'../../images/header1a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img1',/*url*/'../../images/header1c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img1',/*url*/'../../images/header1b.jpg')"></a></td>
+				<td width="133" valign="top">
+										<a href="/bluebars_student.php">
+										<img border="0" id="img2" src="../../images/header2a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img2',/*url*/'../../images/header2b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img2',/*url*/'../../images/header2a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img2',/*url*/'../../images/header2c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img2',/*url*/'../../images/header2b.jpg')"></a></td>
+				<td width="133" valign="top">
+										<a href="/programs.php">
+										<img border="0" id="img3" src="../../images/header3a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img3',/*url*/'../../images/header3b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img3',/*url*/'../../images/header3a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img3',/*url*/'../../images/header3c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img3',/*url*/'../../images/header3b.jpg')"></a></td>
+				<td width="134" valign="top">
+										<a href="/community.php">
+										<img border="0" id="img4" src="../../images/header4a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img4',/*url*/'../../images/header4b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img4',/*url*/'../../images/header4a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img4',/*url*/'../../images/header4c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img4',/*url*/'../../images/header4b.jpg')"></a></td>
+				<td width="134" valign="top">
+										<a href="/contact.php">
+										<img border="0" id="img5" src="../../images/header5a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img5',/*url*/'../../images/header5b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img5',/*url*/'../../images/header5a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img5',/*url*/'../../images/header5c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img5',/*url*/'../../images/header5b.jpg')"></a></td>
+				<td width="134" valign="top">
+										<a href="../../logout.php">
+										<img border="0" id="img6" src="../../images/header6a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img6',/*url*/'../../images/header6b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img6',/*url*/'../../images/header6a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img6',/*url*/'../../images/header6c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img6',/*url*/'../../images/header6b.jpg')"></a></td>
+			</tr>
+		</table>
+	</div>
+	</td></tr></table>
+
+</div>
+
+	<div align="center">
+		<table border="0" width="900" cellspacing="0" cellpadding="0" id="table7">
+			<tr>
+				<td>
+				<table border="0" width="100%" cellspacing="0" cellpadding="0" id="table32">
+					<tr>
+						<td>
+						<table border="0" width="100%" cellspacing="0" cellpadding="0" id="table51">
+							<tr>
+								<td height="45" valign="bottom">
+								<img border="0" src="../../images/lessons-gen-top.jpg"></td>
+							</tr>
+							<tr>
+								<td valign="bottom" >
+								<table border="0" width="94%" cellspacing="0" cellpadding="0" id="table110">
+									<tr>
+										<td height="64" valign="bottom" background="../../images/lessons-gen-content.jpg">
+										<p align="center" style="margin-left: 80px; margin-right: 80px; margin-top: 50px; margin-bottom: 0">
+										<span style="font-weight: 700">
+										<font face="Arial" style="font-size: 22pt" color="#990000">
+										Cause and Effect</font></span><div align="center">
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial">
+											<span style="font-size: 13pt">&nbsp;
+											</span></font></p>
+<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											&nbsp;</p>
+																	<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 16pt" color="#333333">
+																	An event is 
+																	something 
+																	that 
+																	happens. Two 
+																	events have 
+																	a cause and 
+																	effect 
+																	relationship 
+																	if one of 
+																	them makes 
+																	the other 
+																	happen.<br>
+																	<br>
+																	The event 
+																	that makes 
+																	another 
+																	event happen 
+																	is called 
+																	the cause. 
+																	The event 
+																	that happens 
+																	because of 
+																	the cause is 
+																	called the 
+																	effect.<br>
+																	<br>
+																	The cause 
+																	always 
+																	happens 
+																	before the 
+																	effect. 
+																	Thus, an 
+																	effect can 
+																	not occur 
+																	unless its 
+																	cause occurs 
+																	first.<br>
+																	<br>
+																	Say, for 
+																	example, 
+																	that a tire 
+																	becomes flat 
+																	after 
+																	running over 
+																	a nail. The 
+																	effect is 
+																	the tire 
+																	becoming 
+																	flat. Its 
+																	cause was 
+																	the running 
+																	of the tire 
+																	over a nail.<br>
+																	<br>
+																	The table 
+																	below shows 
+																	other 
+																	examples of 
+																	cause and 
+																	effect 
+																	relationships:<br>
+																	<br>
+																	<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080">
+																	<b>Examples 
+																	of Cause and 
+																	Effect 
+																	Relationships</b></font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	&nbsp;</p>
+											<table width="81%" align="center" border="1" cellspacing="0" cellpadding="0" bgcolor="#FFFFF0" bordercolor="#FEDB9A" style="font-family: Arial; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;">
+												<tr>
+													<td width="42%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: rgb(187, 0, 0)">
+													Cause</span></td>
+													<td width="43%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: rgb(187, 0, 0)">
+													Effect</span></td>
+												</tr>
+												<tr>
+													<td width="42%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													loud noise</span></td>
+													<td width="43%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													baby waking up</span></td>
+												</tr>
+												<tr>
+													<td width="42%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													studying hard</span></td>
+													<td width="43%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													better grades</span></td>
+												</tr>
+												<tr>
+													<td width="42%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													eating too much</span></td>
+													<td width="43%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													indigestion</span></td>
+												</tr>
+												<tr>
+													<td width="42%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													turning the lights on</span></td>
+													<td width="43%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													room becoming brighter</span></td>
+												</tr>
+												<tr>
+													<td width="42%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													not brushing your teeth</span></td>
+													<td width="43%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													tooth decay</span></td>
+												</tr>
+												<tr>
+													<td width="42%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													running fast</span></td>
+													<td width="43%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													shortness of breath</span></td>
+												</tr>
+												<tr>
+													<td width="42%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													working too long</span></td>
+													<td width="43%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													becoming tired</span></td>
+												</tr>
+											</table>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 16pt" color="#333333">
+																	<br>
+																	<br>
+																	In some 
+																	cases, a 
+																	single cause 
+																	may have 
+																	several 
+																	effects. For 
+																	example, 
+																	strong winds 
+																	may have all 
+																	of the 
+																	following 
+																	effects:<br>
+																	<br>
+																	- plants and 
+																	trees 
+																	swaying<br>
+																	- dust and 
+																	leaves 
+																	flying<br>
+																	- umbrellas 
+																	turning 
+																	inside out<br>
+																	<br>
+																	In some 
+																	cases, an 
+																	effect may 
+																	have 
+																	different 
+																	causes. For 
+																	example, 
+																	poor health 
+																	may be 
+																	caused by 
+																	any of the 
+																	following:<br>
+																	<br>
+																	- poor 
+																	eating 
+																	habits<br>
+																	- lack of 
+																	sleep<br>
+																	- lack of 
+																	exercise<br>
+																	- germs<br>
+																	- injuries<br>
+																	<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080">
+																	<u>Writing 
+																	About Cause 
+																	and Effect 
+																	Relationships<br>
+																	</u></font>
+																	<font face="Arial" style="font-size: 16pt" color="#333333">
+																	<br>
+																	Understanding 
+																	cause and 
+																	effect 
+																	relationships 
+																	helps us 
+																	analyze 
+																	problems and 
+																	come up with 
+																	correct 
+																	solutions. 
+																	Thus, it is 
+																	important 
+																	for students 
+																	to learn how 
+																	to write 
+																	paragraphs 
+																	that explain 
+																	cause and 
+																	effect 
+																	relationships.<br>
+																	<br>
+																	Cause and 
+																	effect 
+																	writing 
+																	allows a 
+																	writer to 
+																	analyze the 
+																	reasons for 
+																	and 
+																	consequences 
+																	of an event, 
+																	decision, or 
+																	action. Its 
+																	form may 
+																	range from 
+																	just a 
+																	single 
+																	paragraph to 
+																	a lengthy 
+																	and 
+																	elaborate 
+																	essay.<br>
+																	<br>
+																	Cause and 
+																	effect 
+																	writing 
+																	usually 
+																	starts with 
+																	an 
+																	introduction 
+																	that 
+																	presents the 
+																	subject and 
+																	purpose of 
+																	the 
+																	analysis. 
+																	This is 
+																	followed by 
+																	the body, 
+																	which 
+																	explores all 
+																	the cause 
+																	and effect 
+																	relationships 
+																	involved. 
+																	The article 
+																	then ends 
+																	with a 
+																	conclusion 
+																	that 
+																	summarizes 
+																	everything.<br>
+																	<br>
+																	A 
+																	cause-and-effect 
+																	paragraph or 
+																	essay may be 
+																	organized in 
+																	various 
+																	ways. For 
+																	instance, 
+																	the causes 
+																	and effects 
+																	may be 
+																	arranged in 
+																	chronological 
+																	order. 
+																	Another way 
+																	is to 
+																	present them 
+																	in order of 
+																	decreasing 
+																	importance.<br>
+																	<br>
+																	Cause and 
+																	effect 
+																	writing 
+																	employs 
+																	certain 
+																	words and 
+																	phrases that 
+																	introduce a 
+																	cause or an 
+																	effect, or 
+																	show the 
+																	relationship 
+																	between 
+																	them. These 
+																	are called 
+																	cause and 
+																	effect 
+																	signal words 
+																	and phrases.<br>
+																	<br>
+																	The table 
+																	below shows 
+																	some common 
+																	cause and 
+																	effect 
+																	signal words 
+																	and phrases.<br>
+																	<br>
+																	<br>
+																	</font>
+																	<font face="Arial" style="font-size: 16pt" color="#800080">
+																	<b>Examples 
+																	of Cause and 
+																	Effect 
+																	Signal Words 
+																	and Phrases</b></font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	&nbsp;</p>
+											<table width="81%" align="center" border="1" cellspacing="0" cellpadding="0" bgcolor="#FFFFF0" bordercolor="#FEDB9A" style="font-family: Arial; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;">
+												<tr>
+													<td width="42%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: rgb(187, 0, 0)">
+													To Show Causes</span></td>
+													<td width="42%" align="center" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: rgb(187, 0, 0)">
+													To Show Effects</span></td>
+												</tr>
+												<tr>
+													<td width="42%" align="center" valign="top" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													because<br>
+													<br>
+													since<br>
+													<br>
+													causes<br>
+													<br>
+													caused by<br>
+													<br>
+													due to<br>
+													<br>
+													results in<br>
+													<br>
+													leads to<br>
+													<br>
+													triggers<br>
+													<br>
+													drives<br>
+													<br>
+													the reason for<br>
+													<br>
+													the source of<br>
+													<br>
+													makes/forces<br>
+													<br>
+													one cause<br>
+													<br>
+													one factor<br>
+													<br>
+													affects</span></td>
+													<td width="42%" align="center" valign="top" style="padding: 25px;">
+													<span lang="EN-US" style="font-size: 16pt; color: #333333">
+													the effect is<br>
+													<br>
+													the result is<br>
+													<br>
+													so<br>
+													<br>
+													as a result<br>
+													<br>
+													in effect<br>
+													<br>
+													as a consequence<br>
+													<br>
+													consequently<br>
+													<br>
+													is triggered by<br>
+													<br>
+													is driven by<br>
+													<br>
+													thus/therefore<br>
+													<br>
+													one outcome<br>
+													<br>
+													the aftermath<br>
+													<br>
+													in response<br>
+													<br>
+													which is why<br>
+													<br>
+													is affected by</span></td>
+												</tr>
+											</table>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 16pt" color="#333333">
+																	<br>
+																	<br>
+																	Problems in 
+																	cause and 
+																	effect 
+																	writing 
+																	often arise 
+																	when causes 
+																	and effects 
+																	are confused 
+																	with each 
+																	other. The 
+																	best way to 
+																	avoid such 
+																	confusion is 
+																	to 
+																	familiarize 
+																	oneself with 
+																	the meanings 
+																	of cause and 
+																	effect 
+																	signal 
+																	words.<br>
+																	<br>
+																	Below is an 
+																	example of a 
+																	short essay 
+																	that shows 
+																	cause and 
+																	effect 
+																	relationships. 
+																	Pay 
+																	attention to 
+																	the cause 
+																	and effect 
+																	signal words 
+																	and phrases 
+																	used.<br>
+																	<br>
+&nbsp;</font></p>
+											<table width="81%" align="center" border="1" cellspacing="0" cellpadding="0" bgcolor="#FFFFF0" bordercolor="#FEDB9A" style="font-family: Arial; letter-spacing: normal; orphans: 2; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;">
+												<tr>
+													<td width="91%" align="center" style="padding: 25px 25px 0px;">
+													<span lang="EN-US" style="color: #CC0000">
+													<u>
+													<span style="font-size: 16pt">
+													Causes and Effects of<br>
+													Global Sea Level Rise</span></u></span><span lang="EN-US"><span style="font-size: 16pt"><font color="#333333"><br>
+&nbsp;</font></span></span><span lang="EN-US" style="font-size: 30pt"><p align="justify">
+													</span>
+													<span style="font-size: 16pt">
+													<font color="#333333">
+													<span lang="EN-US">One of 
+													the major problems facing us 
+													today is the steady rise in 
+													sea level&nbsp;</span></font><span lang="EN-US"><font color="#CC0000">due 
+													to</font><span lang="EN-US" style="color: rgb(187, 0, 0)"><font color="#333333">&nbsp;global 
+													warming. This rise in sea 
+													level&nbsp;</font></span></span><span lang="EN-US" style="color: rgb(187, 0, 0)"><font color="#CC0000"><span lang="EN-US">is 
+													driven<font color="#333333">&nbsp;by 
+													two mechanisms. First, 
+													global warming&nbsp;</font>is 
+													causing<font color="#333333"><font color="#000000">&nbsp;</font></font></span><span lang="EN-US"><font color="#000000"><font color="#333333">land 
+													ice, such as mountain 
+													glaciers and polar ice 
+													sheets, to melt and go back 
+													into the oceans. Second, 
+													ocean water is expanding&nbsp;</font></font>because 
+													of<font color="#000000">&nbsp;</font></span><font color="#333333">its 
+													rising temperature.</font></font><span lang="EN-US" style="color: rgb(187, 0, 0); font-size: 30pt"></p>
+													</span></span>
+													<p align="justify"></span>
+													<span style="font-size: 16pt" lang="EN-US">
+													<span lang="EN-US" style="color: rgb(187, 0, 0)">
+													<font color="#333333">The 
+													rising sea level must be 
+													taken seriously&nbsp;</font></span><font color="#CC0000"><span lang="EN-US">because</span></font><span lang="EN-US" style="color: rgb(187, 0, 0)"><font color="#333333">&nbsp;it 
+													is a real threat to people. 
+													It could&nbsp;</font></span><font color="#CC0000"><span lang="EN-US">result 
+													in</span></font><span lang="EN-US" style="color: rgb(187, 0, 0)"><font color="#333333">&nbsp;</font></span></span><span lang="EN-US" style="color: rgb(187, 0, 0); font-size: 30pt"><font color="#CC0000"><font color="#333333"><span style="font-size: 16pt" lang="EN-US">floods 
+													in low-lying areas and&nbsp;</span></font><span style="font-size: 16pt" lang="EN-US">make<font color="#000000">&nbsp;</font></span><font color="#333333"><span style="font-size: 16pt" lang="EN-US">storm 
+													surges more dangerous to 
+													coastline communities. Sea 
+													level rise also&nbsp;</span></font><span style="font-size: 16pt" lang="EN-US">causes<font color="#000000">&nbsp;</font><font color="#333333">saltwater 
+													to seep into groundwater 
+													supplies, which could&nbsp;</font>lead 
+													to<font color="#000000">&nbsp;</font></span></font></span><span style="font-size: 16pt"><font color="#333333"><span lang="EN-US">drought.</span></font><font color="#CC0000"><span lang="EN-US" style="color: rgb(187, 0, 0); font-size: 30pt"><br>
+&nbsp;</span></font></span></td>
+												</tr>
+											</table>
+											<p style="margin: 0 80px">
+											<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+											</font></p>
+											<p style="margin: 0 80px">
+											<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;
+											&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+											</font></p>
+											<p style="margin-top: 0; margin-bottom: 0" align="center">
+											<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp; &nbsp;&nbsp;&nbsp;</font><font face="Arial" style="font-size: 13pt">
+											<a href="home-tutorials.php">
+											<img border="0" id="img8" src="images/backa.jpg" alt="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img8',/*url*/'images/backb.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img8',/*url*/'images/backa.jpg')"  fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text"></a></a></font></p>
+											<p style="margin: 0 80px">
+											<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;
+											</font></p>
+											<p style="margin: 0 80px">
+											<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;
+											</font>
+										</div>
+										</td>
+									</tr>
+								</table>
+								<img border="0" src="../../images/lessons-gen-bottom.jpg" width="900" ></td>
+							</tr>
+							</table>
+						</td>
+					</tr>
+					</table>
+				</td>
+			</tr>
+			<tr>
+				<td bgcolor="#0086CE">
+			<p align="center" style="margin-top: 5px; margin-bottom: 5px">
+            <font style="font-size: 10pt"><span style="mso-spacerun: yes">
+			<font face="Arial" color="#FFFFFF">
+            Copyright&nbsp; 2010
+        </font><b><font face="Arial" color="#365669">
+        	<a href="../modules/english-menu.php"><font color="#FFFFFF">KPluz.com</font></a></font></b><font face="Arial" color="#FFFFFF">. All Rights Reserved.</font></span></font></p>
+				</td>
+			</tr>
+			</table>
+	</div>
+</div>
+
+</body>
+
+</html>

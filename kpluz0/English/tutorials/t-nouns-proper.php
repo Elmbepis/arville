@@ -1,0 +1,508 @@
+<?php
+require_once __DIR__ . '/../../auth-tutorial.php';
+$grd = kpluzRequireTutorialSession('../../login.php');
+?>
+
+
+
+
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="en-us">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>Proper Nouns - EnglishPluz.com</title>
+<script language="JavaScript">
+<!--
+function FP_swapImg() {//v1.0
+ var doc=document,args=arguments,elm,n; doc.$imgSwaps=new Array(); for(n=2; n<args.length;
+ n+=2) { elm=FP_getObjectByID(args[n]); if(elm) { doc.$imgSwaps[doc.$imgSwaps.length]=elm;
+ elm.$src=elm.src; elm.src=args[n+1]; } }
+}
+
+function FP_preloadImgs() {//v1.0
+ var d=document,a=arguments; if(!d.FP_imgs) d.FP_imgs=new Array();
+ for(var i=0; i<a.length; i++) { d.FP_imgs[i]=new Image; d.FP_imgs[i].src=a[i]; }
+}
+
+function FP_getObjectByID(id,o) {//v1.0
+ var c,el,els,f,m,n; if(!o)o=document; if(o.getElementById) el=o.getElementById(id);
+ else if(o.layers) c=o.layers; else if(o.all) el=o.all[id]; if(el) return el;
+ if(o.id==id || o.name==id) return o; if(o.childNodes) c=o.childNodes; if(c)
+ for(n=0; n<c.length; n++) { el=FP_getObjectByID(id,c[n]); if(el) return el; }
+ f=o.forms; if(f) for(n=0; n<f.length; n++) { els=f[n].elements;
+ for(m=0; m<els.length; m++){ el=FP_getObjectByID(id,els[n]); if(el) return el; } }
+ return null;
+}
+// -->
+</script>
+</head>
+
+<body background="../../images/bluetop-bg.jpg" onload="FP_preloadImgs(/*url*/'../../images/header1c.jpg', /*url*/'../../images/header1b.jpg', /*url*/'../../images/header2c.jpg', /*url*/'../../images/header2b.jpg', /*url*/'../../images/header3c.jpg', /*url*/'../../images/header3b.jpg', /*url*/'../../images/header4c.jpg', /*url*/'../../images/header4b.jpg', /*url*/'../../images/header5c.jpg', /*url*/'../../images/header5b.jpg', /*url*/'../../images/header6c.jpg', /*url*/'../../images/header6b.jpg', /*url*/'images/backb.jpg')">
+
+<div align="center">
+
+<table width="900"><tr><td height="100">
+	<div align="center">
+		<table border="0" width="900" cellspacing="0" cellpadding="0">
+			<tr>
+				<td width="193" height="100" valign="top">
+				<a href="../modules/english-menu.php">
+				<img border="0" src="../../images/header-logo.jpg"></a></td>
+				<td width="133" valign="top">
+										<a href="/how-to-use-kpluz.php">
+										<img border="0" id="img1" src="../../images/header1a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img1',/*url*/'../../images/header1b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img1',/*url*/'../../images/header1a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img1',/*url*/'../../images/header1c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img1',/*url*/'../../images/header1b.jpg')"></a></td>
+				<td width="133" valign="top">
+										<a href="/bluebars_student.php">
+										<img border="0" id="img2" src="../../images/header2a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img2',/*url*/'../../images/header2b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img2',/*url*/'../../images/header2a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img2',/*url*/'../../images/header2c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img2',/*url*/'../../images/header2b.jpg')"></a></td>
+				<td width="133" valign="top">
+										<a href="/programs.php">
+										<img border="0" id="img3" src="../../images/header3a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img3',/*url*/'../../images/header3b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img3',/*url*/'../../images/header3a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img3',/*url*/'../../images/header3c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img3',/*url*/'../../images/header3b.jpg')"></a></td>
+				<td width="134" valign="top">
+										<a href="/community.php">
+										<img border="0" id="img4" src="../../images/header4a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img4',/*url*/'../../images/header4b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img4',/*url*/'../../images/header4a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img4',/*url*/'../../images/header4c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img4',/*url*/'../../images/header4b.jpg')"></a></td>
+				<td width="134" valign="top">
+										<a href="/contact.php">
+										<img border="0" id="img5" src="../../images/header5a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img5',/*url*/'../../images/header5b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img5',/*url*/'../../images/header5a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img5',/*url*/'../../images/header5c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img5',/*url*/'../../images/header5b.jpg')"></a></td>
+				<td width="134" valign="top">
+										<a href="../../logout.php">
+										<img border="0" id="img6" src="../../images/header6a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img6',/*url*/'../../images/header6b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img6',/*url*/'../../images/header6a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img6',/*url*/'../../images/header6c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img6',/*url*/'../../images/header6b.jpg')"></a></td>
+			</tr>
+		</table>
+	</div>
+	</td></tr></table>
+
+</div>
+
+	<div align="center">
+		<table border="0" width="900" cellspacing="0" cellpadding="0" id="table7">
+			<tr>
+				<td>
+				<table border="0" width="100%" cellspacing="0" cellpadding="0" id="table32">
+					<tr>
+						<td>
+						<table border="0" width="100%" cellspacing="0" cellpadding="0" id="table51">
+							<tr>
+								<td height="45" valign="bottom">
+								<img border="0" src="../../images/lessons-gen-top.jpg"></td>
+							</tr>
+							<tr>
+								<td valign="bottom" >
+								<table border="0" width="100%" cellspacing="0" cellpadding="0" id="table110">
+									<tr>
+										<td height="64" valign="bottom" background="../../images/lessons-gen-content.jpg">
+										<p align="center" style="margin-top: 50px; margin-bottom: 0; margin-left:80px; margin-right:80px">
+										<span style="font-weight: 700">
+										<font face="Arial" style="font-size: 22pt" color="#990000">
+										Proper Nouns&nbsp;</font></span></p>
+										
+										<div align="center">
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;&nbsp;
+											</font></p>
+<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;&nbsp;&nbsp;
+											</font></p>
+																	<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt; font-weight:700" color="#800080">
+																	Proper nouns</font><font face="Arial" style="font-size: 13pt" color="#333333"> 
+																	are the 
+																	names given 
+																	to specific 
+																	people, 
+																	places, 
+																	objects, and 
+																	events.&nbsp;&nbsp; 
+																	People's 
+																	names like 
+																	'Jose Rizal' 
+																	or 'Noynoy' 
+																	are proper 
+																	nouns.&nbsp; 
+																	Names of 
+																	pets like 
+																	'Bruno' or&nbsp; 
+																	'Bantay', or 
+																	of cities 
+																	like 
+																	'Manila' and 
+																	'Cebu City', 
+																	are also 
+																	proper 
+																	nouns.&nbsp; </font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;&nbsp;
+																	</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333"> 
+																	Proper nouns 
+																	are also 
+																	used to 
+																	refer to 
+																	specific 
+																	things that 
+																	we can't see 
+																	or touch 
+																	like the 
+																	seven days 
+																	of the week 
+																	('Monday', 
+																	'Tuesday', 
+																	etc.), the 
+																	twelve 
+																	months of 
+																	the year 
+																	(January, 
+																	February, 
+																	etc.), and 
+																	even 
+																	holidays 
+																	like Easter 
+																	and 
+																	Christmas. </font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;&nbsp;
+											</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial" style="font-size: 13pt" color="#333333">
+											Proper 
+																	nouns are 
+																	always </font>
+											<font face="Arial" style="font-size: 13pt" color="#990000">capitalized</font><font face="Arial" style="font-size: 13pt" color="#333333"> 
+											no matter where they are in a 
+											sentence.</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial">
+																	<span style="font-size: 13pt">&nbsp;
+																	</span>
+																	</font></p>
+											<table border="0" width="484" cellspacing="0" cellpadding="0">
+												<tr>
+													<td>
+													<img border="0" src="images/note-top.jpg" ></td>
+												</tr>
+												<tr>
+													<td background="images/note-middle.jpg" width="484">
+											<p style="margin-left: 45px; margin-right: 40px; margin-top: 0; margin-bottom: 0" align="center">
+																	<font face="Arial" style="font-size: 15pt" color="#990000">
+																	Victor</font><font face="Arial" style="font-size: 15pt" color="#000080">'s 
+																	favorite 
+																	planets are
+																	</font>
+																	<font face="Arial" style="font-size: 15pt" color="#990000">
+																	Earth</font><font face="Arial" style="font-size: 15pt" color="#000080">, </font>
+																	<font face="Arial" style="font-size: 15pt" color="#990000">
+																	Jupiter</font><font face="Arial" style="font-size: 15pt" color="#000080">, 
+																	and </font>
+																	<font face="Arial" style="font-size: 15pt" color="#990000"> 
+																	Saturn</font><font face="Arial" style="font-size: 15pt" color="#000080">.</font></p>
+													</td>
+												</tr>
+												<tr>
+													<td >
+<img border="0" src="images/note-bottom.jpg"></td>
+												</tr>
+												</table>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											&nbsp;</p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333">
+																	In the 
+																	sentence 
+																	above, the 
+																	proper nouns 
+																	are &#39;Victor&#39;, 
+																	&#39;Earth&#39;, 
+																	'Jupiter', 
+																	and 
+																	&#39;Saturn&#39;.&nbsp; 
+																	They are 
+																	proper nouns 
+																	because they 
+																	all refer to 
+																	something 
+																	specific, 
+																	i.e., Victor 
+																	is a 
+																	specific 
+																	person and 
+																	the planets 
+																	to which the 
+																	other names 
+																	refer to are 
+																	also 
+																	specific.
+																	</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;
+																	</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#990000">
+																	Examples of 
+																	proper nouns 
+																	that refer 
+																	to people:</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt">&nbsp;
+																	</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333">
+																	&quot;Jose&quot;, 
+																	&quot;Andres&quot;, 
+																	&quot;Emilio&quot;, 
+																	&quot;Diego&quot;, 
+																	&quot;Gabriela&quot;, 
+																	&quot;John&quot;, 
+																	&quot;Peter&quot;, 
+																	&quot;Paul&quot;, 
+																	&quot;George&quot;, 
+																	&quot;Maria&quot;, 
+																	&quot;Andrew&quot;, 
+																	&quot;Gina&quot;, 
+																	&quot;Betty&quot;, 
+																	&quot;Linda&quot;, 
+																	&quot;Jeffrey&quot;, 
+																	&quot;Simon&quot;, 
+																	&quot;Mr. 
+																	Santos&quot;, 
+																	&quot;Mrs. Cruz&quot;, 
+																	&quot;Mr. Jones&quot;, 
+																	&quot;Manny 
+																	Pacquiao&quot;, &quot;Noynoy 
+																	Aquino&quot;, 
+																	&quot;Tito Boy&quot;, 
+																	&quot;Uncle 
+																	Ramon&quot;, 
+																	&quot;Auntie 
+																	Letty&quot;, 
+																	&quot;Mozart&quot;, 
+																	&quot;Albert 
+																	Einstein&quot;, 
+																	&quot;George 
+																	Washington&quot;, 
+																	&quot;Shakespeare&quot;</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;
+																	</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#990000">
+																	Examples of 
+																	proper nouns 
+																	that refer 
+																	to places:</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	&nbsp;</p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333">
+																	&quot;Makati&quot;, 
+																	&quot;Luzon&quot;, 
+																	&quot;Asia&quot;, 
+																	&quot;Cavite&quot;, 
+																	&quot;Batangas&quot;, 
+																	&quot;Laguna&quot;, 
+																	&quot;Davao&quot;, 
+																	&quot;Palawan&quot;, &quot;Luneta&quot;, 
+																	&quot;Quiapo&quot;, 
+																	&quot;SM 
+																	Mall of Asia&quot;, 
+																	&quot;Manila 
+																	Zoo&quot;, 
+																	&quot;Korea&quot;, 
+																	&quot;New York&quot;, 
+																	&quot;Tokyo&quot;, 
+																	&quot;Europe&quot;, 
+																	&quot;Paris&quot;</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;&nbsp;
+																	</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#990000">
+																	Examples of 
+																	proper nouns 
+																	that refer 
+																	to objects 
+																	and animals 
+																	(pets):</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt">&nbsp; </font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font color="#333333" face="Arial" style="font-size: 13pt">
+																	&quot;Toyota 
+																	Corolla&quot;, 
+																	&quot;Magnolia 
+																	Ice Cream&quot;, 
+																	&quot;San Miguel 
+																	Beer&quot;, &quot;Nike 
+																	Air Max&quot;, 
+																	&quot;Pentium&quot;, &quot;Lolong&quot;, 
+																	&quot;Pacman&quot;, &quot;Rintintin&quot;,&nbsp; 
+																	&quot;Brownie&quot;<br>
+																	&nbsp;&nbsp;&nbsp;
+																	</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#990000">
+																	Examples of 
+																	proper nouns 
+																	that refer 
+																	to things 
+																	that </font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#990000">
+																	you can&#39;t 
+																	see nor 
+																	touch:</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt">&nbsp;</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font color="#333333" face="Arial" style="font-size: 13pt">
+																	&quot;Wednesday&quot;, 
+																	&quot;Friday&quot;, &quot;Sunday&quot;, 
+																	&quot;July&quot;, 
+																	&quot;September&quot;, &quot;December&quot;, 
+																	&quot;Rizal 
+																	Day&quot;, 
+																	&quot;New Year&quot;, &quot;Araw 
+																	ng 
+																	Kagitingan&quot;</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;
+																	</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial" style="font-size: 13pt" color="#333333">
+																	Now let&#39;s 
+											look at another sentence:</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;&nbsp;
+											</font></p>
+											<table border="0" width="484" cellspacing="0" cellpadding="0">
+												<tr>
+													<td>
+													<img border="0" src="images/note-top.jpg" ></td>
+												</tr>
+												<tr>
+													<td background="images/note-middle.jpg" width="484">
+											<p style="margin-left: 45px; margin-right: 40px; margin-top: 0; margin-bottom: 0" align="center">
+																	<font face="Arial" style="font-size: 15pt" color="#990000">
+																	Roberto</font><font face="Arial" style="font-size: 15pt" color="#000080">
+																	ate a 
+																	blackberry 
+																	before 
+																	buying a </font>
+																	<font face="Arial" style="font-size: 15pt" color="#990000">
+																	Blackberry 
+																	Z10</font><font face="Arial" style="font-size: 15pt" color="#000080">. 
+																	He also ate 
+																	an apple 
+																	before using 
+																	his </font>
+																	<font face="Arial" style="font-size: 15pt" color="#990000">
+																	Apple 
+																	Macbook</font><font face="Arial" style="font-size: 15pt" color="#000080">.
+																	</font></p>
+													</td>
+												</tr>
+												<tr>
+													<td >
+<img border="0" src="images/note-bottom.jpg"></td>
+												</tr>
+												</table>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											&nbsp;</p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333">
+																	In this 
+																	second 
+																	example, the 
+																	proper nouns 
+																	are the 
+																	words 
+																	&#39;Roberto&#39;, 
+																	'Blackberry 
+																	Z10', 
+																	and 
+																	&#39;Apple 
+																	Macbook&#39;. 
+																	They are 
+																	proper nouns 
+																	because they 
+																	refer to a 
+																	specific 
+																	person and 
+																	two specific 
+																	objects.</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;&nbsp;
+																	</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333">
+																	Note that 
+																	the words 
+																	'blackberry' 
+																	and 'apple' 
+																	also 
+																	appeared in 
+																	the sentence 
+																	as common 
+																	nouns, 
+																	referring to 
+																	the fruits 
+																	that Roberto 
+																	ate. &nbsp;
+																	</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;&nbsp;
+																	</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+																	<font face="Arial" style="font-size: 13pt" color="#333333">
+																	To know more 
+																	about common 
+																	nouns and 
+																	how they 
+																	differ from 
+																	proper nouns,
+																	<a href="t-nouns-common.php">click here</a>.</font></p>
+											<p style="margin: 0 80px">
+											<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;
+											</font></p>
+											<p style="margin: 0 80px">
+											<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;
+											</font></p>
+											<p style="margin-top: 0; margin-bottom: 0" align="center">
+											<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp; &nbsp;&nbsp;&nbsp;</font><font face="Arial" style="font-size: 13pt">
+											<a href="home-tutorials.php">
+											<img border="0" id="img8" src="images/backa.jpg" alt="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img8',/*url*/'images/backb.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img8',/*url*/'images/backa.jpg')"  fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text"></a></a></font></p>
+											<p style="margin: 0 80px">
+											<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;
+											</font></p>
+											<p style="margin: 0 80px">
+											<font face="Arial" style="font-size: 13pt">&nbsp;&nbsp;
+											</font>
+										</div>
+										</td>
+									</tr>
+								</table>
+								<img border="0" src="../../images/lessons-gen-bottom.jpg" width="900" ></td>
+							</tr>
+							</table>
+						</td>
+					</tr>
+					</table>
+				</td>
+			</tr>
+			<tr>
+				<td bgcolor="#0086CE">
+			<p align="center" style="margin-top: 5px; margin-bottom: 5px">
+            <font style="font-size: 10pt"><span style="mso-spacerun: yes">
+			<font face="Arial" color="#FFFFFF">
+            Copyright&nbsp; 2010
+        </font><b><font face="Arial" color="#365669">
+        	<a href="../modules/english-menu.php"><font color="#FFFFFF">KPluz.com</font></a></font></b><font face="Arial" color="#FFFFFF">. All Rights Reserved.</font></span></font></p>
+				</td>
+			</tr>
+			</table>
+	</div>
+</div>
+
+</body>
+
+</html>

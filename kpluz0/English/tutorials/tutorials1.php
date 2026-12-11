@@ -1,0 +1,358 @@
+<?php
+require_once __DIR__ . '/../../auth-tutorial.php';
+$grd = (int)($_SESSION['user_grade'] ?? 0);
+if ($grd < 0 || $grd > 10) { $grd = 0; }
+?>
+
+
+
+
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="en-us">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>English Tutorials for all Grade Levels - EnglishPluz.com</title>
+<script language="JavaScript">
+<!--
+function FP_swapImg() {//v1.0
+ var doc=document,args=arguments,elm,n; doc.$imgSwaps=new Array(); for(n=2; n<args.length;
+ n+=2) { elm=FP_getObjectByID(args[n]); if(elm) { doc.$imgSwaps[doc.$imgSwaps.length]=elm;
+ elm.$src=elm.src; elm.src=args[n+1]; } }
+}
+
+function FP_preloadImgs() {//v1.0
+ var d=document,a=arguments; if(!d.FP_imgs) d.FP_imgs=new Array();
+ for(var i=0; i<a.length; i++) { d.FP_imgs[i]=new Image; d.FP_imgs[i].src=a[i]; }
+}
+
+function FP_getObjectByID(id,o) {//v1.0
+ var c,el,els,f,m,n; if(!o)o=document; if(o.getElementById) el=o.getElementById(id);
+ else if(o.layers) c=o.layers; else if(o.all) el=o.all[id]; if(el) return el;
+ if(o.id==id || o.name==id) return o; if(o.childNodes) c=o.childNodes; if(c)
+ for(n=0; n<c.length; n++) { el=FP_getObjectByID(id,c[n]); if(el) return el; }
+ f=o.forms; if(f) for(n=0; n<f.length; n++) { els=f[n].elements;
+ for(m=0; m<els.length; m++){ el=FP_getObjectByID(id,els[n]); if(el) return el; } }
+ return null;
+}
+// -->
+</script>
+</head>
+
+<body style="margin:0; padding:20px 0 0; background: url('../../images/bluetop-bg.jpg') repeat-x top left;" onload="FP_preloadImgs(/*url*/'../../images/header1c.jpg', /*url*/'../../images/header1b.jpg', /*url*/'../../images/header2c.jpg', /*url*/'../../images/header2b.jpg', /*url*/'../../images/header3c.jpg', /*url*/'../../images/header3b.jpg', /*url*/'../../images/header4c.jpg', /*url*/'../../images/header4b.jpg', /*url*/'../../images/header5c.jpg', /*url*/'../../images/header5b.jpg', /*url*/'../../images/header6c.jpg', /*url*/'../../images/header6b.jpg')">
+<div align="center" style="margin:0; padding:0; line-height:0;">
+    <table width="900" cellspacing="0" cellpadding="0" style="margin:0; padding:0; border-collapse:collapse;">
+        <tr><td style="padding:0; margin:0; line-height:0;">
+            <div align="center" style="margin:0; padding:0; line-height:0;">
+                <table border="0" width="900" cellspacing="0" cellpadding="0" style="margin:0; padding:0; border-collapse:collapse;">
+                    <tr>
+                        <td width="193" valign="top" style="padding:0; margin:0; line-height:0;"><a href="../../app/menu.php"><img border="0" src="../../images/header-logo.jpg" alt="KPluz Logo" style="display:block;"></a></td>
+                        <td width="133" valign="top" style="padding:0; margin:0; line-height:0;"><a href="../../how-to-use-kpluz.php"><img border="0" id="img1" src="../../images/header1a.jpg" style="display:block;" onmouseover="FP_swapImg(1,0,'img1','../../images/header1b.jpg')" onmouseout="FP_swapImg(0,0,'img1','../../images/header1a.jpg')" onmousedown="FP_swapImg(1,0,'img1','../../images/header1c.jpg')" onmouseup="FP_swapImg(0,0,'img1','../../images/header1b.jpg')"></a></td>
+                        <td width="133" valign="top" style="padding:0; margin:0; line-height:0;"><a href="../../bluebars_student.php"><img border="0" id="img2" src="../../images/header2a.jpg" style="display:block;" onmouseover="FP_swapImg(1,0,'img2','../../images/header2b.jpg')" onmouseout="FP_swapImg(0,0,'img2','../../images/header2a.jpg')" onmousedown="FP_swapImg(1,0,'img2','../../images/header2c.jpg')" onmouseup="FP_swapImg(0,0,'img2','../../images/header2b.jpg')"></a></td>
+                        <td width="133" valign="top" style="padding:0; margin:0; line-height:0;"><a href="../../programs.php"><img border="0" id="img3" src="../../images/header3a.jpg" style="display:block;" onmouseover="FP_swapImg(1,0,'img3','../../images/header3b.jpg')" onmouseout="FP_swapImg(0,0,'img3','../../images/header3a.jpg')" onmousedown="FP_swapImg(1,0,'img3','../../images/header3c.jpg')" onmouseup="FP_swapImg(0,0,'img3','../../images/header3b.jpg')"></a></td>
+                        <td width="134" valign="top" style="padding:0; margin:0; line-height:0;"><a href="../../community.php"><img border="0" id="img4" src="../../images/header4a.jpg" style="display:block;" onmouseover="FP_swapImg(1,0,'img4','../../images/header4b.jpg')" onmouseout="FP_swapImg(0,0,'img4','../../images/header4a.jpg')" onmousedown="FP_swapImg(1,0,'img4','../../images/header4c.jpg')" onmouseup="FP_swapImg(0,0,'img4','../../images/header4b.jpg')"></a></td>
+                        <td width="134" valign="top" style="padding:0; margin:0; line-height:0;"><a href="../../contact.php"><img border="0" id="img5" src="../../images/header5a.jpg" style="display:block;" onmouseover="FP_swapImg(1,0,'img5','../../images/header5b.jpg')" onmouseout="FP_swapImg(0,0,'img5','../../images/header5a.jpg')" onmousedown="FP_swapImg(1,0,'img5','../../images/header5c.jpg')" onmouseup="FP_swapImg(0,0,'img5','../../images/header5b.jpg')"></a></td>
+                        <td width="134" valign="top" style="padding:0; margin:0; line-height:0;"><a href="../../logout.php"><img border="0" id="img6" src="../../images/header6a.jpg" style="display:block;" onmouseover="FP_swapImg(1,0,'img6','../../images/header6b.jpg')" onmouseout="FP_swapImg(0,0,'img6','../../images/header6a.jpg')" onmousedown="FP_swapImg(1,0,'img6','../../images/header6c.jpg')" onmouseup="FP_swapImg(0,0,'img6','../../images/header6b.jpg')"></a></td>
+                    </tr>
+                </table>
+            </div>
+        </td></tr>
+    </table>
+</div>
+
+<div style="height:30px; line-height:10px; font-size:0;">&nbsp;</div>
+
+<div align="center">
+		<table border="0" width="800" cellspacing="0" cellpadding="0" id="table7">
+			<tr>
+				<td>
+				<table border="0" width="100%" cellspacing="0" cellpadding="0" id="table61">
+					<tr>
+						<td colspan="3">
+						<img border="0" src="images/tutorials-top.jpg"></td>
+					</tr>
+					<tr>
+						<td background="images/tutorials-left.jpg" valign="top" width="94">
+						&nbsp;</td>
+						<td background="images/tutorials-middle.jpg" height="427" valign="top" width="613">
+						<div align="center">
+							<table border="0" width="613" cellspacing="0" cellpadding="0" id="table97">
+								<tr>
+									<td width="1027" align="center" colspan="3">
+									<p style="margin-top: 25px; margin-bottom: 35px">
+									<img border="0" src="images/note-letters-phonics.jpg" width="241" height="115"></td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+									<p style="margin-top:0; margin-bottom:20px">
+											<a href="t1-alphabet.php">
+											<img border="0" id="alphabet-home27"  src="images/alphabeta.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'alphabet-home27', /*url*/'images/alphabetb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'alphabet-home27', /*url*/'images/alphabeta.jpg')"></a></td>
+									<td width="204" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											  
+											<a href="t1-vowels-short-long.php">
+											  
+											<img border="0" id="vowels-short-long-home24"  src="images/vowels-short-longa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'vowels-short-long-home24', /*url*/'images/vowels-short-longb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'vowels-short-long-home24', /*url*/'images/vowels-short-longa.jpg')"></a><a href="t1-vocpics-dining-room.php">
+											</a></td>
+									<td width="205" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											&nbsp;<a href="t1-letter-blends.php"><img border="0" id="letter-blends-home25"  src="images/letter-blendsa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'letter-blends-home25', /*url*/'images/letter-blendsb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'letter-blends-home25', /*url*/'images/letter-blendsa.jpg')"></a></td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+									<p style="margin-top:0; margin-bottom:20px">
+											<a href="t1-digraphs-vowels.php">
+											<img border="0" id="digraphsv-home22"  src="images/digraphsva.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'digraphsv-home22', /*url*/'images/digraphsvb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'digraphsv-home22', /*url*/'images/digraphsva.jpg')"></a></td>
+									<td width="204" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-digraphs-cons.php">
+											<img border="0" id="digraphsc-home21"  src="images/digraphsca.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'digraphsc-home21', /*url*/'images/digraphscb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'digraphsc-home21', /*url*/'images/digraphsca.jpg')"></a><a href="t1-vocpics-dining-room.php">&nbsp;</a></td>
+									<td width="205" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											&nbsp;</td>
+								</tr>
+								<tr>
+									<td width="1027" align="center" colspan="3">
+									<p style="margin-top: 25px; margin-bottom: 20px">
+									<img border="0" src="images/note-vocabulary.jpg" width="246" height="114"></td>
+								</tr>
+								<tr>
+									<td width="1027" align="center" colspan="3">
+									<p style="margin-top: 20px; margin-bottom: 20px">
+									<img border="0" src="images/label-objects-names.jpg" width="216" height="74"></td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+									<p style="margin-top:0; margin-bottom:20px">
+											<a href="t1-vocpics-living-room.php">
+											<img border="0" id="vocpics-LR-home21"  src="images/vocpics-LRa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'vocpics-LR-home21', /*url*/'images/vocpics-LRb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'vocpics-LR-home21', /*url*/'images/vocpics-LRa.jpg')"></a></td>
+									<td width="204" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-vocpics-dining-room.php">
+											<img border="0" id="vocpics-DR-home22"  src="images/vocpics-DRa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'vocpics-DR-home22', /*url*/'images/vocpics-DRb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'vocpics-DR-home22', /*url*/'images/vocpics-DRa.jpg')">  
+											</a></td>
+									<td width="205" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-vocpics-bedroom.php">
+											<img border="0" id="vocpics-BR-home23"  src="images/vocpics-BRa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'vocpics-BR-home23', /*url*/'images/vocpics-BRb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'vocpics-BR-home23', /*url*/'images/vocpics-BRa.jpg')"></a>  
+											</td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+									<p style="margin-top:0; margin-bottom:20px">
+											<a href="t1-vocpics-bathroom.php">
+											<img border="0" id="vocpics-bathroom-home20"  src="images/vocpics-bathrooma.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'vocpics-bathroom-home20', /*url*/'images/vocpics-bathroomb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'vocpics-bathroom-home20', /*url*/'images/vocpics-bathrooma.jpg')"></a></td>
+									<td width="204" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-vocpics-kitchen.php">
+											<img border="0" id="vocpics-kitchen-home21"  src="images/vocpics-kitchena.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'vocpics-kitchen-home21', /*url*/'images/vocpics-kitchenb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'vocpics-kitchen-home21', /*url*/'images/vocpics-kitchena.jpg')"> 
+											</a></td>
+									<td width="205" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											  
+											<a href="t1-vocpics-helpers.php">
+											<img border="0" id="vocpics-helpers-home22"  src="images/vocpics-helpersa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'vocpics-helpers-home22', /*url*/'images/vocpics-helpersb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'vocpics-helpers-home22', /*url*/'images/vocpics-helpersa.jpg')"></a></td>
+								</tr>
+								<tr>
+									<td width="1027" align="center" colspan="3">
+									<p style="margin-top: 20px; margin-bottom: 20px">
+									<img border="0" src="images/label-word-rel.jpg" width="216" height="74"></td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+									<p style="margin-top:0; margin-bottom:20px">
+											<a href="t1-synonyms.php">
+											<img border="0" id="synonyms-home25"  src="images/synonymsa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'synonyms-home25', /*url*/'images/synonymsb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'synonyms-home25', /*url*/'images/synonymsa.jpg')"></a></td>
+									<td width="204" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-antonyms.php">
+											<img border="0" id="antonyms-home26"  src="images/antonymsa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'antonyms-home26', /*url*/'images/antonymsb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'antonyms-home26', /*url*/'images/antonymsa.jpg')"></a><a href="t1-vocpics-dining-room.php">
+											</a></td>
+									<td width="205" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-homonyms.php">
+											<img border="0" id="homonyms-home24"  src="images/homonymsa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'homonyms-home24', /*url*/'images/homonymsb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'homonyms-home24', /*url*/'images/homonymsa.jpg')"></a>  
+											</td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+									<p style="margin-top:0; margin-bottom:20px">
+											<a href="t1-rhyming-words.php">
+											<img border="0" id="rhyming-home23"  src="images/rhyminga.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'rhyming-home23', /*url*/'images/rhymingb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'rhyming-home23', /*url*/'images/rhyminga.jpg')"></a></td>
+									<td width="204" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-vocpics-dining-room.php">
+											&nbsp;</a></td>
+									<td width="205" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											&nbsp;</td>
+								</tr>
+								<tr>
+									<td width="1027" align="center" colspan="3">
+									<p style="margin-top: 25px; margin-bottom: 20px">
+									<img border="0" src="images/note-parts-of-speech.jpg" width="243" height="116"></td>
+								</tr>
+								<tr>
+									<td width="1027" align="center" colspan="3">
+									<p style="margin-top: 20px; margin-bottom: 20px">
+									<img border="0" src="images/label-nouns.jpg" width="171" height="72"></td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+									<p style="margin-top:0; margin-bottom:20px">
+											<a href="t1-nouns.php">
+											<img border="0" id="nouns-home19"  src="images/nounsa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'nouns-home19', /*url*/'images/nounsb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'nouns-home19', /*url*/'images/nounsa.jpg')"></a></td>
+									<td width="204" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-nouns-common-proper.php">
+											<img border="0" id="nouns-comprop-home20"  src="images/nouns-compropa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'nouns-comprop-home20', /*url*/'images/nouns-compropb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'nouns-comprop-home20', /*url*/'images/nouns-compropa.jpg')"></a><a href="t1-nouns-comprop.php">
+											</a></td>
+									<td width="205" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-nouns-proper.php">
+											&nbsp;</a><a href="t1-nouns-singular-plural.php"><img border="0" id="nouns-sing-plu-home24"  src="images/nouns-sing-plua.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'nouns-sing-plu-home24', /*url*/'images/nouns-sing-plub.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'nouns-sing-plu-home24', /*url*/'images/nouns-sing-plua.jpg')"></a></td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+									<p style="margin-top:0; margin-bottom:20px">
+											<a href="t1-nouns-count-mass.php">
+											<img border="0" id="nouns-countuncount-home25"  src="images/nouns-countuncounta.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'nouns-countuncount-home25', /*url*/'images/nouns-countuncountb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'nouns-countuncount-home25', /*url*/'images/nouns-countuncounta.jpg')"></a></td>
+									<td width="204" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-nouns-singular-plural.php">
+											&nbsp;</a><a href="t1-nouns-genders.php"><img border="0" id="nouns-genders-home23"  src="images/nouns-genders1a.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'nouns-genders-home23', /*url*/'images/nouns-gendersb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'nouns-genders-home23', /*url*/'images/nouns-genders1a.jpg')"></a></td>
+									<td width="205" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-nouns-countuncount.php">
+											&nbsp;</a></td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+									&nbsp;</td>
+									<td width="204" align="center">
+									<p style="margin-top: 20px; margin-bottom: 20px">
+									<img border="0" src="images/label-verbs.jpg" width="171" height="72"></td>
+									<td width="205" align="center">
+									&nbsp;</td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+									<p style="margin-top:0; margin-bottom:20px">
+											<a href="t1-verbs.php">
+											<img border="0" id="verbs-home21"  src="images/verbsa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'verbs-home21', /*url*/'images/verbsb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'verbs-home21', /*url*/'images/verbsa.jpg')"></a></td>
+									<td width="204" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-verbs-action.php">
+											<img border="0" id="verbs-action-home22"  src="images/verbs-action1a.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'verbs-action-home22', /*url*/'images/verbs-actionb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'verbs-action-home22', /*url*/'images/verbs-action1a.jpg')"></a><a href="t1-verbs-action.php">
+											</a></td>
+									<td width="205" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-verbs-linking.php">
+											<img border="0" id="verbs-linking-home23"  src="images/verbs-linkinga.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'verbs-linking-home23', /*url*/'images/verbs-linkingb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'verbs-linking-home23', /*url*/'images/verbs-linkinga.jpg')"></a></td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+									&nbsp;</td>
+									<td width="204" align="center">
+									<p style="margin-top: 20px; margin-bottom: 20px">
+									<img border="0" src="images/label-adjectives.jpg" width="171" height="72"></td>
+									<td width="205" align="center">
+									&nbsp;</td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+									<p style="margin-top:0; margin-bottom:20px">
+											<a href="t1-adjectives.php">
+											<img border="0" id="adjectives-home23"  src="images/adjectivesa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'adjectives-home23', /*url*/'images/adjectivesb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'adjectives-home23', /*url*/'images/adjectivesa.jpg')"></a></td>
+									<td width="204" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											<a href="t1-adjectives-types.php">
+											<img border="0" id="adj-types-home24"  src="images/adj-typesa.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'adj-types-home24', /*url*/'images/adj-typesb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'adj-types-home24', /*url*/'images/adj-typesa.jpg')"> 
+											</a></td>
+									<td width="205" align="center">
+									<p style="margin-top: 0; margin-bottom: 20px">
+											
+											</td>
+								</tr>
+								<tr>
+									<td width="1027" align="center" colspan="3">
+									<p style="margin-top: 25px; margin-bottom: 35px">
+									<img border="0" src="images/note-grammar.jpg" width="243" height="116"></td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+								<p style="margin-bottom: 20px">
+								<a href="t1-tense-simple-past.php">
+											<img border="0" id="simple-past-home25"  src="images/simple-pasta.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'simple-past-home25', /*url*/'images/simple-pastb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'simple-past-home25', /*url*/'images/simple-pasta.jpg')"></a></td>
+									<td width="204" align="center">
+								<p style="margin-bottom: 20px">
+								<a href="t1-simple-past.php">
+											&nbsp;</a><a href="t1-tense-simple-present.php"><img border="0" id="simple-present-home26"  src="images/simple-presenta.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'simple-present-home26', /*url*/'images/simple-presentb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'simple-present-home26', /*url*/'images/simple-presenta.jpg')"></a></td>
+									<td width="205" align="center">
+									<p style="margin-bottom: 20px">
+											<a href="t1-tense-simple-future.php">
+											<img border="0" id="simple-future-home23"  src="images/simple-futurea.jpg"  onmouseover="FP_swapImg(1,0,/*id*/'simple-future-home23', /*url*/'images/simple-futureb.jpg')"   onmouseout="FP_swapImg(0,0,/*id*/'simple-future-home23', /*url*/'images/simple-futurea.jpg')"></a></td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+								<p style="margin-bottom: 5px">
+											&nbsp;</td>
+									<td width="204" align="center">
+								<p style="margin-bottom: 20px">
+								</td>
+									<td width="205" align="center">
+									<p style="margin-bottom: 20px">
+								&nbsp;</td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+								<p style="margin-bottom: 5px">
+											&nbsp;</td>
+									<td width="204" align="center">
+								<p style="margin-bottom: 20px">
+								</td>
+									<td width="205" align="center">
+									<p style="margin-bottom: 20px">
+								&nbsp;</td>
+								</tr>
+								<tr>
+									<td width="204" align="center">
+								<p style="margin-bottom: 5px">
+											&nbsp;</td>
+									<td width="204" align="center">
+								<p style="margin-bottom: 20px">
+								</td>
+									<td width="205" align="center">
+									<p style="margin-bottom: 20px">
+								&nbsp;</td>
+								</tr>
+								</table>
+						</div>
+						</td>
+						<td background="images/tutorials-right.jpg" height="427" valign="top" width="93">
+						&nbsp;</td>
+					</tr>
+					<tr>
+						<td colspan="3">
+						<img border="0" src="images/tutorials-bottom.jpg"></td>
+					</tr>
+				</table>
+				</td>
+			</tr>
+			<tr>
+				<td bgcolor="#0086CE">
+			<p align="center" style="margin-top: 5px; margin-bottom: 5px">
+            <font style="font-size: 10pt"><span style="mso-spacerun: yes">
+			<font face="Arial" color="#FFFFFF">
+            Copyright&nbsp; 2010
+        </font><b><font face="Arial" color="#365669">
+        	<a href="../modules/english-menu.php"><font color="#FFFFFF">KPluz.com</font></a></font></b><font face="Arial" color="#FFFFFF">. All Rights Reserved.</font></span></font></p>
+				</td>
+			</tr>
+			</table>
+	</div>
+</div>
+
+</body>
+
+</html>
