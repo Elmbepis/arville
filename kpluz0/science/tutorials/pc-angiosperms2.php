@@ -1,0 +1,372 @@
+<?php
+require_once __DIR__ . '/../../auth-tutorial.php';
+$grd = kpluzRequireTutorialSession('../../login.php');
+?>
+
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="en-us">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>Flowering Plants (Angiosperms) - Tutorials - SciencePluz.com</title>
+<script language="JavaScript">
+<!--
+function FP_swapImg() {//v1.0
+ var doc=document,args=arguments,elm,n; doc.$imgSwaps=new Array(); for(n=2; n<args.length;
+ n+=2) { elm=FP_getObjectByID(args[n]); if(elm) { doc.$imgSwaps[doc.$imgSwaps.length]=elm;
+ elm.$src=elm.src; elm.src=args[n+1]; } }
+}
+
+function FP_preloadImgs() {//v1.0
+ var d=document,a=arguments; if(!d.FP_imgs) d.FP_imgs=new Array();
+ for(var i=0; i<a.length; i++) { d.FP_imgs[i]=new Image; d.FP_imgs[i].src=a[i]; }
+}
+
+function FP_getObjectByID(id,o) {//v1.0
+ var c,el,els,f,m,n; if(!o)o=document; if(o.getElementById) el=o.getElementById(id);
+ else if(o.layers) c=o.layers; else if(o.all) el=o.all[id]; if(el) return el;
+ if(o.id==id || o.name==id) return o; if(o.childNodes) c=o.childNodes; if(c)
+ for(n=0; n<c.length; n++) { el=FP_getObjectByID(id,c[n]); if(el) return el; }
+ f=o.forms; if(f) for(n=0; n<f.length; n++) { els=f[n].elements;
+ for(m=0; m<els.length; m++){ el=FP_getObjectByID(id,els[n]); if(el) return el; } }
+ return null;
+}
+// -->
+</script>
+</head>
+
+<body style="background-repeat: repeat-x; background-position: top left;" background="../../images/bluetop-bg.jpg" onload="FP_preloadImgs(/*url*/'../../images/header1c.jpg', /*url*/'../../images/header1b.jpg', /*url*/'../../images/header2c.jpg', /*url*/'../../images/header2b.jpg', /*url*/'../../images/header3c.jpg', /*url*/'../../images/header3b.jpg', /*url*/'../../images/header4c.jpg', /*url*/'../../images/header4b.jpg', /*url*/'../../images/header5c.jpg', /*url*/'../../images/header5b.jpg', /*url*/'../../images/header6c.jpg', /*url*/'../../images/header6b.jpg', /*url*/'images/backb.jpg')">
+
+<div align="center">
+
+<table width="900"><tr><td height="100">
+	<div align="center">
+		<table border="0" width="900" cellspacing="0" cellpadding="0">
+			<tr>
+				<td width="193" height="100" valign="top">
+				<a href="../modules/science-menu.php">
+				<img border="0" src="../../images/header-logo.jpg"></a></td>
+				<td width="133" valign="top">
+										<a href="../../how-to-use-kpluz.php">
+										<img border="0" id="img1" src="../../images/header1a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img1',/*url*/'../../images/header1b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img1',/*url*/'../../images/header1a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img1',/*url*/'../../images/header1c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img1',/*url*/'../../images/header1b.jpg')"></a></td>
+				<td width="133" valign="top">
+										<a href="../../bluebars_student.php">
+										<img border="0" id="img2" src="../../images/header2a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img2',/*url*/'../../images/header2b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img2',/*url*/'../../images/header2a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img2',/*url*/'../../images/header2c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img2',/*url*/'../../images/header2b.jpg')"></a></td>
+				<td width="133" valign="top">
+										<a href="../../programs.php">
+										<img border="0" id="img3" src="../../images/header3a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img3',/*url*/'../../images/header3b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img3',/*url*/'../../images/header3a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img3',/*url*/'../../images/header3c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img3',/*url*/'../../images/header3b.jpg')"></a></td>
+				<td width="134" valign="top">
+										<a href="../../community.php">
+										<img border="0" id="img4" src="../../images/header4a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img4',/*url*/'../../images/header4b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img4',/*url*/'../../images/header4a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img4',/*url*/'../../images/header4c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img4',/*url*/'../../images/header4b.jpg')"></a></td>
+				<td width="134" valign="top">
+										<a href="../../contact.php">
+										<img border="0" id="img5" src="../../images/header5a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img5',/*url*/'../../images/header5b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img5',/*url*/'../../images/header5a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img5',/*url*/'../../images/header5c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img5',/*url*/'../../images/header5b.jpg')"></a></td>
+				<td width="134" valign="top">
+										<a href="../../logout.php">
+										<img border="0" id="img6" src="../../images/header6a.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img6',/*url*/'../../images/header6b.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img6',/*url*/'../../images/header6a.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img6',/*url*/'../../images/header6c.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img6',/*url*/'../../images/header6b.jpg')"></a></td>
+			</tr>
+		</table>
+	</div>
+	</td></tr></table>
+
+</div>
+
+	<div align="center">
+		<table border="0" width="900" cellspacing="0" cellpadding="0" id="table7">
+			<tr>
+				<td>
+				<table border="0" width="100%" cellspacing="0" cellpadding="0" id="table32">
+					<tr>
+						<td>
+						<table border="0" width="100%" cellspacing="0" cellpadding="0" id="table51">
+							<tr>
+								<td height="45" valign="bottom">
+								<img border="0" src="../../images/lessons-gen-top.jpg"></td>
+							</tr>
+							<tr>
+								<td  valign="top" background="../../images/lessons-gen-content.jpg">
+								<div align="center">
+<div align="center">
+<p style="margin-top: 0; margin-bottom: 0; margin-left:80px; margin-right:100px" align="justify">
+											<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;&nbsp;&nbsp;
+											</font></p>
+											<p style="margin-top: 0; margin-bottom: 0; margin-left:80px; margin-right:100px" align="justify">
+											<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;&nbsp;&nbsp;
+											</font></p>
+								<span style="font-weight: 700">
+								<font face="Arial" color="#990000" style="font-size: 20pt">Flowering Plants</font></span><br/><br/>
+											<p sizset="false" sizcache04484763431941159="59 130 57" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;
+															</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial" style="font-size: 13pt" color="#333333">
+											Most plants bear flowers.&nbsp; They 
+											are called 
+											'flowering plants', or </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080">
+															'angiosperms</font><font face="Arial" style="font-size: 13pt" color="#333333">.</font><font face="Arial" style="font-size: 13pt" color="#800080">'</font><font face="Arial" style="font-size: 13pt" color="#333333"> 
+											Angiosperms 
+															also produce seeds, 
+															but not all plants 
+															that produce seeds 
+															also produce 
+															flowers.&nbsp; 
+															Plants that produce 
+															seeds but do not 
+															produce flowers are 
+															called </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080">
+															'gymnosperms</font><font face="Arial" style="font-size: 13pt" color="#333333">.</font><font face="Arial" style="font-size: 13pt" color="#800080">'</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											&nbsp;</p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial" style="font-size: 13pt" color="#333333">
+											In many plants, the flowers are the 
+											first parts that people notice. 
+											Many flowers are not just attractive and 
+											colorful, but are very fragrant as 
+											well.&nbsp; Their innate beauty and 
+											good smell are their means for 
+											attracting pollinators. Pollinators 
+											are animals such as birds or insects 
+											that help angiosperms reproduce.</font></p>
+											<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;
+															</font>
+											<div align="left">
+												<table border="0" width="376" cellspacing="0" cellpadding="0" style="margin-left: 80; margin-top: 10; margin-bottom: 10">
+													<tr>
+														<td>
+														<img border="0" src="images/flowers1.jpg" width="562" height="152"></td>
+													</tr>
+													<tr>
+														<td>
+														<p align="justify">
+														<font face="Arial" style="font-size: 11pt" color="#444444">
+														Flowers come in all 
+														shapes, sizes, and 
+														colors.</font></td>
+													</tr>
+												</table>
+											</div>
+											<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;&nbsp;
+															</font>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial" style="font-size: 13pt" color="#333333">
+											But not all flowers are colorful or 
+											smell good.&nbsp; Many plants have 
+											flowers that are small or not so 
+											colorful, so we don't notice them.&nbsp; 
+											Just like the other parts of a plant, flowers come in many 
+											shapes, sizes, and colors.</font></p>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;&nbsp;
+											</font></p>
+											<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">
+															The flower is the </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080">
+															reproductive</font><font face="Arial" style="font-size: 13pt" color="#333333">
+															organ of flowering 
+															plants.&nbsp; It is 
+															the most remarkable 
+															feature that 
+															distinguishes 
+															flowering plants 
+															from other seed 
+															plants.&nbsp; The 
+															seeds of flowering 
+															plants are kept 
+															inside </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080">
+															ovaries</font><font face="Arial" style="font-size: 13pt" color="#333333">
+															for protection.&nbsp; </font>
+															<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															&nbsp;<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial" style="font-size: 13pt" color="#333333">
+											Some plants also bear </font>
+											<font face="Arial" style="font-size: 13pt" color="#800080">
+											fruits</font><font face="Arial" style="font-size: 13pt" color="#333333">. 
+											All fruits develop from the 
+															ovaries of flowers, which is 
+															why seeds are found 
+															inside the fruits of 
+															many plants. </font></p>
+											<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;
+															</font>
+											<div align="left">
+												<table border="0" width="376" cellspacing="0" cellpadding="0" style="margin-left: 80; margin-top: 10; margin-bottom: 10">
+													<tr>
+														<td>
+														<font face="Arial">
+														<img border="0" src="images/flower-fruit.jpg"></font></td>
+													</tr>
+													<tr>
+														<td>
+														<p align="justify">
+														<font face="Arial" style="font-size: 11pt" color="#444444">
+														How the ovary of a 
+														papaya flower turns into 
+														a papaya fruit</font></td>
+													</tr>
+												</table>
+											</div>
+											<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;&nbsp;
+															</font>
+											<p style="margin-left: 80px; margin-right: 80px; margin-top: 0; margin-bottom: 0" align="justify">
+											<font face="Arial" style="font-size: 13pt" color="#333333">
+											But not all flowers become fruits. 
+											This is why some plants only bear 
+											flowers, but not fruits. </font></p>
+											<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;
+															</font>
+											<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">
+															Flowering plants 
+															reproduce by 
+															pollination. </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080">
+															Pollination</font><font face="Arial" style="font-size: 13pt" color="#333333"> 
+															simply means that 
+															pollen grains from 
+															the male sex organ 
+															(called </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080">
+															stamen</font><font face="Arial" style="font-size: 13pt" color="#333333">) 
+															are carried by wind 
+															or pollinators to the 
+															female sex organ 
+															(called </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080">
+															pistil</font><font face="Arial" style="font-size: 13pt" color="#333333">).&nbsp;
+															</font>
+											<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;&nbsp;&nbsp;
+															</font>
+											<div align="left">
+												<table border="0" width="389" cellspacing="0" cellpadding="0" style="margin-left: 80; margin-top: 10; margin-bottom: 10">
+													<tr>
+														<td>
+														<img border="0" src="images/pollination1.jpg"></td>
+													</tr>
+													<tr>
+														<td>
+														<p align="justify">
+														<font face="Arial" style="font-size: 11pt" color="#444444">
+														Animals such as birds 
+														and insects play an 
+														important role in plant 
+														pollination</font><font color="#444444" face="Arial"><span style="font-size: 11pt">.</span></font></td>
+													</tr>
+												</table>
+											</div>
+											<p style="margin-top: 0; margin-bottom: 0; margin-left:80px; margin-right:80px" align="justify">
+											<font face="Arial" style="font-size: 13pt">&nbsp;
+											</font></p>
+											<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">
+															Once a pollen grain 
+															touches the </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080">
+															stigma</font><font face="Arial" style="font-size: 13pt" color="#333333">
+															of the pistil, a </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080">
+															pollen tube</font><font face="Arial" style="font-size: 13pt" color="#333333">
+															will be sent down to 
+															the </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080">
+															ovary</font><font face="Arial" style="font-size: 13pt" color="#333333">. 
+															The pollen tube 
+															releases sperm cells 
+															that will: 1) fertilize 
+															the </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080">
+															ovules</font><font face="Arial" style="font-size: 13pt" color="#333333"> 
+															or eggs in the
+															ovary of the flower 
+															to form the plant 
+															zygote, and 2) start 
+															a process that will 
+															produce the 
+															endosperm. 
+															</font>
+											<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;
+															</font>
+											<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333"> 
+															The
+															</font>
+															<font face="Arial" style="font-size: 13pt" color="#800080"> 
+															endosperm</font><font face="Arial" style="font-size: 13pt" color="#333333"> 
+															is the food-storing 
+															part of the seed 
+															that will nourish 
+															the developing plant 
+															embryo.</font><p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp;
+															</font>
+											<p sizset="false" sizcache04484763431941159="59 130 70" style="margin-left: 80px; margin-right: 80px; margin-top:0; margin-bottom:0" align="justify">
+															<font face="Arial" style="font-size: 13pt" color="#333333">
+															The plant zygote and 
+															the accompanying 
+															endosperm, as well 
+															as the </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080">
+															seed coat</font><font face="Arial" style="font-size: 13pt" color="#333333"> 
+															that encloses them, 
+															comprise the </font>
+															<font face="Arial" style="font-size: 13pt" color="#800080"> 
+															seed</font><font face="Arial" style="font-size: 13pt" color="#333333">.&nbsp; 
+															Seeds are the 
+															propagative parts 
+															from which new 
+															plants will develop 
+															and grow.</font><p style="margin-top: 0; margin-bottom: 0" align="center">
+											<font face="Arial" style="font-size: 13pt">&nbsp;
+											</font></p>
+											<p style="margin-top: 0; margin-bottom: 0" align="center">
+											<font face="Arial" style="font-size: 13pt">&nbsp;
+											</font></p>
+											<p style="margin-top: 0; margin-bottom: 0" align="center">
+											<font face="Arial" style="font-size: 13pt" color="#333333">&nbsp; &nbsp;&nbsp;&nbsp;</font><font face="Arial" style="font-size: 13pt"><a href="home-tutorials.php"><img border="0" id="img8" src="images/backa.jpg" alt="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img8',/*url*/'images/backb.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img8',/*url*/'images/backa.jpg')"  fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text"></a></font></p>
+											<p style="margin-top: 0; margin-bottom: 0" align="center">
+											<font face="Arial" style="font-size: 13pt">&nbsp;
+											</font></p>
+											<p style="margin-top: 0; margin-bottom: 0" align="center">
+											<font face="Arial" style="font-size: 13pt">&nbsp;
+											</font></p>
+								</div>
+								</td>
+							</tr>
+							<tr>
+								<td valign="bottom" >
+								<img border="0" src="../../images/lessons-gen-bottom.jpg" width="900" ></td>
+							</tr>
+							</table>
+						</td>
+					</tr>
+					</table>
+				</td>
+			</tr>
+			<tr>
+				<td bgcolor="#0086CE">
+			<p align="center" style="margin-top: 5px; margin-bottom: 5px">
+            <font style="font-size: 10pt"><span style="mso-spacerun: yes">
+			<font face="Arial" color="#FFFFFF">
+            Copyright&nbsp; 2010
+        </font><b><font face="Arial" color="#365669">
+        	<a href="../modules/science-menu.php"><font color="#FFFFFF">KPluz.com</font></a></font></b><font face="Arial" color="#FFFFFF">. All Rights Reserved.</font></span></font></p>
+				</td>
+			</tr>
+			</table>
+	</div>
+</div>
+
+</body>
+
+</html>

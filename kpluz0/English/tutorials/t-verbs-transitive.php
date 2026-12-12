@@ -38,7 +38,7 @@ function FP_getObjectByID(id,o) {//v1.0
 </script>
 </head>
 
-<body background="../../images/bluetop-bg.jpg" onload="FP_preloadImgs(/*url*/'../../images/header1c.jpg',/*url*/'../../images/header1b.jpg',/*url*/'../../images/header2c.jpg',/*url*/'../../images/header2b.jpg',/*url*/'../../images/header3c.jpg',/*url*/'../../images/header3b.jpg',/*url*/'../../images/header4c.jpg',/*url*/'../../images/header4b.jpg',/*url*/'../../images/header5c.jpg',/*url*/'../../images/header5b.jpg',/*url*/'../../images/header6c.jpg',/*url*/'../../images/header6b.jpg',/*url*/'images/backb.jpg')">
+<body background="../../images/bluetop-bg.jpg" style="background-repeat: repeat-x; background-position: top left;" onload="FP_preloadImgs(/*url*/'../../images/header1c.jpg',/*url*/'../../images/header1b.jpg',/*url*/'../../images/header2c.jpg',/*url*/'../../images/header2b.jpg',/*url*/'../../images/header3c.jpg',/*url*/'../../images/header3b.jpg',/*url*/'../../images/header4c.jpg',/*url*/'../../images/header4b.jpg',/*url*/'../../images/header5c.jpg',/*url*/'../../images/header5b.jpg',/*url*/'../../images/header6c.jpg',/*url*/'../../images/header6b.jpg',/*url*/'images/backb.jpg')">
 
 <div align="center">
 

@@ -1,60 +1,52 @@
-<?php 
-//Checks if there is a login cookie
-if(isset($_COOKIE['KPluzID_my_site']) and isset($_COOKIE['KPluzKey_my_site']) )
-//if there is a cookie, require a log-in if the password is invalid
-{ 
-	$username = $_COOKIE['KPluzID_my_site']; 
-	$pass = $_COOKIE['KPluzKey_my_site'];
- 	require '../../offset.php';
- 	$kpluzbase = $offset+9876+ord(substr($username,0,1))*ord(substr($username,2,1))*318+ord(substr($username,1,1))*ord(substr($username,3,1))*1113+substr($username,4,1)*substr($username,5,1)*825+substr($username,6,1)*substr($username,7,1)*115+ord(substr($username,0,1))*substr($username,6,1)*712+substr($username,7,1)*substr($username,7,1)*16*1989;
-	$validpass0=$kpluzbase+ord(substr($username,0,1))*(substr($username,4,1)+1)*(substr($username,5,1)+1)*1234+234;
-	$validpass1=$kpluzbase+ord(substr($username,0,1))*(substr($username,4,1)+1)*(substr($username,5,1)+1)*1345+345;
-	$validpass2=$kpluzbase+ord(substr($username,0,1))*(substr($username,4,1)+1)*(substr($username,5,1)+1)*1456+456;
-	$validpass3=$kpluzbase+ord(substr($username,0,1))*(substr($username,4,1)+1)*(substr($username,5,1)+1)*1567+567;
-	$validpass4=$kpluzbase+ord(substr($username,0,1))*(substr($username,4,1)+1)*(substr($username,5,1)+1)*1678+678;
-	$validpass5=$kpluzbase+ord(substr($username,0,1))*(substr($username,4,1)+1)*(substr($username,5,1)+1)*1789+789;
-	$validpass6=$kpluzbase+ord(substr($username,0,1))*(substr($username,4,1)+1)*(substr($username,5,1)+1)*2123+987;
-	$validpass7=$kpluzbase+ord(substr($username,0,1))*(substr($username,4,1)+1)*(substr($username,5,1)+1)*2234+876;
-	$validpass8=$kpluzbase+ord(substr($username,0,1))*(substr($username,4,1)+1)*(substr($username,5,1)+1)*2345+765;
-	$validpass9=$kpluzbase+ord(substr($username,0,1))*(substr($username,4,1)+1)*(substr($username,5,1)+1)*2456+654;
-	$validpass10=$kpluzbase+ord(substr($username,0,1))*ord(substr($username,4,1))*(substr($username,5,1)+1)*2567+543;
-	$validpass11=$kpluzbase+ord(substr($username,0,1))*ord(substr($username,4,1))*(substr($username,5,1)+1)*1989+416;
-	$validpass12=$kpluzbase+ord(substr($username,0,1))*ord(substr($username,4,1))*(substr($username,5,1)+1)*1965+318;
-	
-	if ($pass==$validpass0){$grd=0;}			
-	if ($pass==$validpass1){$grd=1;}			
-	if ($pass==$validpass2){$grd=2;}			
-	if ($pass==$validpass3){$grd=3;}			
-	if ($pass==$validpass4){$grd=4;}			
-	if ($pass==$validpass5){$grd=5;}			
-	if ($pass==$validpass6){$grd=6;}			
-	if ($pass==$validpass7){$grd=7;}			
-	if ($pass==$validpass8){$grd=8;}			
-	if ($pass==$validpass9){$grd=9;}			
-	if ($pass==$validpass10){$grd=10;}			
-	if ($pass==$validpass11){$grd=11;}			
-	if ($pass==$validpass12){$grd=12;}			
-	
-	if (
-		$pass != $validpass0 and $pass != $validpass1 and $pass != $validpass2 and $pass != $validpass3 and $pass != $validpass4 and $pass != $validpass5 
-		and $pass != $validpass6 and $pass != $validpass7 and $pass != $validpass8 and $pass != $validpass9 and $pass != $validpass10 and $pass != $validpass11 and $pass != $validpass12
-		) 
-	{
-	header("Location: /logout.php"); 
-	}
-
-	}
-//if there is no cookie, require a log-in
-else
-	{
-	header("Location: /login.php"); 
-	}
-	
-	
+<?php
+session_name('KPLUZ_SESSION');
 session_start();
-if (!isset($_SESSION['level']))
-{$_SESSION['level']="Easy";}
 
+$base = rtrim(dirname($_SERVER['SCRIPT_NAME'], 3), '/');
+if (($_SESSION['logged_in'] ?? false) !== true) {
+    header('Location: ' . $base . '/login.php');
+    exit;
+}
+
+$grade = $_SESSION['user_grade'] ?? null;
+if ((!is_int($grade) && !is_string($grade)) ||
+    !preg_match('/\A(?:[0-9]|1[0-2])\z/', (string) $grade)) {
+    header('Location: ' . $base . '/app/menu.php');
+    exit;
+}
+
+$grd = (int) $grade;
+
+if (!isset($_SESSION['level'])) {
+    $_SESSION['level'] = 'Easy';
+}
+
+// Resolve the requested lesson within the signed-in student's grade folder.
+$file = $_GET['file'] ?? '';
+if (!is_string($file) || !preg_match('/\A[a-zA-Z0-9_-]+\z/', $file)) {
+    http_response_code(404);
+    exit('Schoolbook lesson not found.');
+}
+
+$gradeFolder = 'g' . $grd;
+$gradeDirectory = __DIR__ . DIRECTORY_SEPARATOR . $gradeFolder;
+$content = $gradeFolder . '/' . $file . '.php';
+$lessonPath = realpath(__DIR__ . '/' . $content);
+if (realpath($gradeDirectory) !== $gradeDirectory ||
+    $lessonPath === false || dirname($lessonPath) !== $gradeDirectory || !is_file($lessonPath)) {
+    http_response_code(404);
+    exit('Schoolbook lesson not found.');
+}
+
+// The grade directory also contains standalone pages such as the table of contents.
+$lessonSource = file_get_contents($lessonPath);
+if ($lessonSource === false ||
+    !preg_match('/\$title\s*=(?!=)/', $lessonSource) ||
+    !preg_match('/\$article\s*=(?!=)/', $lessonSource)) {
+    http_response_code(404);
+    exit('Schoolbook lesson not found.');
+}
+unset($lessonSource);
 ?>
 
 <html>
@@ -65,11 +57,10 @@ if (!isset($_SESSION['level']))
 
 <?php
 $font="";
-$content="g".$grd."/".$_GET['file'].".php";
-include $content;
+require $lessonPath;
 $title0=str_replace("<br/>"," ",$title); 
 echo "<title>".$title0." - Grade ".$grd." Math by KPluz</title>";
-$format=$_GET['format'];
+$format = ($_GET['format'] ?? null) === '1' ? '1' : '0';
 ?>
 
 <script language="JavaScript">
@@ -123,10 +114,10 @@ function FP_getObjectByID(id,o) {//v1.0
 											echo "<a href='$toc'>";
 										?><img border="0" id="img1" src="../../images/kpluz-books-toca.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img1',/*url*/'../../images/kpluz-books-tocb.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img1',/*url*/'../../images/kpluz-books-toca.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img1',/*url*/'../../images/kpluz-books-tocc.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img1',/*url*/'../../images/kpluz-books-tocb.jpg')"></a></td>
 				<td>
-										<a href="/home-math.php">
+										<a href="../modules/math-menu.php">
 										<img border="0" id="img2" src="../../images/kpluz-books-homea.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img2',/*url*/'../../images/kpluz-books-homeb.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img2',/*url*/'../../images/kpluz-books-homea.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img2',/*url*/'../../images/kpluz-books-homec.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img2',/*url*/'../../images/kpluz-books-homeb.jpg')"></a></td>
 				<td width="49">
-										<a href="/logout.php">
+										<a href="<?= htmlspecialchars($base, ENT_QUOTES, 'Windows-1252') ?>/logout.php">
 										<img border="0" id="img3" src="../../images/kpluz-books-logouta.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img3',/*url*/'../../images/kpluz-books-logoutb.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img3',/*url*/'../../images/kpluz-books-logouta.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img3',/*url*/'../../images/kpluz-books-logoutc.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img3',/*url*/'../../images/kpluz-books-logoutb.jpg')"></a></td>
 			</tr>
 		</table>

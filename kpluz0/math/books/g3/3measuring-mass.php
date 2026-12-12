@@ -8,7 +8,7 @@ $vio=$font."<font color='#800080'>";
 $blue=$font."<font color='#0000CC'>";
 $black=$font."<font color='#000000'>";
 
-if ($format==1){
+if (isset($format) and $format==1){
 	$tfont1="<span lang='EN-US' style='font-size:20pt;color:#000000'>"; 
 	$tfont2="<span lang='EN-US' style='font-size:20pt;color:#BB0000'>"; 
 	$tfont3="<span lang='EN-US' style='font-size:18pt;color:#800080'>"; 

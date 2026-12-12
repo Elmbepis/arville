@@ -290,8 +290,8 @@ else{echo $article;}
             <font style="font-size: 10pt"><span style="mso-spacerun: yes">
 			<font face="Arial" color="#444444">
             Copyright 2017
-        </font><a href="/home-science.php"><b>
-			<font face="Arial" color="#444444">K</font></b></a><b><font face="Arial" color="#365669"><a href="/home-science.php"><font color="#444444">Pluz.com</font></a></font></b><font face="Arial" color="#444444">. 
+        </font><a href="../modules/ap-menu.php"><b>
+			<font face="Arial" color="#444444">K</font></b></a><b><font face="Arial" color="#365669"><a href="../modules/ap-menu.php"><font color="#444444">Pluz.com</font></a></font></b><font face="Arial" color="#444444">. 
 			All Rights Reserved.</font></span></font></p>
 				</td>
 			</tr>

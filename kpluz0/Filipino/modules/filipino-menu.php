@@ -67,6 +67,21 @@ $reportCard = $iconBase . 'report-cardha.jpg';
 $reportCardHover = $iconBase . 'report-cardhb.jpg';
 $tutorials = $iconBase . 'tutorialsha.jpg';
 $tutorialsHover = $iconBase . 'tutorialshb.jpg';
+$tutorialPath = null;
+$bookPath = null;
+if ($grade <= 2) {
+    $tutorialPath = $grade === 2 ? 'tutorials/ftutorials2.php' : 'tutorials/ftutorials1.php';
+} elseif ($grade <= 6) {
+    $bookPath = "books/g{$grade}/{$grade}toc.php";
+} else {
+    $tutorialPath = 'tutorials/ftutorials-hs.php';
+    $bookPath = 'books/fbooks-hs.php';
+}
+
+$book = $grade >= 7 ? $iconBase . 'aklathsa.jpg' : $imageBase . 'booka.jpg';
+$bookHover = $grade >= 7 ? $iconBase . 'aklathsb.jpg' : $imageBase . 'bookb.jpg';
+$buttonCount = 2 + (int)($tutorialPath !== null) + (int)($bookPath !== null);
+$buttonWidth = $buttonCount === 4 ? '25%' : '33%';
 $videos = $iconBase . 'videosa.jpg';
 $videosHover = $iconBase . 'videosb.jpg';
 ?>
@@ -99,7 +114,13 @@ $videosHover = $iconBase . 'videosb.jpg';
                 '<?= $base ?>/images/header5c.jpg','<?= $base ?>/images/header5b.jpg',
                 '<?= $base ?>/images/header6c.jpg','<?= $base ?>/images/header6b.jpg'
             );
-            FP_preloadImgs('<?= $reportCardHover ?>','<?= $tutorialsHover ?>','<?= $videosHover ?>');
+            FP_preloadImgs('<?= $reportCardHover ?>','<?= $videosHover ?>');
+            <?php if ($tutorialPath !== null): ?>
+            FP_preloadImgs('<?= $tutorialsHover ?>');
+            <?php endif; ?>
+            <?php if ($bookPath !== null): ?>
+            FP_preloadImgs('<?= $bookHover ?>');
+            <?php endif; ?>
             <?php
             $hoverImages = [];
             foreach ($sections as $section) foreach ($section['modules'] as $mod) $hoverImages[] = $mod['image_hover'];
@@ -150,14 +171,19 @@ $videosHover = $iconBase . 'videosb.jpg';
                                     <table border="0" width="100%" cellspacing="0" cellpadding="0" style="margin:0; padding:0; border-collapse:collapse;">
                                         <tr><td colspan="3" style="padding:0; margin:0;">
                                             <div align="center" style="padding:0; margin:0;">
-                                                <table border="0" width="500" cellspacing="0" cellpadding="0" style="margin:0; padding:0; border-collapse:collapse;">
-                                                    <tr><td width="158" align="center" style="padding:0; margin:0;">&nbsp;</td><td width="159" align="center" style="padding:0; margin:0;">&nbsp;</td><td width="159" align="center" style="padding:0; margin:0;">&nbsp;</td></tr>
+                                                <table border="0" width="<?= $buttonCount === 4 ? 540 : 500 ?>" cellspacing="0" cellpadding="0" style="margin:0; padding:0; border-collapse:collapse;">
+                                                    <tr><td colspan="<?= $buttonCount ?>" style="padding:0; margin:0;">&nbsp;</td></tr>
                                                     <tr>
-                                                        <td width="158" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/report-card.php?subject=filipino"><img border="0" id="reportcardh-home1" src="<?= $reportCard ?>" onmouseover="FP_swapImg(1,0,'reportcardh-home1','<?= $reportCardHover ?>')" onmouseout="FP_swapImg(0,0,'reportcardh-home1','<?= $reportCard ?>')" style="display:inline-block;"></a></p></td>
-                                                        <td width="159" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/Filipino/tutorials/ftutorials<?= $grade ?>.php"><img border="0" id="tutorialsh-home2" src="<?= $tutorials ?>" onmouseover="FP_swapImg(1,0,'tutorialsh-home2','<?= $tutorialsHover ?>')" onmouseout="FP_swapImg(0,0,'tutorialsh-home2','<?= $tutorials ?>')" style="display:inline-block;"></a></p></td>
-                                                        <td width="159" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/videos/kpluz-vids-filipino-<?= $grade >= 3 ? '3-10' : '0-2' ?>.php"><img border="0" id="videos-home3" src="<?= $videos ?>" onmouseover="FP_swapImg(1,0,'videos-home3','<?= $videosHover ?>')" onmouseout="FP_swapImg(0,0,'videos-home3','<?= $videos ?>')" style="display:inline-block;"></a></p></td>
+                                                        <td width="<?= $buttonWidth ?>" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/report-card.php?subject=filipino"><img border="0" id="reportcardh-home1" src="<?= $reportCard ?>" onmouseover="FP_swapImg(1,0,'reportcardh-home1','<?= $reportCardHover ?>')" onmouseout="FP_swapImg(0,0,'reportcardh-home1','<?= $reportCard ?>')" style="display:inline-block;"></a></p></td>
+                                                        <?php if ($tutorialPath !== null): ?>
+                                                        <td width="<?= $buttonWidth ?>" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/Filipino/<?= $tutorialPath ?>"><img border="0" id="tutorialsh-home2" src="<?= $tutorials ?>" alt="Tutorials" onmouseover="FP_swapImg(1,0,'tutorialsh-home2','<?= $tutorialsHover ?>')" onmouseout="FP_swapImg(0,0,'tutorialsh-home2','<?= $tutorials ?>')" style="display:inline-block;"></a></p></td>
+                                                        <?php endif; ?>
+                                                        <?php if ($bookPath !== null): ?>
+                                                        <td width="<?= $buttonWidth ?>" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/Filipino/<?= $bookPath ?>"><img border="0" id="schoolbook-home" src="<?= $book ?>" alt="Schoolbook" onmouseover="FP_swapImg(1,0,'schoolbook-home','<?= $bookHover ?>')" onmouseout="FP_swapImg(0,0,'schoolbook-home','<?= $book ?>')" style="display:inline-block;"></a></p></td>
+                                                        <?php endif; ?>
+                                                        <td width="<?= $buttonWidth ?>" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/videos/videos.php?subject=filipino"><img border="0" id="videos-home3" src="<?= $videos ?>" onmouseover="FP_swapImg(1,0,'videos-home3','<?= $videosHover ?>')" onmouseout="FP_swapImg(0,0,'videos-home3','<?= $videos ?>')" style="display:inline-block;"></a></p></td>
                                                     </tr>
-                                                    <tr><td colspan="3" style="height:20px; line-height:0;">&nbsp;</td></tr>
+                                                    <tr><td colspan="<?= $buttonCount ?>" style="height:20px; line-height:0;">&nbsp;</td></tr>
                                                 </table>
                                             </div>
                                         </td></tr>

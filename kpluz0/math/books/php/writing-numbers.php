@@ -4,6 +4,7 @@ $grd=$grd;
 $format=$format;
 
 function genones($num) {
+	$words="";
 	if ($num==1){$words="one";}
 	if ($num==2){$words="two";}
 	if ($num==3){$words="three";}
@@ -17,6 +18,7 @@ function genones($num) {
 	}
 
 function gentens($num) {
+	if ($num<10){return genones($num);}
 	if ($num<20){
 		if ($num==10){$words="ten";}
 		if ($num==11){$words="eleven";}
@@ -52,9 +54,9 @@ function genhundreds($num) {
 	$dig2=substr($num,1,1);
 	$dig3=substr($num,2,1);
 	$numtens=$dig2*10+$dig3;
-	$wtens=gentens($numtens,$wtens);
-	$wones=genones($dig1,$wones);
-	$words=$wones." hundred ".$wtens;
+	$wtens=gentens($numtens);
+	$wones=genones($dig1);
+	$words=trim($wones." hundred ".$wtens);
 	return $words;
 	}
 

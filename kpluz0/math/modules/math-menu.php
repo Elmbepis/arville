@@ -116,6 +116,13 @@ if ($isHS) {
     $gamesHover = $base . '/math/images/gamesb.jpg';
 }
 
+$bookUrl = $base . '/math/books/g' . $grade . '/' . $grade . 'toc.php';
+if ($grade <= 2) {
+    $bookUrl = $base . '/math/tutorials/elem-tutorials' . ($grade <= 1 ? 1 : 2) . '.php';
+    $book = $base . '/math/modules/images/tutorialsa.jpg';
+    $bookHover = $base . '/math/modules/images/tutorialsb.jpg';
+}
+
 if (!file_exists($_SERVER['DOCUMENT_ROOT'] . $topBanner)) {
     $topBanner = $isHS ? $base . '/math/images/math-menu-hs-top.jpg' : $base . '/math/images/math-menu-top.jpg';
 }
@@ -209,7 +216,7 @@ if (!file_exists($_SERVER['DOCUMENT_ROOT'] . $topBanner)) {
                                                         <tr>
                                                             <td width="25%" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/report-card.php?subject=math"><img border="0" id="reportcard-home1" src="<?= $reportCard ?>" onmouseover="FP_swapImg(1,0,'reportcard-home1','<?= $reportCardHover ?>')" onmouseout="FP_swapImg(0,0,'reportcard-home1','<?= $reportCard ?>')" style="display:inline-block;"></a></p></td>
                                                             <td width="25%" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/math/solvers/solvers.php"><img border="0" id="solvers-home4" src="<?= $solvers ?>" onmouseover="FP_swapImg(1,0,'solvers-home4','<?= $solversHover ?>')" onmouseout="FP_swapImg(0,0,'solvers-home4','<?= $solvers ?>')" style="display:inline-block;"></a></p></td>
-                                                            <td width="25%" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/math/books/g<?= $grade ?>/<?= $grade ?>toc.php"><img border="0" id="book-home7" src="<?= $book ?>" onmouseover="FP_swapImg(1,0,'book-home7','<?= $bookHover ?>')" onmouseout="FP_swapImg(0,0,'book-home7','<?= $book ?>')" style="display:inline-block;"></a></p></td>
+                                                            <td width="25%" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $bookUrl ?>"><img border="0" id="book-home7" src="<?= $book ?>" onmouseover="FP_swapImg(1,0,'book-home7','<?= $bookHover ?>')" onmouseout="FP_swapImg(0,0,'book-home7','<?= $book ?>')" style="display:inline-block;"></a></p></td>
                                                             <td width="25%" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/videos/videos.php?subject=math"><img border="0" id="videos-home7" src="<?= $videos ?>" onmouseover="FP_swapImg(1,0,'videos-home7','<?= $videosHover ?>')" onmouseout="FP_swapImg(0,0,'videos-home7','<?= $videos ?>')" style="display:inline-block;"></a></p></td>
                                                         </tr>
                                                     </table>
@@ -218,7 +225,7 @@ if (!file_exists($_SERVER['DOCUMENT_ROOT'] . $topBanner)) {
                                                         <tr>
                                                             <td width="166" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/report-card.php?subject=math"><img border="0" id="reportcard-home1" src="<?= $reportCard ?>" onmouseover="FP_swapImg(1,0,'reportcard-home1','<?= $reportCardHover ?>')" onmouseout="FP_swapImg(0,0,'reportcard-home1','<?= $reportCard ?>')" style="display:inline-block;"></a></p></td>
                                                             <td width="167" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/math/solvers/solvers.php"><img border="0" id="solvers-home4" src="<?= $solvers ?>" onmouseover="FP_swapImg(1,0,'solvers-home4','<?= $solversHover ?>')" onmouseout="FP_swapImg(0,0,'solvers-home4','<?= $solvers ?>')" style="display:inline-block;"></a></p></td>
-                                                            <td width="167" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/math/books/g<?= $grade ?>/<?= $grade ?>toc.php"><img border="0" id="book-home7" src="<?= $book ?>" onmouseover="FP_swapImg(1,0,'book-home7','<?= $bookHover ?>')" onmouseout="FP_swapImg(0,0,'book-home7','<?= $book ?>')" style="display:inline-block;"></a></p></td>
+                                                            <td width="167" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $bookUrl ?>"><img border="0" id="book-home7" src="<?= $book ?>" onmouseover="FP_swapImg(1,0,'book-home7','<?= $bookHover ?>')" onmouseout="FP_swapImg(0,0,'book-home7','<?= $book ?>')" style="display:inline-block;"></a></p></td>
                                                         </tr>
                                                         <tr>
                                                             <td width="166" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/math/trivia/trivia.php"><img border="0" id="trivia-home5" src="<?= $trivia ?>" onmouseover="FP_swapImg(1,0,'trivia-home5','<?= $triviaHover ?>')" onmouseout="FP_swapImg(0,0,'trivia-home5','<?= $trivia ?>')" style="display:inline-block;"></a></p></td>

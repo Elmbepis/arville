@@ -93,6 +93,8 @@ $reportCard = $base . '/science/images/report-carda.jpg';
 $reportCardHover = $base . '/science/images/report-cardb.jpg';
 $tutorials = $base . '/science/images/tutorialsa.jpg';
 $tutorialsHover = $base . '/science/images/tutorialsb.jpg';
+$book = $base . '/science/images/' . ($grade >= 7 ? 'bookhsa.jpg' : 'booka.jpg');
+$bookHover = $base . '/science/images/' . ($grade >= 7 ? 'bookhsb.jpg' : 'bookb.jpg');
 $experiments = $base . '/science/images/exptsa.jpg';
 $experimentsHover = $base . '/science/images/exptsb.jpg';
 $videos = $base . '/science/images/videosa.jpg';
@@ -127,7 +129,7 @@ $videosHover = $base . '/science/images/videosb.jpg';
                 '<?= $base ?>/images/header5c.jpg','<?= $base ?>/images/header5b.jpg',
                 '<?= $base ?>/images/header6c.jpg','<?= $base ?>/images/header6b.jpg'
             );
-            FP_preloadImgs('<?= $reportCardHover ?>','<?= $tutorialsHover ?>','<?= $experimentsHover ?>','<?= $videosHover ?>');
+            FP_preloadImgs('<?= $reportCardHover ?>','<?= $tutorialsHover ?>','<?= $bookHover ?>','<?= $experimentsHover ?>','<?= $videosHover ?>');
             <?php
             $hoverImages = [];
             foreach ($sections as $section) foreach ($section['modules'] as $mod) $hoverImages[] = $mod['image_hover'];
@@ -182,7 +184,11 @@ $videosHover = $base . '/science/images/videosb.jpg';
                                                 <table border="0" width="585" cellspacing="0" cellpadding="0" style="margin:0; padding:0; border-collapse:collapse;">
                                                     <tr>
                                                         <td width="146" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/report-card.php?subject=science"><img border="0" id="reportcard-home1" src="<?= $reportCard ?>" onmouseover="FP_swapImg(1,0,'reportcard-home1','<?= $reportCardHover ?>')" onmouseout="FP_swapImg(0,0,'reportcard-home1','<?= $reportCard ?>')" style="display:inline-block;"></a></p></td>
-                                                        <td width="146" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/science/tutorials/tutorials0.php"><img border="0" id="tutorials-home3" src="<?= $tutorials ?>" onmouseover="FP_swapImg(1,0,'tutorials-home3','<?= $tutorialsHover ?>')" onmouseout="FP_swapImg(0,0,'tutorials-home3','<?= $tutorials ?>')" style="display:inline-block;"></a></p></td>
+                                                        <?php if ($grade <= 2): ?>
+                                                        <td width="146" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/science/tutorials/tutorials<?= $grade === 2 ? 1 : 0 ?>.php"><img border="0" id="tutorials-home3" src="<?= $tutorials ?>" onmouseover="FP_swapImg(1,0,'tutorials-home3','<?= $tutorialsHover ?>')" onmouseout="FP_swapImg(0,0,'tutorials-home3','<?= $tutorials ?>')" style="display:inline-block;"></a></p></td>
+                                                        <?php else: ?>
+                                                        <td width="146" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/science/books/g<?= $grade ?>/<?= $grade ?>toc.php"><img border="0" id="book-home4" src="<?= $book ?>" onmouseover="FP_swapImg(1,0,'book-home4','<?= $bookHover ?>')" onmouseout="FP_swapImg(0,0,'book-home4','<?= $book ?>')" style="display:inline-block;"></a></p></td>
+                                                        <?php endif; ?>
                                                         <td width="146" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/science/experiments/experiments.php"><img border="0" id="expts-home3" src="<?= $experiments ?>" onmouseover="FP_swapImg(1,0,'expts-home3','<?= $experimentsHover ?>')" onmouseout="FP_swapImg(0,0,'expts-home3','<?= $experiments ?>')" style="display:inline-block;"></a></p></td>
                                                         <td width="147" align="center" style="padding:0; margin:0;"><p style="margin:0; padding:0; line-height:normal;"><a href="<?= $base ?>/videos/videos.php?subject=science"><img border="0" id="videos-home4" src="<?= $videos ?>" onmouseover="FP_swapImg(1,0,'videos-home4','<?= $videosHover ?>')" onmouseout="FP_swapImg(0,0,'videos-home4','<?= $videos ?>')" style="display:inline-block;"></a></p></td>
                                                     </tr>

@@ -88,7 +88,7 @@ function FP_getObjectByID(id,o) {//v1.0
 										<a href="<?= $base ?>/AP/modules/ap-menu.php">
 										<img border="0" id="img2" src="../../../images/kpluz-books-homea.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img2',/*url*/'../../../images/kpluz-books-homeb.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img2',/*url*/'../../../images/kpluz-books-homea.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img2',/*url*/'../../../images/kpluz-books-homec.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img2',/*url*/'../../../images/kpluz-books-homeb.jpg')"></a></td>
 				<td width="49">
-										<a href="/logout.php">
+										<a href="../../../logout.php">
 										<img border="0" id="img3" src="../../../images/kpluz-books-logouta.jpg" alt="Button Text" fp-style="fp-btn: Border Bottom 1; fp-orig: 0" fp-title="Button Text" onmouseover="FP_swapImg(1,0,/*id*/'img3',/*url*/'../../../images/kpluz-books-logoutb.jpg')" onmouseout="FP_swapImg(0,0,/*id*/'img3',/*url*/'../../../images/kpluz-books-logouta.jpg')" onmousedown="FP_swapImg(1,0,/*id*/'img3',/*url*/'../../../images/kpluz-books-logoutc.jpg')" onmouseup="FP_swapImg(0,0,/*id*/'img3',/*url*/'../../../images/kpluz-books-logoutb.jpg')"></a></td>
 			</tr>
 		</table>
@@ -362,8 +362,8 @@ echo "<br/>";
             <font style="font-size: 10pt"><span style="mso-spacerun: yes">
 			<font face="Arial" color="#444444">
             Copyright 2017
-        </font><a href="/home-science.php"><b>
-			<font face="Arial" color="#444444">K</font></b></a><b><font face="Arial" color="#365669"><a href="/home-science.php"><font color="#444444">Pluz.com</font></a></font></b><font face="Arial" color="#444444">. 
+        </font><a href="<?= $base ?>/AP/modules/ap-menu.php"><b>
+			<font face="Arial" color="#444444">K</font></b></a><b><font face="Arial" color="#365669"><a href="<?= $base ?>/AP/modules/ap-menu.php"><font color="#444444">Pluz.com</font></a></font></b><font face="Arial" color="#444444">. 
 			All Rights Reserved.</font></span></font></p>
 				</td>
 			</tr>
