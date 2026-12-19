@@ -90,45 +90,6 @@ function reportPercent(int $correct, int $answered): string
     return rtrim(rtrim(number_format(100 * $correct / $answered, 1), '0'), '.') . '%';
 }
 
-function reportTheme(string $subject): array
-{
-    // Keep the same packs, filename aliases, and question colors as q-display-legacy.php.
-    $themes = [
-        'math' => ['math/images/images/', array_merge(
-            ['paper-69', 'paper-70'],
-            array_map(static fn(int $i): string => sprintf('wquiz-%02d', $i), range(1, 15))
-        ), '#EBF4FD', '#A8D3FE'],
-        'english' => ['English/images/', ['ex-23', 'ex-24', 'ex-25', 'ex-26', 'ex-27'], '#FFFFF0', '#FEDB9A'],
-        'ap' => ['AP/modules/images/', ['testap01', 'testap02', 'testap03', 'testap04'], '#fdeeef', '#fba0a5'],
-        'science' => ['science/images/images/', ['squiz-19', 'squiz-20', 'squiz-21', 'squiz-22', 'squiz-24'], '#ebfdea', '#91faca'],
-        'filipino' => ['Filipino/modules/images/', ['testfil01', 'testfil02'], '#FDF0D6', '#FBBB91'],
-        'mapeh' => ['mapeh/modules/images/', ['testmapeh01', 'testmapeh02'], '#f8eefd', '#eac5fd'],
-        'tle' => ['tle/modules/images/', ['testtle'], '#e8fefe', '#90f1e2'],
-    ];
-    $themeSubject = $subject === 'araling-panlipunan' ? 'ap' : $subject;
-    [$folder, $prefixes, $background, $border] = $themes[$themeSubject] ?? ['', [], '#fdeeef', '#fba0a5'];
-    $aliases = $themeSubject === 'ap' ? ['top2' => 'title', 'content' => 'spacer'] : [];
-    shuffle($prefixes);
-    $packs = [];
-    foreach ($prefixes as $prefix) {
-        $packs[] = [$folder . $prefix, $aliases];
-    }
-    $packs[] = ['English/images/ex-23', []];
-    $slots = ['top', 'top2', 'left', 'right', 'content', 'bottom'];
-    foreach ($packs as [$prefix, $names]) {
-        $images = [];
-        foreach ($slots as $slot) {
-            $path = $prefix . '-' . ($names[$slot] ?? $slot) . '.jpg';
-            if (!is_file(__DIR__ . '/' . $path)) {
-                continue 2;
-            }
-            $images[$slot] = $path;
-        }
-        return [$background, $border, $images];
-    }
-    return [$background, $border, []];
-}
-
 function reportBarImages(): array
 {
     $images = [];
@@ -326,8 +287,29 @@ $navLinks = [
     [134, 'contact.php', 'Contact'],
     [134, 'logout.php', 'Log Out'],
 ];
-[$themeBackground, $themeBorder, $themeImages] = reportTheme($subject);
 $barImages = reportBarImages();
+// Subject-specific legacy header; shared Math middle and bottom frame.
+$topFolders = [
+    'math' => 'math/images/',
+    'english' => 'English/images/',
+    'science' => 'science/images/',
+    'filipino' => 'Filipino/images/',
+    'ap' => 'AP/images/',
+    'araling-panlipunan' => 'AP/images/',
+    'mapeh' => 'mapeh/images/',
+    'tle' => 'tle/images/',
+    'epp' => 'tle/images/',
+    'gmrc' => 'gmrc/images/',
+];
+$frameFolder = 'math/images/';
+$topFolder = $topFolders[$subject] ?? '';
+$frameTop = $topFolder . 'report-card-top-' . $grade . '.jpg';
+$frameMiddle = $frameFolder . 'report-card-middle.jpg';
+$frameBottom = $frameFolder . 'report-card-bottom.jpg';
+$hasFrame = $topFolder !== '' && $grade !== null && $grade >= 0 && $grade <= 12
+    && is_file(__DIR__ . '/' . $frameTop)
+    && is_file(__DIR__ . '/' . $frameMiddle)
+    && is_file(__DIR__ . '/' . $frameBottom);
 ?>
 <!doctype html>
 <html lang="en">
@@ -339,7 +321,7 @@ $barImages = reportBarImages();
         * { box-sizing: border-box; }
         body {
             margin: 0; padding-top: 20px; background: #fff url('images/bluetop-bg.jpg') repeat-x top left;
-            color: #262138; font: 16px/1.45 Arial, sans-serif;
+            color: #333333; font: 11pt/1.4 Arial, sans-serif;
         }
         .site-header, .report-viewport { overflow-x: auto; }
         .site-header { margin-bottom: 20px; }
@@ -348,56 +330,45 @@ $barImages = reportBarImages();
         .site-nav img { display: block; width: auto; height: auto; border: 0; }
         .site-nav a:hover .nav-art, .site-nav a:focus-visible .nav-art { content: var(--hover-art); }
         .site-nav a:active .nav-art { content: var(--active-art); }
-        main { width: 800px; margin: 0 auto 36px; }
-        .report-frame {
-            width: 800px; border-collapse: separate; border-spacing: 0; table-layout: fixed;
+        main { width: 800px; margin: 0 auto 36px; background: #fff; }
+        .frame-cap { display: block; width: 800px; height: auto; border: 0; }
+        .frame-middle { width: 800px; background: #fff; }
+        .has-frame .frame-middle {
+            background: #fff url('math/images/report-card-middle.jpg') repeat-y top center;
+            background-size: 800px auto;
         }
-        .report-frame > tbody > tr > td { padding: 0; vertical-align: top; }
-        .theme-banner { overflow: hidden; }
-        .theme-banner img { display: block; width: auto; height: auto; }
-        .theme-left { background: var(--theme-left, none) repeat-y top left; }
-        .theme-right { background: var(--theme-right, none) repeat-y top right; }
-        .report-content { background: var(--theme-content, none) repeat-y top left; }
-        .report-body { width: 655px; max-width: 100%; padding: 15px 20px 24px; }
-        .report-frame > tbody > tr > .report-header {
-            height: 80px; padding: 8px 75px; text-align: center; vertical-align: middle;
-            background: var(--paper) var(--theme-title, none) repeat-x top left;
-            background-size: 100% 100%;
-        }
-        .report-frame > tbody > tr > .report-footer {
-            background: #0086CE; color: white; text-align: center; padding: 5px 0; font-size: 10pt;
-        }
+        .report-header { padding: 20px 15px 20px; text-align: center; }
+        .report-body { padding: 20px 0 32px; }
+        .report-footer { background: #0086CE; color: white; text-align: center; padding: 5px 0; font-size: 10pt; }
         .report-footer a { color: inherit; font-weight: bold; }
         h1, p { margin: 0; }
-        h1 { font: 700 18pt/1.2 Verdana, sans-serif; color: #CC0066; }
-        .subject, .message { background: transparent; }
-        .message { padding: 18px; }
+        h1 { font: 700 18pt/1.2 Arial, sans-serif; color: #000080; }
+        .message { padding: 18px; text-align: center; }
         .score-table {
-            width: 95%; border-collapse: collapse; font-size: 14px;
+            width: 84%; border-collapse: collapse; font-size: 11pt;
             font-variant-numeric: tabular-nums; margin: 0 auto; table-layout: fixed;
         }
-        .score-table thead th { font-size: 13px; }
+        .score-table thead th { color: #000080; font-weight: 700; padding-bottom: 18px; }
         .score-table th, .score-table td {
-            padding: 10px 6px; text-align: center; vertical-align: middle; border-top: 1px solid var(--edge);
+            padding: 6px; text-align: center; vertical-align: middle;
         }
-        .score-table th:first-child { padding-left: 12px; text-align: left; overflow-wrap: anywhere; }
-        .score-table tbody th { font-weight: 500; }
-        .score-table tfoot { font-weight: 700; }
-        .raw-score { display: block; font-size: 15px; line-height: 1.25; color: #800080; overflow-wrap: anywhere; }
-        .accuracy { display: block; font-size: 12px; font-weight: 600; color: #a00055; }
-        .score-table .progress-cell { padding-right: 12px; }
+        .score-table th:first-child { text-align: left; overflow-wrap: anywhere; }
+        .score-table tbody th { color: #333333; font-weight: 600; }
+        .raw-score { display: block; font-size: 11pt; font-weight: 600; line-height: 1.25; color: #800080; overflow-wrap: anywhere; }
+        .accuracy { display: block; font-size: 11pt; font-weight: 600; color: #CC0066; }
         .score-bar { display: block; max-width: 100%; height: auto; margin-left: auto; }
-        .empty { color: #545067; }
+        .empty { color: #444444; font-weight: 600; }
         @media print {
-            body, .report-header, .report-content { background: #fff; color: #000; }
+            body, main { background: #fff; }
             .report-viewport { overflow: visible; }
-            .site-header, .theme-banner { display: none; }
+            .site-header, .frame-cap { display: none; }
+            .has-frame .frame-middle { background: #fff; }
             .score-table tr { break-inside: avoid; }
             .score-table thead { display: table-header-group; }
         }
     </style>
 </head>
-<body style="--paper:<?= reportEscape($themeBackground) ?>;--edge:<?= reportEscape($themeBorder) ?>">
+<body>
 <header class="site-header">
     <nav class="site-nav" aria-label="KPluz navigation">
         <table role="presentation" cellspacing="0" cellpadding="0">
@@ -418,78 +389,59 @@ $barImages = reportBarImages();
     </nav>
 </header>
 <div class="report-viewport">
-    <main<?php if ($themeImages): ?> style="--theme-title:url('<?= reportEscape($themeImages['top2']) ?>');--theme-left:url('<?= reportEscape($themeImages['left']) ?>');--theme-right:url('<?= reportEscape($themeImages['right']) ?>');--theme-content:url('<?= reportEscape($themeImages['content']) ?>')"<?php endif; ?>>
-        <table class="report-frame" role="presentation">
-            <colgroup>
-                <col style="width: 75px">
-                <col style="width: 655px">
-                <col style="width: 70px">
-            </colgroup>
-            <tbody>
-                <?php if ($themeImages): ?>
-                    <tr>
-                        <td colspan="3">
-                            <div class="theme-banner"><img src="<?= reportEscape($themeImages['top']) ?>" alt=""></div>
-                        </td>
-                    </tr>
-                <?php endif; ?>
-                <tr>
-                    <td class="report-header" colspan="3">
-                        <h1><?= reportEscape($reportTitle) ?></h1>
-                    </td>
-                </tr>
-                <tr>
-                    <td class="theme-left" aria-hidden="true"></td>
-                    <td class="report-content">
-                        <div class="report-body">
-                            <?php if ($error !== null): ?>
-                                <p class="message"><?= reportEscape($error) ?></p>
-                            <?php elseif (!$modules): ?>
-                                <p class="message">No active modules are listed for <?= reportEscape($gradeLabel . ' ' . $subjectLabel) ?>.</p>
-                            <?php else: ?>
-                                <div class="subject">
-                                    <table class="score-table" aria-label="<?= reportEscape($subjectLabel . ' scores') ?>">
-                                        <colgroup>
-                                            <col style="width: 33%">
-                                            <col style="width: 14%">
-                                            <col style="width: 14%">
-                                            <col style="width: 16%">
-                                            <col style="width: 23%">
-                                        </colgroup>
-                                        <thead>
-                                            <tr>
-                                                <th scope="col">Topic</th>
-                                                <th scope="col">Easy</th>
-                                                <th scope="col">Hard</th>
-                                                <th scope="col">Weighted</th>
-                                                <th scope="col">Progress</th>
-                                            </tr>
-                                        </thead>
-                                        <tbody>
-                                            <?php foreach ($modules as $module): ?>
-                                                <tr>
-                                                    <th scope="row"><?= reportEscape($module['label']) ?></th>
-                                                    <?php reportScoreCells($module['scores'], $barImages); ?>
-                                                </tr>
-                                            <?php endforeach; ?>
-                                        </tbody>
-                                    </table>
-                                </div>
-                            <?php endif; ?>
-                        </div>
-                        <?php if ($themeImages): ?>
-                            <div class="theme-banner"><img src="<?= reportEscape($themeImages['bottom']) ?>" alt=""></div>
-                        <?php endif; ?>
-                    </td>
-                    <td class="theme-right" aria-hidden="true"></td>
-                </tr>
-                <tr>
-                    <td class="report-footer" colspan="3">
-                        Copyright 2010 <a href="home-subj.php?subj=<?= rawurlencode($subject) ?>">KPluz.com</a>. All Rights Reserved.
-                    </td>
-                </tr>
-            </tbody>
-        </table>
+    <main<?= $hasFrame ? ' class="has-frame"' : '' ?>>
+        <?php if ($hasFrame): ?>
+            <img class="frame-cap" src="<?= reportEscape($frameTop) ?>" alt="">
+        <?php endif; ?>
+        <div class="frame-middle">
+        <?php if (!$hasFrame): ?>
+        <header class="report-header">
+            <h1><?= reportEscape($reportTitle) ?></h1>
+        </header>
+        <?php endif; ?>
+        <div class="report-body">
+            <?php if ($error !== null): ?>
+                <p class="message"><?= reportEscape($error) ?></p>
+            <?php elseif (!$modules): ?>
+                <p class="message">No active modules are listed for <?= reportEscape($gradeLabel . ' ' . $subjectLabel) ?>.</p>
+            <?php else: ?>
+                <div class="subject">
+                    <table class="score-table" aria-label="<?= reportEscape($subjectLabel . ' scores') ?>">
+                        <colgroup>
+                            <col style="width: 33%">
+                            <col style="width: 14%">
+                            <col style="width: 14%">
+                            <col style="width: 16%">
+                            <col style="width: 23%">
+                        </colgroup>
+                        <thead>
+                            <tr>
+                                <th scope="col">Topic</th>
+                                <th scope="col">Easy</th>
+                                <th scope="col">Hard</th>
+                                <th scope="col">Weighted</th>
+                                <th scope="col">Progress</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <?php foreach ($modules as $module): ?>
+                                <tr>
+                                    <th scope="row"><?= reportEscape($module['label']) ?></th>
+                                    <?php reportScoreCells($module['scores'], $barImages); ?>
+                                </tr>
+                            <?php endforeach; ?>
+                        </tbody>
+                    </table>
+                </div>
+            <?php endif; ?>
+        </div>
+        </div>
+        <?php if ($hasFrame): ?>
+            <img class="frame-cap" src="<?= reportEscape($frameBottom) ?>" alt="">
+        <?php endif; ?>
+        <footer class="report-footer">
+            Copyright 2010 <a href="home-subj.php?subj=<?= rawurlencode($subject) ?>">KPluz.com</a>. All Rights Reserved.
+        </footer>
     </main>
 </div>
 </body>
