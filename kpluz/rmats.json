@@ -105,6 +105,38 @@
       "description": "Reflecting on Interpretation, Engagement, and Expression in Academic and Technical Communication"
     },
     {
+      "id": 20,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Effective Communication",
+      "lesson": "Q4 Lesson 1",
+      "file_path": "rmats/Eff Comm/Q4_LE1.pdf",
+      "description": "Interpreting Workplace and Professional Communication"
+    },
+    {
+      "id": 21,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Effective Communication",
+      "lesson": "Q4 Lesson 2",
+      "file_path": "rmats/Eff Comm/Q4_LE2.pdf",
+      "description": "Engaging Effectively in Workplace and Professional Communication"
+    },
+    {
+      "id": 22,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Effective Communication",
+      "lesson": "Q4 Lesson 3",
+      "file_path": "rmats/Eff Comm/Q4_LE3.pdf",
+      "description": "Expressing Ideas Clearly and Coherently in the Workplace"
+    },
+    {
+      "id": 23,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Effective Communication",
+      "lesson": "Q4 Lesson 4",
+      "file_path": "rmats/Eff Comm/Q4_LE4.pdf",
+      "description": "Reflecting on Interpretation, Engagement, and Expression in the Workplace"
+    },
+    {
       "id": 51,
       "shs_pathway": "SHS Core Subject",
       "subject": "General Mathematics",
