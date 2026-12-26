@@ -209,6 +209,31 @@
       "description": "Statistics and Probability: Random Variables and Sampling"
     },
     {
+      "id": 65,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "General Mathematics",
+      "lesson": "Q4 Lesson 10",
+      "file_path": "rmats/Gen Math/Q4_LE10.pdf",
+      "description": "Compound Interest, Annuities, and Business and Consumer Loans"
+    },
+    {
+      "id": 66,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "General Mathematics",
+      "lesson": "Q4 Lesson 11",
+      "file_path": "rmats/Gen Math/Q4_LE11.pdf",
+      "description": "Hypothesis Testing, Parametric Tests, and Simple Linear Regression"
+    },
+    {
+      "id": 67,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "General Mathematics",
+      "lesson": "Q4 Lesson 12",
+      "file_path": "rmats/Gen Math/Q4_LE12.pdf",
+      "description": "Logical Propositions, Syllogisms, and Fallacies"
+    },
+
+    {
       "id": 101,
       "shs_pathway": "SHS Core Subject",
       "subject": "General Science",
