@@ -362,6 +362,47 @@
       "description": "Philippine Ecosystems, Climate Change, and Overpopulation"
     },
     {
+      "id": 130,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "General Science",
+      "lesson": "Q4 Lesson 1",
+      "file_path": "rmats/Gen Sci/Q4_LE1.pdf",
+      "description": "Uniqueness of the Planet Earth"
+    },
+    {
+      "id": 131,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "General Science",
+      "lesson": "Q4 Lesson 2",
+      "file_path": "rmats/Gen Sci/Q4_LE2.pdf",
+      "description": "Uniqueness of the Philippines"
+    },
+    {
+      "id": 132,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "General Science",
+      "lesson": "Q4 Lesson 3",
+      "file_path": "rmats/Gen Sci/Q4_LE3.pdf",
+      "description": "Uses of Earth Materials by People"
+    },
+    {
+      "id": 133,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "General Science",
+      "lesson": "Q4 Lesson 4",
+      "file_path": "rmats/Gen Sci/Q4_LE4.pdf",
+      "description": "Geologic and Hydrometeorological Processes That Shape the Philippines"
+    },
+    {
+      "id": 134,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "General Science",
+      "lesson": "Q4 Lesson 5",
+      "file_path": "rmats/Gen Sci/Q4_LE5.pdf",
+      "description": "Natural Hazards and Disasters and their Prevention and Mitigation"
+    },
+
+    {
       "id": 151,
       "shs_pathway": "SHS Core Subject",
       "subject": "Life and Career Skills",
@@ -521,6 +562,31 @@
       "file_path": "rmats/Life Career/Q3_LE4.pdf",
       "description": "Physical Activities That Promote Work-Life Balance"
     },
+    {
+      "id": 185,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Life and Career Skills",
+      "lesson": "Q4 Lesson 1",
+      "file_path": "rmats/Life Career/Q4_LE1.pdf",
+      "description": "Exploring Various Career Pathways"
+    },
+    {
+      "id": 186,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Life and Career Skills",
+      "lesson": "Q4 Lesson 2",
+      "file_path": "rmats/Life Career/Q4_LE2.pdf",
+      "description": "Preparing for Various Career Pathways"
+    },
+    {
+      "id": 187,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Life and Career Skills",
+      "lesson": "Q4 Lesson 3",
+      "file_path": "rmats/Life Career/Q4_LE3.pdf",
+      "description": "Surveying Sources of Information for Career Readiness"
+    },
+
     {
       "id": 201,
       "shs_pathway": "SHS Core Subject",
