@@ -683,6 +683,38 @@
       "file_path": "rmats/Mabisang Kom/Q3_LE4.pdf",
       "description": "Pagninilay sa mga Proseso ng Pagbibigay-Kahulugan, Pakikilahok, at Pagpapahayag"
     },
+    {
+      "id": 230,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Mabisang Komunikasyon",
+      "lesson": "Q4 Lesson 1",
+      "file_path": "rmats/Mabisang Kom/Q4_LE1.pdf",
+      "description": "Pagbibigay-kahulugan sa mga Tekstong Propesyonal at Pantrabaho"
+    },
+    {
+      "id": 231,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Mabisang Komunikasyon",
+      "lesson": "Q4 Lesson 2",
+      "file_path": "rmats/Mabisang Kom/Q4_LE2.pdf",
+      "description": "Mabisang Pakikilahok sa Interaktibong Komunikasyon"
+    },
+    {
+      "id": 232,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Mabisang Komunikasyon",
+      "lesson": "Q4 Lesson 3",
+      "file_path": "rmats/Mabisang Kom/Q4_LE3.pdf",
+      "description": "Pagpapahayag ng mga Ideya sa Anyong Pasalita, Pasulat, at Multimodal"
+    },
+    {
+      "id": 233,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Mabisang Komunikasyon",
+      "lesson": "Q4 Lesson 4",
+      "file_path": "rmats/Mabisang Kom/Q4_LE4.pdf",
+      "description": "Pagninilay sa mga Proseso ng Komunikasyong Propesyonal at Pantrabaho"
+    },
 
     {
       "id": 251,
