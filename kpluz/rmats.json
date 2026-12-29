@@ -861,6 +861,22 @@
       "file_path": "rmats/Kasaysayan/Q3_LE4.pdf",
       "description": "Likas-Kayang Pag-Unlad at Katarungang Panlipunan bilang Tugon sa Hindi Pagkakapantay-Pantay"
     },
+    {
+      "id": 285,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Kasaysayan at Lipunang Pilipino",
+      "lesson": "Q4 Lesson 1",
+      "file_path": "rmats/Kasaysayan/Q4_LE1.pdf",
+      "description": "Pagkamamamayan at Pambansang Kaunlaran"
+    },
+    {
+      "id": 286,
+      "shs_pathway": "SHS Core Subject",
+      "subject": "Kasaysayan at Lipunang Pilipino",
+      "lesson": "Q4 Lesson 2",
+      "file_path": "rmats/Kasaysayan/Q4_LE2.pdf",
+      "description": "Ambag at Tunguhin ng Kabataang Mamamayan sa Pagtatamo ng Likas-Kayang Pag-unlad"
+    },
 
     {
       "id": 300,
@@ -926,6 +942,22 @@
       "file_path": "rmats/Biology 2/Q3_LE2.pdf",
       "description": "Animal Tissues and Their Role in Organ Function"
     },
+    {
+      "id": 310,
+      "shs_pathway": "SHS Academic Elective Subject",
+      "subject": "Biology 2",
+      "lesson": "Q4 Lesson 1",
+      "file_path": "rmats/Biology 2/Q4_LE1.pdf",
+      "description": "Plant Organ Systems and the Maintenance of Homeostasis"
+    },
+    {
+      "id": 311,
+      "shs_pathway": "SHS Academic Elective Subject",
+      "subject": "Biology 2",
+      "lesson": "Q4 Lesson 2",
+      "file_path": "rmats/Biology 2/Q4_LE2.pdf",
+      "description": "Animal Organ Systems and the Maintenance of Homeostasis"
+    },
 
     {
       "id": 320,
@@ -990,6 +1022,30 @@
       "lesson": "Q3 Lesson 2",
       "file_path": "rmats/Chemistry 2/Q3_LE2.pdf",
       "description": "Organic Compounds – Carbon, Functional Groups, Biomolecules, and Reactions"
+    },
+    {
+      "id": 330,
+      "shs_pathway": "SHS Academic Elective Subject",
+      "subject": "Chemistry 2",
+      "lesson": "Q4 Lesson 1",
+      "file_path": "rmats/Chemistry 2/Q4_LE1.pdf",
+      "description": "Types of Chemical Reactions"
+    },
+    {
+      "id": 331,
+      "shs_pathway": "SHS Academic Elective Subject",
+      "subject": "Chemistry 2",
+      "lesson": "Q4 Lesson 2",
+      "file_path": "rmats/Chemistry 2/Q4_LE2.pdf",
+      "description": "The Mole Concept"
+    },
+    {
+      "id": 332,
+      "shs_pathway": "SHS Academic Elective Subject",
+      "subject": "Chemistry 2",
+      "lesson": "Q4 Lesson 3",
+      "file_path": "rmats/Chemistry 2/Q4_LE3.pdf",
+      "description": "The Law of Conservation of Mass and Stoichiometry"
     },
 
     {
@@ -1315,6 +1371,22 @@
       "lesson": "Q3 Lesson 2",
       "file_path": "rmats/Net Technology/Q3_LE2.pdf",
       "description": "C# Fundamentals"
+    },
+    {
+      "id": 490,
+      "shs_pathway": "SHS Academic Elective Subject",
+      "subject": ".NET Technology",
+      "lesson": "Q4 Lesson 1",
+      "file_path": "rmats/Net Technology/Q4_LE1.pdf",
+      "description": "ASP.NET MVC Fundamentals and Core Components"
+    },
+    {
+      "id": 491,
+      "shs_pathway": "SHS Academic Elective Subject",
+      "subject": ".NET Technology",
+      "lesson": "Q4 Lesson 2",
+      "file_path": "rmats/Net Technology/Q4_LE2.pdf",
+      "description": "ASP.NET MVC: Advanced Web Development"
     }
 
   ]
