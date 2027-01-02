@@ -1,0 +1,77 @@
+{
+  "title": "Vertebrates",
+  "segments": [
+    {
+      "heading": "Animals with backbones",
+      "text": "Hello, class! Do you have something in common with a dog, a bird, and a fish? Yes! You all have a backbone. Animals with backbones are called vertebrates.",
+      "display": "Vertebrates: animals with a backbone\nExamples: humans, dogs, birds and fish\nThe backbone is a shared feature.",
+      "image": ""
+    },
+    {
+      "heading": "Inside the body",
+      "text": "A backbone is part of the internal skeleton. It is made of a series of structures called vertebrae. It supports the body and protects the spinal cord, which carries signals between the brain and other parts of the body.",
+      "display": "Vertebrae form the backbone.\nIt supports the body and protects the spinal cord.",
+      "image": "backbone.png"
+    },
+    {
+      "heading": "Five common groups",
+      "text": "At school, we usually learn five broad groups of vertebrates: mammals, birds, fish, reptiles, and amphibians. Look carefully at the features of each group.",
+      "display": "Mammals • Birds • Fish\nReptiles • Amphibians",
+      "image": "vertebrate_features.png"
+    },
+    {
+      "heading": "Mammals",
+      "text": "Mammals have hair at some stage of life. Mothers produce milk for their young. Mammals breathe with lungs and usually keep their body temperature fairly steady. Whales and bats are mammals, just like dogs and humans.",
+      "display": "Hair at some stage of life; milk for young\nBreathe with lungs; fairly steady body temperature\nExamples: dog, bat, whale, human",
+      "image": ""
+    },
+    {
+      "heading": "Birds",
+      "text": "Birds have feathers, wings, and lungs. They lay eggs and keep their body temperature fairly steady. Most birds can fly, but chickens, ostriches, and penguins remind us that birds have different ways of moving.",
+      "display": "Feathers, wings and eggs\nBreathe with lungs; fairly steady body temperature\nMost birds fly, but ostriches and penguins cannot.",
+      "image": ""
+    },
+    {
+      "heading": "Fish",
+      "text": "Fish live in water. Most breathe with gills, have fins, and have scales. Most fish have body temperatures that depend on their surroundings. Tilapia, tuna, and sharks are examples.",
+      "display": "Live in water; most breathe with gills.\nFins help movement; most fish have scales.\nExamples: tilapia, tuna, shark",
+      "image": ""
+    },
+    {
+      "heading": "Reptiles",
+      "text": "Reptiles have dry, scaly skin and use lungs to breathe. Many lay eggs on land, although some give birth to live young. Their body temperature largely depends on the environment. Think of lizards, snakes, and turtles.",
+      "display": "Dry, scaly skin; breathe with lungs\nBody temperature depends largely on surroundings.\nExamples: lizard, snake, turtle",
+      "image": ""
+    },
+    {
+      "heading": "Amphibians",
+      "text": "Many amphibians begin life in water and develop into adults that can also live on land. Typical frog tadpoles have gills, and adult frogs use lungs and moist skin to breathe. Toads and salamanders are amphibians too.",
+      "display": "Usually have moist skin.\nMany begin life in water and later live on land.\nExamples: frog, toad, salamander",
+      "image": ""
+    },
+    {
+      "heading": "Spot the clues",
+      "text": "Feathers are a strong clue that an animal is a bird. Milk for young points to a mammal. Fins and gills usually point to a fish. Dry scales and lungs suggest a reptile, while moist skin and a tadpole stage suggest an amphibian.",
+      "display": "Feathers → bird • Milk for young → mammal\nGills and fins → fish\nDry scales and lungs → reptile\nMoist skin and tadpole stage → amphibian",
+      "image": ""
+    },
+    {
+      "heading": "Your turn",
+      "text": "Find pictures of five animals. Try to identify the vertebrate group of each one. Explain the clue that helped you decide. Remember, a dolphin lives in water but it is not a fish.",
+      "display": "Find pictures of five different animals.\nIdentify the vertebrate group of each.\nExplain your clue: a dolphin is not a fish.",
+      "image": ""
+    },
+    {
+      "heading": "Quick check",
+      "text": "Let us review. What does vertebrate mean? Can you name the five groups? Which group produces milk for its young? How is the skin of an amphibian different from a reptile’s skin?",
+      "display": "1. What is a vertebrate?\n2. Name five vertebrate groups.\n3. Which group produces milk?\n4. Compare amphibian and reptile skin.",
+      "image": ""
+    },
+    {
+      "heading": "Remember",
+      "text": "Excellent! Vertebrates may look different, but all have a backbone. Their other features help us identify the group to which they belong.",
+      "display": "All five common groups have a backbone.\nOther body features help us tell them apart.",
+      "image": ""
+    }
+  ]
+}

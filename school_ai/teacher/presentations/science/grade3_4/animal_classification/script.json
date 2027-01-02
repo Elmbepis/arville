@@ -1,0 +1,89 @@
+{
+  "title": "Classifying Animals",
+  "segments": [
+    {
+      "heading": "Why do we classify animals?",
+      "text": "Hello, class! Look at these five animals. A dog, an eagle, a frog, a butterfly, and a snail all look very different. But some share important features. Can you think of a way to put them into groups? Scientists use classification, which means organizing living things according to shared characteristics. Today, we will learn several ways to classify animals.",
+      "display": "Classification means grouping animals by shared features.\nWhat similarities and differences can you find?",
+      "image": "classifying-activity.webp"
+    },
+    {
+      "heading": "Vertebrates and invertebrates",
+      "text": "One important way to classify animals is to find out whether they have a backbone. Look at the fish on the left. This special picture shows its skeleton. The long row of small connected bones from its head toward its tail forms its backbone. Animals with backbones are called vertebrates. The octopus on the right has a soft body and no backbone. Animals without backbones are called invertebrates. Most known animal species are invertebrates.",
+      "display": "Vertebrates have a backbone.\nInvertebrates do not have a backbone.",
+      "image": "classifying-backbones.webp"
+    },
+    {
+      "heading": "The main animal groups",
+      "text": "We can divide vertebrates into five familiar groups: mammals, birds, fish, reptiles, and amphibians. Invertebrates include many different kinds of animals, such as insects, spiders, crabs, mollusks, and worms. To find an animal's group, we look at its body covering, how it breathes, how it develops, and other important features.",
+      "display": "VERTEBRATES: mammals, birds, fish, reptiles, amphibians\nINVERTEBRATES: insects, arachnids, crustaceans, mollusks, worms and more",
+      "image": ""
+    },
+    {
+      "heading": "Mammals",
+      "text": "Look at the dog, the whale, and the bat. They are all mammals, even though one walks on land, one swims, and one flies. Mammals have hair or fur at some stage of their lives. Mothers produce milk to feed their young. Mammals breathe air using lungs. Even the whale must come to the surface to breathe. Most mammals are born alive, although a few kinds of mammals hatch from eggs.",
+      "display": "Mammals: have hair or fur • produce milk for their young\n • breathe with lungs • generally give birth to live young",
+      "image": "classifying-mammals.webp"
+    },
+    {
+      "heading": "Birds",
+      "text": "Here are an eagle, a chicken, and a penguin. What do they have in common? All birds have feathers, beaks, and wings, and they lay eggs. The eagle flies through the air, while the penguin uses its wings to swim. Being able to fly is not what makes an animal a bird. Feathers are the special body covering that distinguishes birds from other living animals.",
+      "display": "Birds: have feathers, a beak, and wings\n • lay eggs • generally can fly",
+      "image": "classifying-birds.webp"
+    },
+    {
+      "heading": "Fish",
+      "text": "Look at the tilapia, goldfish, and shark. Fish live in water and breathe mainly through gills, which take oxygen from the water. They use fins to help them swim, and most have scales. The tilapia and goldfish have bony skeletons. A shark has a skeleton made mostly of cartilage, a firm but flexible material. It is still a vertebrate because it has a backbone.",
+      "display": "Fish: live in water • breathe mainly through gills\n • generally have fins and scales",
+      "image": "classifying-fish.webp"
+    },
+    {
+      "heading": "Reptiles",
+      "text": "Compare the snake, tortoise, and crocodile. Reptiles usually have dry skin covered with scales or tough plates, and they breathe air with lungs. A snake has no legs, but it still has a backbone. A tortoise has a protective shell. A crocodile spends much time in water but must breathe air. Many reptiles lay eggs, while the young of some reptiles are born alive.",
+      "display": "Reptiles: have dry, scaly skin or tough plates\n • breathe with lungs • generally lay eggs",
+      "image": "classifying-reptiles.webp"
+    },
+    {
+      "heading": "Amphibians",
+      "text": "These are a frog, a toad, and a salamander. Amphibians usually have moist skin without scales. Many begin their lives in water and later live on land as well. Remember the frog life cycle? A tadpole changes into a frog through metamorphosis. A salamander may look like a lizard because of its tail and four legs, but it is an amphibian, not a reptile.",
+      "display": "Amphibians: generally have moist, scaleless skin\n • generally begin life in water and undergo metamorphosis",
+      "image": "classifying-amphibians.webp"
+    },
+    {
+      "heading": "Insects, arachnids and crustaceans",
+      "text": "Now let's explore some invertebrates. The ant on the left is an insect. Insects have six legs and three main body parts. The spider in the middle is an arachnid, with eight legs, so a spider is not an insect. The crab on the right is a crustacean, like a shrimp. These three animals have jointed legs and a hard outer covering called an exoskeleton. None has a backbone.",
+      "display": "Insects: have six legs • Arachnids: have eight legs\n • Crustaceans: include crabs and shrimps",
+      "image": "classifying-invertebrates-arthropods.webp"
+    },
+    {
+      "heading": "Other invertebrates",
+      "text": "Look at the snail and octopus. Both are mollusks, which are soft-bodied invertebrates. A snail has a shell, but an octopus does not have a hard outer shell. The earthworm on the right belongs to a different group of worms with bodies divided into ring-like segments. Invertebrates can look very different, and a hard shell does not mean an animal has a backbone.",
+      "display": "Snails and octopuses: belong to the mollusk group\n • Earthworms: have segmented bodies",
+      "image": "classifying-invertebrates-others.webp"
+    },
+    {
+      "heading": "Classifying animals by food",
+      "text": "We can also group animals according to what they eat. The goat on the left eats plants. It is a herbivore. The kingfisher in the middle catches fish and eats other animals. It is a carnivore. The chicken on the right eats both plant material, such as grains, and animals, such as worms and insects. It is an omnivore. These feeding groups are different from the groups based on backbones.",
+      "display": "Herbivores: eat plants • Carnivores: eat animals\n • Omnivores: eat both plants and animals",
+      "image": "classifying-food.webp"
+    },
+    {
+      "heading": "Classifying animals by habitat",
+      "text": "Animals can also be described by where they live or spend much of their time. The carabao on the left is terrestrial, meaning it lives mainly on land. The clownfish in the middle is aquatic, meaning it lives in water. The swallow on the right is aerial, meaning it spends much of its time flying. Aerial animals still need places to rest and reproduce. Some animals use more than one kind of habitat.",
+      "display": "Terrestrial: live mainly on land • Aquatic: live in water\n • Aerial: spend much time flying",
+      "image": "classifying-habitats.webp"
+    },
+    {
+      "heading": "One animal can belong to several groups",
+      "text": "Suppose we are studying a whale. It is aquatic because it lives in water, but it is a mammal because it breathes with lungs and produces milk for its young. A butterfly is an invertebrate, an insect, and an animal that can fly. We can describe the same animal in several ways. The group we choose depends on which characteristics we are comparing.",
+      "display": "A whale: aquatic vertebrate and mammal\nA butterfly: invertebrate and insect\nDifferent characteristics give us different groups.",
+      "image": ""
+    },
+    {
+      "heading": "Remember",
+      "text": "Excellent work, class! Classification helps us understand the huge variety of animals. Animals with backbones are vertebrates, and those without them are invertebrates. We can also compare body features, feeding habits, habitats, and other characteristics. Whenever you see an animal, try to identify its features and decide which groups it belongs to.",
+      "display": "Classification groups animals by shared characteristics.\nVertebrates have backbones; invertebrates do not.\nAnimals can also be grouped by food and habitat.",
+      "image": ""
+    }
+  ]
+}

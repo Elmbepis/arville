@@ -1,0 +1,89 @@
+{
+  "title": "Animal Body Parts",
+  "segments": [
+    {
+      "heading": "Let’s explore animal bodies",
+      "text": "Hello, class! Think about a bird, a fish, and a dog. Their bodies look very different. Today we will find out how animal body parts help them move, find food, sense danger, and stay safe.",
+      "display": "Bird • Fish • Dog\nHow does each animal move and find food?\nWhich body parts help it stay safe?",
+      "image": ""
+    },
+    {
+      "heading": "Every part has a job",
+      "text": "Legs help many animals move, mouths help them eat, and eyes help many animals see their surroundings. The shape of a body part often gives us a clue about the job it does.",
+      "display": "Legs and fins: movement\nMouths and beaks: feeding\nEyes, ears and noses: sensing surroundings",
+      "image": ""
+    },
+    {
+      "heading": "Legs for movement",
+      "text": "Dogs and horses have four legs. Birds walk on two legs. Insects have six legs, spiders have eight, and centipedes and millipedes can have many more. Animals use their legs in different ways.",
+      "display": "2 legs: birds • 4 legs: dogs, horses\n6 legs: insects • 8 legs: spiders\nMany legs: centipedes and millipedes",
+      "image": ""
+    },
+    {
+      "heading": "Different kinds of wings",
+      "text": "Most birds fly using feathered wings. Bats have thin skin stretched over long finger bones. Many insects have two or four wings. Penguin wings are adapted for swimming, and ostriches cannot fly.",
+      "display": "Birds: wings made of feathers\nBats: skin stretched over finger bones\nInsects: often two or four wings\nPenguin wings: swimming",
+      "image": ""
+    },
+    {
+      "heading": "Fins for swimming",
+      "text": "Look at this fish. Its tail fin helps push it forward. Fins on the sides help it steer and stop. The fin along its back helps it stay steady in the water.",
+      "display": "Tail fin: pushes the fish forward\nSide fins: steering • Dorsal fin: stability",
+      "image": "fish_fins.png"
+    },
+    {
+      "heading": "Beaks for different foods",
+      "text": "Notice the different shapes of these beaks. An eagle tears meat with a hooked beak. A hummingbird reaches nectar with a long, slender bill. A duck gathers food with a broad bill, while a parrot cracks seeds and nuts.",
+      "display": "Hooked beak: tears meat • Slender bill: nectar\nBroad bill: gathers food • Strong beak: cracks seeds",
+      "image": "bird_beaks.png"
+    },
+    {
+      "heading": "Teeth and tongues",
+      "text": "Lions have sharp teeth for tearing meat. Cows and horses have broad teeth for grinding plants. Frogs and anteaters can use long, sticky tongues to catch insects.",
+      "display": "Sharp teeth: tear meat (lion)\nBroad teeth: grind plants (cow)\nSticky tongue: catches insects (frog)",
+      "image": ""
+    },
+    {
+      "heading": "Eyes help animals stay safe",
+      "text": "An eagle has eyes that face mostly forward, helping it judge distance. A rabbit has eyes on the sides of its head, giving it a wide view of danger around it.",
+      "display": "Eagle: forward-facing eyes help judge distance.\nRabbit: eyes on the sides give a wider view.\nDifferent eye positions suit different needs.",
+      "image": ""
+    },
+    {
+      "heading": "Hearing and smelling",
+      "text": "Bats and dolphins can detect sounds too high for us to hear. Elephants can detect very low sounds. Dogs have a powerful sense of smell, and moles can smell food underground.",
+      "display": "Bats and dolphins: very high sounds\nElephants: very low sounds\nDogs and moles: powerful sense of smell",
+      "image": ""
+    },
+    {
+      "heading": "Protection from danger",
+      "text": "A turtle has a hard shell. A porcupine has sharp quills. Fish and reptiles have protective scales. Slugs produce mucus, which can make them slippery and difficult to catch.",
+      "display": "Turtle: hard protective shell\nPorcupine: sharp quills\nFish and reptiles: protective scales\nSlug: slippery mucus",
+      "image": ""
+    },
+    {
+      "heading": "Body coverings",
+      "text": "Fur helps many mammals stay warm. Feathers help birds stay warm, fly, or display. Amphibians have moist skin that can help them breathe. Insects and crabs have a hard outer skeleton for support and protection.",
+      "display": "Fur and feathers: warmth\nFeathers: flight or display\nAmphibian skin: can help with breathing\nExoskeleton: support and protection",
+      "image": ""
+    },
+    {
+      "heading": "Your turn",
+      "text": "Choose a bird, a pet, and a fish. For each animal, describe one body part used for movement, feeding, or protection. You can use a photograph or observe from a safe distance.",
+      "display": "Choose a bird, a pet and a fish.\nIdentify body parts used for movement.\nHow do they eat and protect themselves?",
+      "image": ""
+    },
+    {
+      "heading": "Quick check",
+      "text": "Before we finish, try answering these questions. Name three kinds of animals with wings. Why does an eagle have a hooked beak? What covers most fish? How do a rabbit’s eyes help it stay safe?",
+      "display": "1. Name three kinds of animals with wings.\n2. Why does an eagle have a hooked beak?\n3. What covers most fish?\n4. How do a rabbit’s eyes help it?",
+      "image": ""
+    },
+    {
+      "heading": "Remember",
+      "text": "Great work! Animal body parts help animals meet their needs. By looking at their bodies, we can often understand how they live.",
+      "display": "Shape and structure give clues about function.\nBody parts help animals move, feed, sense and stay safe.",
+      "image": ""
+    }
+  ]
+}

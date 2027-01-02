@@ -1,0 +1,89 @@
+{
+  "title": "Animal Adaptations",
+  "segments": [
+    {
+      "heading": "Surviving in different places",
+      "text": "Hello, class! Imagine a polar bear in the Arctic and a camel in the desert. Each has inherited features that help it live in its own environment. Today we will discover how adaptations help animals survive.",
+      "display": "Polar bear: icy Arctic habitat\nCamel: hot, dry desert habitat\nWhat helps each animal survive?",
+      "image": ""
+    },
+    {
+      "heading": "What is an adaptation?",
+      "text": "An adaptation is an inherited feature or pattern of behavior that helps an animal survive or reproduce in a particular environment. Adaptations develop in populations over many generations.",
+      "display": "Inherited feature or behavior\nHelps an animal survive or reproduce\nDevelops over many generations",
+      "image": ""
+    },
+    {
+      "heading": "Two kinds of adaptation",
+      "text": "A body adaptation is a physical feature, such as thick fur or a special beak. A behavioral adaptation is a way an animal acts, such as migrating or living in a group.",
+      "display": "Body adaptations: thick fur, special beaks\nBehavioral adaptations: migration, group living",
+      "image": ""
+    },
+    {
+      "heading": "Camouflage and mimicry",
+      "text": "Look at the pictures. Camouflage makes an animal harder to notice, like a stick insect resembling a twig. Mimicry can make one animal resemble another animal, like a harmless hoverfly resembling a stinging wasp.",
+      "display": "Camouflage: hard to notice\nMimicry: resembles another organism",
+      "image": "camouflage_mimicry.png"
+    },
+    {
+      "heading": "More examples of camouflage",
+      "text": "A leaf insect looks like a leaf. Many Arctic foxes change from a darker summer coat to a white winter coat. Some octopuses change their appearance to blend into their surroundings. These features make them harder to spot.",
+      "display": "Leaf insect: resembles a leaf\nArctic fox: seasonal fur colors\nOctopus: changes its appearance",
+      "image": ""
+    },
+    {
+      "heading": "Special body parts",
+      "text": "An eagle has a hooked beak for tearing meat. A hummingbird has a slender bill for reaching nectar. A camel stores fat, not water, in its hump. Fish use fins for movement and gills for breathing in water. Thick fur helps animals stay warm.",
+      "display": "Beaks and claws: obtaining food\nFins and gills: moving and breathing in water\nCamel hump: stores fat\nThick fur: keeps an animal warm",
+      "image": ""
+    },
+    {
+      "heading": "Migration",
+      "text": "Some animals travel from one place to another when food, temperature, or breeding conditions change. Many birds migrate with the seasons. Some whales travel far between breeding and feeding areas.",
+      "display": "Seasonal journeys to suitable places\nReasons: food, warmth, breeding\nExamples: migrating birds and whales",
+      "image": ""
+    },
+    {
+      "heading": "Hibernation",
+      "text": "When food is scarce or weather is cold, some animals enter a special state of greatly reduced activity. During hibernation, body processes slow down, helping an animal use less energy. Some bats and ground squirrels hibernate.",
+      "display": "Body processes slow down\nLess energy is needed when food is scarce\nExamples: bats and ground squirrels",
+      "image": ""
+    },
+    {
+      "heading": "Living together and building homes",
+      "text": "Fish form schools, birds form flocks, and many grazing animals form herds. A group can help animals detect danger. Birds build nests, ants dig tunnels, and beavers build lodges and dams. Some spiders spin webs to catch prey.",
+      "display": "Schools, flocks and herds: watch for danger\nNests, tunnels and lodges: shelter\nSpider webs: catch prey",
+      "image": ""
+    },
+    {
+      "heading": "How adaptations develop",
+      "text": "Look at the sequence. Individuals in a population have inherited differences. In a particular environment, some differences help individuals leave more offspring. Over many generations, helpful inherited traits can become more common. This is natural selection.",
+      "display": "Inherited variation → different survival or reproduction\nHelpful traits may become more common over generations",
+      "image": "natural_selection.png"
+    },
+    {
+      "heading": "Adaptation is not a choice",
+      "text": "An individual animal does not decide to grow an inherited adaptation because it needs one. Natural selection acts on existing variation over generations. Some animals can also change their behavior or appearance within their lifetime.",
+      "display": "Adaptations are not planned by individual animals.\nInherited traits can change in frequency over generations.\nBehavior or appearance can also change during life.",
+      "image": ""
+    },
+    {
+      "heading": "Your turn",
+      "text": "Look at pictures of a giraffe, a penguin, and a camel. Identify a feature or behavior of each animal. Explain how it helps the animal meet its needs in its habitat.",
+      "display": "Giraffe • Penguin • Camel\nName one feature of each animal.\nExplain how it helps in its habitat.",
+      "image": ""
+    },
+    {
+      "heading": "Quick check",
+      "text": "Let’s see what you remember. What is an adaptation? How is camouflage different from mimicry? Name two behavioral adaptations. How does hibernation help an animal when food is scarce?",
+      "display": "1. What is an adaptation?\n2. How do camouflage and mimicry differ?\n3. Name two behavioral adaptations.\n4. How does hibernation help?",
+      "image": ""
+    },
+    {
+      "heading": "Remember",
+      "text": "Great job! Animal adaptations help animals survive and reproduce in their environments. Over many generations, natural selection can make helpful inherited traits more common.",
+      "display": "Body features and behaviors help animals meet their needs.\nNatural selection can spread helpful inherited traits.",
+      "image": ""
+    }
+  ]
+}

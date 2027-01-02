@@ -1,0 +1,22 @@
+{
+  "girltalk2": {
+    "label": "Original girl (test avatar)",
+    "model": "girltalk2.glb",
+    "scale": 2,
+    "rotationY": 30,
+    "offset": [0, 0, 0],
+    "idleAnimation": "root_idle_bot_remap",
+    "voice": "Microsoft Zira",
+    "language": "en-US",
+    "pitch": 1.0,
+    "rate": 0.95,
+    "mouth": {
+      "enabled": true,
+      "bone": "headx",
+      "radius": 0.35,
+      "position": [0, 0.2, 0.435],
+      "rotation": [0, 0, 0],
+      "scale": [0.4, 0.2, 0.2]
+    }
+  }
+}

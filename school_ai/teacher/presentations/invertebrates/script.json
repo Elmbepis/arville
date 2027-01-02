@@ -1,0 +1,83 @@
+{
+  "title": "Invertebrates",
+  "segments": [
+    {
+      "heading": "Animals without a backbone",
+      "text": "Hello, class! Have you seen a butterfly, a snail, or an earthworm? These animals have no backbone. We call them invertebrates, and they make up the great majority of known animal species.",
+      "display": "Invertebrates: animals without a backbone\nExamples: butterfly, snail, earthworm\nThe great majority of known animal species",
+      "image": ""
+    },
+    {
+      "heading": "How their bodies are supported",
+      "text": "Some invertebrates, such as insects and crabs, have a hard outer skeleton called an exoskeleton. Others have soft bodies. Some soft-bodied animals have shells, and some have other internal support structures.",
+      "display": "Exoskeleton: a hard outer skeleton\nExamples: insects and crabs\nOther invertebrates: soft bodies or shells",
+      "image": ""
+    },
+    {
+      "heading": "Insects and arachnids",
+      "text": "Look at the two animals on the board. An adult insect has six legs and three main body regions. A spider has eight legs and two main body regions. Spiders are arachnids, not insects.",
+      "display": "Insect: 6 legs, 3 main body regions\nSpider: 8 legs, 2 main body regions",
+      "image": "insect_spider.png"
+    },
+    {
+      "heading": "Insects",
+      "text": "Ants, butterflies, bees, beetles, and crickets are insects. The three main body regions are the head, thorax, and abdomen. Many insects have wings, but some do not.",
+      "display": "Head • Thorax • Abdomen\nSix legs; many insects have wings.\nExamples: ant, bee, beetle, butterfly",
+      "image": ""
+    },
+    {
+      "heading": "Mollusks",
+      "text": "Mollusks have soft bodies. Snails, clams, and oysters often have a protective shell. Octopuses and squids are mollusks too, even though octopuses do not have an outer shell.",
+      "display": "Soft-bodied animals\nMany have shells (snail, clam, oyster).\nOctopuses and squids are also mollusks.",
+      "image": ""
+    },
+    {
+      "heading": "Crustaceans",
+      "text": "Crabs, shrimp, and lobsters belong to a group called crustaceans. They usually have a hard outer skeleton and several pairs of limbs. Many live in water.",
+      "display": "Hard outer skeleton and several pairs of limbs\nMany live in water.\nExamples: crab, shrimp, lobster",
+      "image": ""
+    },
+    {
+      "heading": "Worms and other invertebrates",
+      "text": "Earthworms, leeches, and tapeworms are examples of worm-shaped animals from different groups. Invertebrates also include animals such as jellyfish and sea stars. They can have very different body shapes.",
+      "display": "Worm-shaped animals: earthworms, leeches\nSome invertebrates have very different shapes.\nOther examples: jellyfish and sea stars",
+      "image": ""
+    },
+    {
+      "heading": "Different habitats",
+      "text": "Invertebrates live almost everywhere: in soil, rivers, oceans, gardens, and even inside other living things. A small patch of soil can be home to many different invertebrates.",
+      "display": "Soil and gardens: many small organisms\nRivers and oceans: aquatic invertebrates\nSome live in or on other organisms.",
+      "image": ""
+    },
+    {
+      "heading": "Small animals, big jobs",
+      "text": "Look at these examples. Bees can carry pollen from flower to flower. Earthworms help mix and loosen soil. Spiders catch insects. Crabs and shrimp are food for many animals, and some snails help break down dead leaves.",
+      "display": "Bees: pollination • Earthworms: healthy soil\nSpiders: catch insects • Crabs and shrimp: food webs",
+      "image": "ecosystem_roles.png"
+    },
+    {
+      "heading": "Compare the two groups",
+      "text": "Vertebrates have backbones. Invertebrates do not. Some invertebrates are tiny, while others, such as giant squids, grow very large. Size alone does not tell us which group an animal belongs to.",
+      "display": "Vertebrates: backbone present\nInvertebrates: backbone absent\nA giant squid is an invertebrate, despite its size.",
+      "image": ""
+    },
+    {
+      "heading": "Try observing",
+      "text": "With an adult, observe insects or other small animals in a garden. Count how many kinds you see. Do not touch unknown animals or disturb their homes. If you move a fallen leaf, put it back gently.",
+      "display": "Observe small animals with an adult.\nCount the different kinds you find.\nDo not disturb their habitats or touch unknown animals.",
+      "image": ""
+    },
+    {
+      "heading": "Quick check",
+      "text": "What is an invertebrate? How many legs does an insect have, and how many does a spider have? Name three invertebrate groups. Why are bees important to many plants?",
+      "display": "1. What is an invertebrate?\n2. Compare insect and spider legs.\n3. Name three invertebrate groups.\n4. Why are bees important?",
+      "image": ""
+    },
+    {
+      "heading": "Remember",
+      "text": "Invertebrates may be easy to overlook, but they are important parts of food chains, soils, and plant reproduction.",
+      "display": "Invertebrates have no backbone.\nThey support food webs, soil health and plant reproduction.",
+      "image": ""
+    }
+  ]
+}

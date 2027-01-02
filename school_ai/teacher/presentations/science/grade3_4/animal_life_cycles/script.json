@@ -1,0 +1,95 @@
+{
+  "title": "Animal Life Cycles",
+  "segments": [
+    {
+      "heading": "How does an animal begin its life?",
+      "text": "Hello, class! Look at these two young animals. On the left, a chick is hatching from an egg. On the right, a tiny puppy is getting milk from its mother. The puppy was born alive instead of hatching from an egg. Animals begin their lives in different ways, and all of them grow and develop as they get older. Let's find out how!",
+      "display": "Some animals hatch from eggs.\nOthers are born alive.",
+      "image": "life-cycle-beginnings.webp"
+    },
+    {
+      "heading": "What is a life cycle?",
+      "text": "A life cycle is the series of stages that a living thing goes through during its life. An animal begins to develop, is born or hatches, grows, and may become an adult. Adult animals can reproduce, which means producing young of their own. Animals eventually grow old and die, but when they reproduce, a new generation begins.",
+      "display": "Beginning → Growth → Adulthood\nAdults can produce young, starting a new generation.\nDifferent animals have different life cycles.",
+      "image": ""
+    },
+    {
+      "heading": "The life cycle of a chicken",
+      "text": "Follow the arrows from left to right. A chicken develops inside a fertilized egg. When it is ready, a chick breaks through the shell and hatches. The young chick grows larger and develops adult feathers. Eventually it becomes an adult chicken. An adult hen can lay eggs, and fertilized eggs can develop into new chicks. Notice that the chick already has the basic body form of an adult chicken.",
+      "display": "Chickens grow without metamorphosis.\nA fertilized egg can develop into a new chick.",
+      "image": "life-cycle-chicken.webp"
+    },
+    {
+      "heading": "The life cycle of a dog",
+      "text": "Dogs are mammals. A puppy develops inside its mother's body and is born alive. At first, it feeds on its mother's milk. As it grows, it becomes more active and independent. The middle picture shows an adolescent dog, which is no longer a small puppy but is not fully mature. The adult dog on the right is fully grown and can reproduce.",
+      "display": "Puppy → Adolescent → Adult\nYoung puppies feed on their mother's milk.",
+      "image": "life-cycle-dog.webp"
+    },
+    {
+      "heading": "The human life cycle",
+      "text": "Humans are animals and mammals, too. Follow the pictures. An infant is a baby that needs a great deal of care. A child grows, learns, and becomes more independent. During adolescence, the body changes as a person develops toward adulthood. Adults are fully mature. People continue to age as they grow older. Like dogs and chickens, humans keep the same basic body form as they grow.",
+      "display": "Infant → Child → Adolescent → Adult\nHumans grow and develop throughout life.",
+      "image": "life-cycle-human.webp"
+    },
+    {
+      "heading": "What is metamorphosis?",
+      "text": "A puppy already looks like a small dog. But a caterpillar looks very different from an adult butterfly. When an animal's body form changes greatly as part of its development, we call this metamorphosis. Many insects and amphibians, such as frogs, undergo metamorphosis. Let's look at some examples.",
+      "display": "Metamorphosis: a major change in body form\nThe young can look very different from the adult.\nExamples: butterflies, mosquitoes and frogs",
+      "image": ""
+    },
+    {
+      "heading": "The life cycle of a butterfly",
+      "text": "Look at the four stages of a butterfly's life cycle. The first stage is an egg, often laid on a plant. The egg hatches into a larva, which we call a caterpillar. The caterpillar eats leaves and grows. Next it becomes a pupa, called a chrysalis in butterflies. Inside the chrysalis, its body changes into the adult form. Finally, an adult butterfly emerges. Adult butterflies can reproduce, and females can lay eggs to begin another generation.",
+      "display": "Complete metamorphosis: egg, larva, pupa, adult\nCaterpillar = larva • Chrysalis = butterfly pupa",
+      "image": "life-cycle-butterfly.webp"
+    },
+    {
+      "heading": "From chrysalis to butterfly",
+      "text": "Look closely at this illustration of a newly emerged monarch butterfly hanging beneath its empty chrysalis. A pupa may look still from the outside, but important changes take place inside it. When the butterfly emerges, its wings must expand and become firm before it can fly. This is quite different from a puppy simply growing bigger!",
+      "display": "A butterfly develops inside the chrysalis.\nAfter emerging, its wings expand before flight.",
+      "image": "life-cycle-butterfly-emergence.webp"
+    },
+    {
+      "heading": "The life cycle of a mosquito",
+      "text": "Mosquitoes also undergo complete metamorphosis. Follow the four stages from left to right. Mosquito eggs are laid in or near water, depending on the kind of mosquito. The eggs hatch into wriggling larvae that live and feed in water. The larvae become pupae, also in water. Finally, adult mosquitoes emerge from the pupae and can fly. Notice that the stages have the same names as those of a butterfly, although these insects live differently.",
+      "display": "Egg → Larva → Pupa → Adult mosquito\nMosquito larvae and pupae live in water.",
+      "image": "life-cycle-mosquito.webp"
+    },
+    {
+      "heading": "The life cycle of a cockroach",
+      "text": "A cockroach has a different kind of insect life cycle. The picture on the left shows an egg case, which contains several eggs. Young cockroaches hatch from the eggs. These are called nymphs. A nymph looks somewhat like a smaller adult and grows by shedding its outer covering several times. It eventually becomes an adult. There is no pupal stage. This is called incomplete metamorphosis.",
+      "display": "Incomplete metamorphosis: egg, nymph, adult\nNymphs grow by shedding their outer covering.",
+      "image": "life-cycle-cockroach.webp"
+    },
+    {
+      "heading": "Two kinds of insect metamorphosis",
+      "text": "Let's compare the insects. The butterfly and mosquito have complete metamorphosis. They start as eggs, develop into larvae and pupae, and then become adults. The cockroach has incomplete metamorphosis. It develops from an egg into a nymph and finally into an adult. The easiest difference to remember is that complete insect metamorphosis has a pupal stage, while incomplete insect metamorphosis does not.",
+      "display": "COMPLETE — egg, larva, pupa, adult\nExamples: butterfly and mosquito\nINCOMPLETE — egg, nymph, adult\nExample: cockroach",
+      "image": ""
+    },
+    {
+      "heading": "The life cycle of a frog",
+      "text": "Follow all five stages in this picture. First, frog eggs develop in water. The eggs hatch into tadpoles with tails that swim and breathe using gills. As a tadpole grows, legs begin to develop. It becomes a froglet that has four legs but may still have a small tail. The remaining tail gradually disappears as the froglet grows. The adult frog has legs and lungs, and it can also breathe through its moist skin.",
+      "display": "Egg → Tadpole → Tadpole with legs → Froglet → Frog\nThe frog's body changes greatly as it develops.",
+      "image": "life-cycle-frog.webp"
+    },
+    {
+      "heading": "Frogs and insects develop differently",
+      "text": "Both a frog and a butterfly undergo metamorphosis, but they do not have the same life cycle. A frog develops from a tadpole into a froglet and then an adult. A butterfly develops from a caterpillar into a pupa and then an adult. Frogs are amphibians, not insects, and frogs do not have a pupal stage. The terms complete and incomplete metamorphosis in our earlier comparison describe insect development.",
+      "display": "Frog: tadpole → froglet → adult\nButterfly: caterpillar → chrysalis → adult\nBoth change form, but only the butterfly has a pupa.",
+      "image": ""
+    },
+    {
+      "heading": "Animals need the right habitat",
+      "text": "Look at the two habitats. On the left, the frog eggs and tadpoles are in a pond. They need suitable water to develop. On the right, a monarch caterpillar is feeding on a milkweed leaf. It needs that food to grow. Different stages of an animal's life can have different needs. Protecting suitable habitats helps animals survive and complete their life cycles.",
+      "display": "Frog eggs and tadpoles need suitable water.\nMonarch caterpillars need milkweed to grow.",
+      "image": "life-cycle-habitats.webp"
+    },
+    {
+      "heading": "Remember",
+      "text": "Great work, class! Every animal has a life cycle. Some young animals, like chicks, puppies and humans, grow without metamorphosis. Other animals, like butterflies, mosquitoes, cockroaches and many frogs, change form as they develop. Adult animals can produce young, beginning the next generation. That is how life cycles continue.",
+      "display": "All animals grow and develop.\nSome undergo metamorphosis; others do not.\nReproduction begins a new generation.",
+      "image": ""
+    }
+  ]
+}

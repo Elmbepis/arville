@@ -1,0 +1,89 @@
+{
+  "title": "Animal Adaptations",
+  "segments": [
+    {
+      "heading": "How do animals survive?",
+      "text": "Hello, class! Imagine a fish swimming in a coral reef and a mammal running across dry land. They live in very different places, yet each has features that help it survive. Today, let's discover how animals are suited to their habitats.",
+      "display": "Animals live in different habitats.\nThey need food, water, shelter and protection.\nWhat helps them survive?",
+      "image": ""
+    },
+    {
+      "heading": "Living on land and in water",
+      "text": "Look at these two animals. The mammal on the left uses its lungs to breathe air, its legs to move, and its fur to help protect its body. The fish on the right has gills to obtain oxygen from water, fins for swimming, and scales that protect its skin.",
+      "display": "Land mammal: fur, lungs and legs\nFish: scales, gills and fins",
+      "image": "animals-adapt.webp"
+    },
+    {
+      "heading": "What is an adaptation?",
+      "text": "An adaptation is an inherited feature or behavior that helps an animal survive or reproduce in its environment. Body adaptations are physical features, such as fins or thick fur. Behavioral adaptations are ways animals act, such as traveling with the seasons or living in groups.",
+      "display": "Adaptation: a helpful inherited feature or behavior\nBody adaptation — what an animal has\nBehavioral adaptation — what an animal does",
+      "image": ""
+    },
+    {
+      "heading": "Bird beaks and food",
+      "text": "Study the three birds. The finch on the left has a short, strong beak for cracking seeds. The hummingbird in the middle has a long, slender beak for reaching nectar inside flowers. The toucan on the right has a large beak that helps it reach and pick fruit. Different beak shapes suit different foods.",
+      "display": "Different beaks for different foods\nFinch: seeds • Hummingbird: nectar • Toucan: fruit",
+      "image": "animals-bird-beaks-omni.webp"
+    },
+    {
+      "heading": "Camouflage",
+      "text": "Can you spot the octopus on the left? Its skin can change color and texture to blend with the rocky surroundings. The leaf-tailed gecko on the right resembles dried leaves. Camouflage makes animals harder to notice, helping them hide from enemies or approach their prey.",
+      "display": "Camouflage: blending into the surroundings\nOctopus: changes appearance • Gecko: resembles leaves",
+      "image": "animals-camouflage1.webp"
+    },
+    {
+      "heading": "Camouflage and mimicry",
+      "text": "Camouflage helps an animal blend into its surroundings. Mimicry happens when one organism resembles another in a way that helps it survive. A harmless hoverfly, for example, can resemble a wasp. A predator may avoid it because it resembles an insect that can sting.",
+      "display": "Camouflage: harder to notice\nMimicry: resembles another organism",
+      "image": "camouflage_mimicry.png"
+    },
+    {
+      "heading": "Shells and armor",
+      "text": "Some animals carry their own protection. Look at the turtle on the left. Many turtles and tortoises can pull their heads and legs into their hard shells. The armadillo on the right has protective armor made of bony plates covered by tough scales. These coverings help protect their bodies.",
+      "display": "Protection by shells and armor\nTurtle: hard shell • Armadillo: tough armor",
+      "image": "animals-adapt-protect3.webp"
+    },
+    {
+      "heading": "Other ways to defend themselves",
+      "text": "Look at the four pictures. At the top left, the walrus can use its long tusks for defense. At the top right, sharp quills help protect the porcupine. At the bottom left, the snake has fangs that deliver venom, which can help it catch prey or defend itself. At the bottom right, the squid releases ink to confuse a predator while it escapes.",
+      "display": "Walrus: tusks • Porcupine: quills\nSnake: venom • Squid: ink",
+      "image": "animals-adapt-protect2.webp"
+    },
+    {
+      "heading": "Safety in groups",
+      "text": "Now look at the elephants and African buffaloes. These animals often live in herds. Members of a herd can watch for danger, warn one another, and help protect their young. A predator may find it harder to attack an animal surrounded by its group. Living in groups is a behavioral adaptation.",
+      "display": "Living in herds — safety in groups\nElephants and African buffaloes",
+      "image": "animals-adapt-protect1.webp"
+    },
+    {
+      "heading": "Migration",
+      "text": "When seasons change, some animals travel to places with better conditions. This is called migration. Many birds migrate to find food or suitable places to breed. Some whales travel long distances between feeding and breeding areas.",
+      "display": "Migration: birds and whales travel long distances",
+      "image": "animal-migration.png"
+    },
+    {
+      "heading": "Hibernation",
+      "text": "Some animals survive cold seasons by hibernating. During hibernation, they enter a sleep-like state that can last for weeks or even months, with occasional periods of waking. They move very little, their breathing and heartbeat slow down, and they use much less energy. This helps them survive when food is scarce. Some bats and ground squirrels hibernate.",
+      "display": "Sleep-like state lasting weeks or months\nSlower breathing and heartbeat\nLess energy needed when food is scarce",
+      "image": ""
+    },
+    {
+      "heading": "Building shelter and catching food",
+      "text": "Animals also use behaviors to find shelter and catch food. Birds build nests to raise their young. Some ants dig tunnels that provide shelter. Many spiders spin webs to catch insects. These behaviors help animals meet their needs.",
+      "display": "Bird nests: raising young • Ant tunnels: shelter\nSpider webs: catching food",
+      "image": "animal-shelter-food.png"
+    },
+    {
+      "heading": "How adaptations develop",
+      "text": "Animals of the same kind are not all exactly alike. Some inherited differences help animals survive and have young in a particular environment. Over many generations, these helpful features can become more common. This process is called natural selection. Animals do not choose to grow new inherited features just because they need them.",
+      "display": "Natural selection\nHelpful traits may become more common over generations.",
+      "image": "natural_selection.png"
+    },
+    {
+      "heading": "Remember",
+      "text": "Great job, class! Today you discovered that animals have different body features and behaviors that help them survive. Beaks help them obtain food, camouflage and armor can protect them, and behaviors such as migration and group living help them meet their needs. Different adaptations help animals meet the challenges of their own environments.",
+      "display": "Body adaptations — helpful physical features\nBehavioral adaptations — helpful ways of acting\nBoth help animals survive and reproduce.",
+      "image": ""
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Animal Life Cycles",
+  "segments": [
+    {
+      "heading": "Growing and changing",
+      "text": "Hello, class! A caterpillar can become a butterfly, and a tadpole can become a frog. Some young animals look very different from their parents. Today we will explore the stages of animal life cycles.",
+      "display": "Caterpillar → butterfly\nTadpole → frog\nHow do animals grow and change?",
+      "image": ""
+    },
+    {
+      "heading": "What is a life cycle?",
+      "text": "A life cycle is the series of stages in an animal’s life, from its beginning through growth and adulthood. Adults can reproduce, beginning a new generation.",
+      "display": "Beginning: egg or birth\nGrowth: young animal develops\nAdult: can reproduce and start a new generation",
+      "image": ""
+    },
+    {
+      "heading": "Metamorphosis",
+      "text": "When a young animal changes its body form greatly as it develops, we call that metamorphosis. Butterflies and frogs both undergo metamorphosis, but their stages are different.",
+      "display": "Metamorphosis: a major change in body form\nYoung and adult forms may look very different.\nExamples: butterflies and frogs",
+      "image": ""
+    },
+    {
+      "heading": "Butterfly: four stages",
+      "text": "Look at the butterfly’s life cycle. An egg hatches into a caterpillar, called a larva. It grows by eating. Then it becomes a pupa inside a chrysalis. An adult butterfly eventually emerges and can reproduce.",
+      "display": "Egg → Larva → Pupa → Adult\nA butterfly changes form inside the chrysalis.",
+      "image": "butterfly_cycle.png"
+    },
+    {
+      "heading": "Complete metamorphosis",
+      "text": "Butterflies are insects that go through complete metamorphosis. Notice that the larva and adult look very different, and there is a pupal stage. The adult butterfly does not simply grow wings as a caterpillar.",
+      "display": "Complete insect metamorphosis has four stages.\nLarva: feeds and grows\nPupa: changes into the adult form",
+      "image": ""
+    },
+    {
+      "heading": "Frog: four typical stages",
+      "text": "Now follow the frog life cycle. Eggs in water hatch into tadpoles with tails and gills. Legs grow as the tadpole develops. A froglet gradually loses its tail, becoming an adult frog.",
+      "display": "Eggs → Tadpole → Froglet → Adult\nLegs develop and the tail gradually shortens.",
+      "image": "frog_cycle.png"
+    },
+    {
+      "heading": "Frog metamorphosis",
+      "text": "A typical frog changes its body as it grows. Its breathing and movement change too. Unlike a butterfly, a frog does not have a pupal stage. Frogs undergo amphibian metamorphosis.",
+      "display": "Tadpole: lives in water, has gills and a tail\nFroglet: legs develop and tail shortens\nAdult frog: breathes air; there is no pupal stage",
+      "image": ""
+    },
+    {
+      "heading": "Other kinds of metamorphosis",
+      "text": "Insects such as grasshoppers develop without a pupal stage. An egg becomes a nymph, which resembles a small adult, and then becomes an adult. This is called incomplete metamorphosis in insects.",
+      "display": "Incomplete insect metamorphosis\nEgg → Nymph → Adult\nExample: grasshopper; no pupal stage",
+      "image": ""
+    },
+    {
+      "heading": "Chickens",
+      "text": "A chicken begins inside an egg. A chick hatches and grows into an adult chicken. Although its size, feathers, and proportions change, it keeps the same basic body form.",
+      "display": "Egg → Chick → Adult chicken\nThe chick grows feathers and changes in size.\nIts basic body form stays the same.",
+      "image": ""
+    },
+    {
+      "heading": "Humans and other mammals",
+      "text": "Humans grow from babies into children, teenagers, and adults. Dogs and many other mammals grow from young animals into adults without metamorphosis. Young mammals receive milk from their mothers.",
+      "display": "Humans: baby → child → teenager → adult\nOther mammals: young → adult\nYoung mammals receive milk from their mothers.",
+      "image": ""
+    },
+    {
+      "heading": "Why life cycles matter",
+      "text": "Knowing life cycles helps us protect animals during stages when they are vulnerable. For example, many frogs need suitable water for their eggs and tadpoles. If that habitat disappears, their young may not survive.",
+      "display": "Young animals can be especially vulnerable.\nMany frogs need water for eggs and tadpoles.\nProtect the habitat through every life stage.",
+      "image": ""
+    },
+    {
+      "heading": "Your turn",
+      "text": "Observe a caterpillar or look at pictures of its life cycle. Describe what changes from one stage to the next. If you see a real chrysalis outdoors, leave it undisturbed.",
+      "display": "Observe or draw a butterfly life cycle.\nDescribe what changes at each stage.\nLeave living caterpillars and chrysalises undisturbed.",
+      "image": ""
+    },
+    {
+      "heading": "Quick check",
+      "text": "What is a life cycle? What does metamorphosis mean? Can you name the four stages of a butterfly’s life cycle in order? How is a tadpole different from an adult frog?",
+      "display": "1. What is a life cycle?\n2. What is metamorphosis?\n3. Name the four butterfly stages.\n4. How is a tadpole different from a frog?",
+      "image": ""
+    },
+    {
+      "heading": "Remember",
+      "text": "Well done! All animals develop through life stages. Some undergo metamorphosis, while others keep roughly the same body form as they grow.",
+      "display": "All animals pass through life stages.\nSome undergo dramatic metamorphosis.\nAdults reproduce and the cycle continues.",
+      "image": ""
+    }
+  ]
+}

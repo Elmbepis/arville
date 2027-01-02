@@ -1,0 +1,89 @@
+{
+  "title": "Classifying Animals",
+  "segments": [
+    {
+      "heading": "Why group animals?",
+      "text": "Hello, class! There are so many different kinds of animals. Scientists make them easier to study by grouping animals that share certain features. Today we will learn how these groups work.",
+      "display": "Millions of different animal species\nCompare shared features to form groups\nClassification makes animals easier to study",
+      "image": ""
+    },
+    {
+      "heading": "A major difference",
+      "text": "One important way to group animals is to ask whether they have a backbone. Animals with a backbone are vertebrates. Animals without a backbone are invertebrates. Most known animal species are invertebrates.",
+      "display": "Vertebrates: have a backbone\nInvertebrates: do not have a backbone\nMost known animal species are invertebrates.",
+      "image": ""
+    },
+    {
+      "heading": "The main groups",
+      "text": "Look at the chart. Vertebrates include mammals, birds, fish, reptiles, and amphibians. Invertebrates include insects, arachnids, mollusks, crustaceans, and many kinds of worms. These are common groups, not a list of every kind of animal.",
+      "display": "Vertebrates: five familiar groups\nInvertebrates: many different groups",
+      "image": "animal_groups.png"
+    },
+    {
+      "heading": "Mammals",
+      "text": "Mammals have hair at some stage of life and mothers produce milk for their young. They keep their bodies relatively warm using their own energy. A whale, a dog, and a human are all mammals.",
+      "display": "Hair or fur at some stage of life\nMothers produce milk for their young.\nExamples: dog, whale, human",
+      "image": ""
+    },
+    {
+      "heading": "Birds",
+      "text": "Birds have feathers and lay eggs. They have wings, but not all birds can fly. A penguin is still a bird, even though it swims instead of flying through the air.",
+      "display": "Feathers, wings and eggs\nMost birds fly, but some cannot.\nExamples: eagle, chicken, penguin",
+      "image": ""
+    },
+    {
+      "heading": "Fish",
+      "text": "Fish live in water and breathe mainly with gills. Most have fins and scales, and most have a body temperature that changes with their surroundings. Tilapia, goldfish, and sharks belong to this broad group.",
+      "display": "Live in water and breathe mainly with gills.\nMost have fins and scales.\nExamples: tilapia, goldfish, shark",
+      "image": ""
+    },
+    {
+      "heading": "Reptiles",
+      "text": "Reptiles have dry, scaly skin and breathe with lungs. Many lay eggs on land, but some give birth to live young. Snakes, turtles, and crocodiles are examples.",
+      "display": "Dry, scaly skin; breathe with lungs\nMany lay eggs; some give birth to live young.\nExamples: snake, turtle, crocodile",
+      "image": ""
+    },
+    {
+      "heading": "Amphibians",
+      "text": "Many amphibians start life in water and later live on land as well. They usually have moist skin. A typical frog grows from a tadpole into an adult that can breathe air.",
+      "display": "Usually have moist skin\nMany develop in water and later live on land.\nExamples: frog, toad, salamander",
+      "image": ""
+    },
+    {
+      "heading": "Invertebrate examples",
+      "text": "An ant is an insect, a spider is an arachnid, a snail is a mollusk, and a crab is a crustacean. An earthworm belongs to a different group. None has a backbone.",
+      "display": "Insects: ant, beetle\nArachnids: spider, scorpion\nMollusks: snail, octopus\nCrustaceans: crab, shrimp",
+      "image": ""
+    },
+    {
+      "heading": "Grouping by food",
+      "text": "We can also group animals by what they eat. Herbivores eat plants, carnivores eat other animals, and omnivores eat both. This is another way to describe animals, not the same as grouping by backbone.",
+      "display": "Herbivores: plants • Carnivores: other animals\nOmnivores: plants and animals",
+      "image": "feeding_groups.png"
+    },
+    {
+      "heading": "Grouping by habitat",
+      "text": "Terrestrial animals live mainly on land. Aquatic animals live mainly in water. Some animals are described as aerial because they spend much of their time flying. An animal can use more than one habitat.",
+      "display": "Terrestrial: mainly on land\nAquatic: mainly in water\nAerial: spends much time flying",
+      "image": ""
+    },
+    {
+      "heading": "Try classifying",
+      "text": "Choose five animals. For each one, decide whether it has a backbone. If it is a vertebrate, name its group. Then identify what it eats.",
+      "display": "Choose five animals.\nIdentify the backbone group.\nIf a vertebrate, name its group.\nWhat does each animal eat?",
+      "image": ""
+    },
+    {
+      "heading": "Quick check",
+      "text": "Here are four questions. What is the difference between vertebrates and invertebrates? Can you name the five common vertebrate groups? Which group has feathers? What does an omnivore eat?",
+      "display": "1. Vertebrates vs. invertebrates?\n2. Name five vertebrate groups.\n3. Which group has feathers?\n4. What does an omnivore eat?",
+      "image": ""
+    },
+    {
+      "heading": "Remember",
+      "text": "Classification helps us organize living things and recognize features that animals share. We can use more than one way of grouping animals.",
+      "display": "Classification organizes animals by shared features.\nBackbone, food and habitat are different ways to group animals.",
+      "image": ""
+    }
+  ]
+}
